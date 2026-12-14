@@ -34,3 +34,30 @@ RULES
 
 SELF-CHECK before finishing, and put the results in your final report: story count & every story has priority + role from the 3 roles; BR count = 16; list of numeric rules each with 3 edges; NFR count and the SLO/quality numbers you used next to their source line in the problem file; Mermaid blocks count = 4 (and their types); G3/G4/G5/G6 each covered in DESIGN; 5 web-requirement parts present; 3 bugs. Keep the final report under 200 words.
 ````
+
+## D2 · Test Plan
+
+````text
+Write the D2 Test Plan (in Thai, same style as the course docs) for course homework problem 7 SiteGate (Track A).
+
+FORBIDDEN TO READ (the later bug hunt D5 must stay blind): any file named BUGS-SECRET.md anywhere, and anything under D:/chanwanich/cwn-id21/07_sitegate/. Do not open, grep, or list their contents.
+
+Write ONLY: D:/chanwanich/cwn-id21/repos/cwn-id21-track-a/hw/test/TEST-PLAN.md
+Then APPEND (do not rewrite existing content) a section "## D2 · Test Plan" containing this exact prompt text verbatim to D:/chanwanich/cwn-id21/repos/cwn-id21-track-a/hw/PROMPTS.md. Do not touch other files. Do not run git.
+
+READ
+- D:/chanwanich/cwn-id21/repos/cwn-id21-track-a/hw/docs/REQUIREMENTS.md (every FR and BR id), USER-STORIES.md, DESIGN.md (pages, data-testid, test accounts, test API), TEST-DATA.md (edge data in mock filename format p<P>_nh<NH>_nm<NM>_nv<NV>)
+- D:/chanwanich/Teaching_CWN2026/05_Final_Homework/problems/07_sitegate.md §9 "Test Case ขั้นต่ำเฉพาะข้อ" (every listed minimum TC must appear, keep their ids/intent)
+- D:/chanwanich/Teaching_CWN2026/05_Final_Homework/README.md lines 436–445 (Phase D), 725–850 (web requirements; §5 lists what the instructor's V suite checks; also the file-size caps for GIFs), 965–978 (rubric D1–D5)
+
+REQUIREMENTS FOR THE FILE (rubric D2a–D2d)
+- 40–60 Test Cases with ids `TC-…`. Each: id, title, linked requirement ids (FR/BR/US), preconditions (account/role, AI_MODE=mock), steps (Playwright-automatable: page, data-testid, input file names in mock format), expected result (exact status / HTTP code / header value / number), priority. One TC may check several edge points of the same rule when they share the same steps, to keep the GIF count and total size within the caps.
+- Include every minimum TC from the problem file §9, marked as such.
+- Cover the global rules G1–G12 at their edge values (G1 30/31/0, G2 5 MiB exactly and +1 byte, G3 5/6, G4 urgent streak 3/4, G5 fail 2 then success / fail 3 → ERROR via test API, G6 P+n 199/200/201 with Retry-After: 60, G8 9/10/11 chars, G9 rounding & NA, G10 below/at/above threshold, G11 CSV header order, G12 role permissions) and every R1–R4 edge from TEST-DATA.md.
+- Traceability table: every FR and every BR id in REQUIREMENTS.md → ≥ 1 TC, with a check line stating counts (FR covered x/x, BR covered 16/16).
+- Exit Criteria: ≥ 2 numeric conditions.
+- Each TC names the GIF it will produce: evidence/gif/TC-<id>.gif.
+- Note at top: plan written before the web exists; data-testid ids follow DESIGN.md; the author did not read BUGS-SECRET.md.
+
+SELF-CHECK by script before finishing and report (≤ 150 words): TC count, minimum-TC ids present, FR x/x and BR 16/16 coverage, number of numeric exit criteria, and confirm you did not open any forbidden file.
+````

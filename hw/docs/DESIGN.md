@@ -509,7 +509,7 @@ docker compose up -d --build
 | **V14** | G12 | `lib/access.ts` ตรวจทั้ง middleware และทุก API |
 | **V15** | ส่ง 30 รายการ → `upstream-row` 2 แถว `data-count` > 0 + log มี 2 upstream | `least_conn` + 4 worker พร้อมกัน |
 | **V16** | stop `mock-ai-1` → รอ 10 วินาที → ส่ง 20 → ไม่มี `ERROR` | `proxy_next_upstream error timeout non_idempotent` + ลองซ้ำ G5 |
-| **V17** | `BUG_MODE=1` ผิด ≥ 3 กติกา | R3 · R4 · G6 ตาม `BUGS-SECRET.md` |
+| **V17** | `BUG_MODE=1` ผิด ≥ 3 กติกา | 3 กติกาในกลุ่ม R1–R4 และ G3–G6 ตาม `BUGS-SECRET.md` |
 
 ---
 
