@@ -61,3 +61,17 @@ REQUIREMENTS FOR THE FILE (rubric D2a–D2d)
 
 SELF-CHECK by script before finishing and report (≤ 150 words): TC count, minimum-TC ids present, FR x/x and BR 16/16 coverage, number of numeric exit criteria, and confirm you did not open any forbidden file.
 ````
+
+## B1–B2 · แตกบล็อก · DAG · Gantt
+
+ใช้สกิล `dag-planner` ใน container `multi-account` (บัญชียังไม่ล็อกอิน จึงวางแผนด้วยโควตาสมมติ)
+
+```bash
+D=/root/ai-accounts/.Claude/shared/skills/dag-planner/scripts/dagplan.py
+python3 $D doctor
+python3 $D dag sitegate --blocks sitegate/blocks.json
+python3 $D plan sitegate --accounts yolo1:80,yolo2:80,cyolo1:80
+python3 $D plan sitegate-whatif --accounts yolo1:5,yolo2:80,cyolo1:80   # What-if: yolo1 โควตาหมด
+```
+
+`blocks.json` 12 บล็อกเขียนจาก `docs/REQUIREMENTS.md` และ `docs/DESIGN.md` ตามกติกาแตกบล็อกของ `dag-planner` (บล็อกแรก = โครงโปรเจกต์ · บล็อกสุดท้าย = รวม + ทดสอบ `exclusive`)
