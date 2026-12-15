@@ -1,0 +1,26 @@
+{
+  "name": "sitegate-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0 --port 3430",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0 --port 3430"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "pg": "8.23.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.15",
+    "@types/pg": "8.15.6",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "postcss": "8.5.35"
+  }
+}

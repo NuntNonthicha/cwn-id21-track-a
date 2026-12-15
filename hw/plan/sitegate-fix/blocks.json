@@ -1,0 +1,65 @@
+{
+  "name": "sitegate-fix",
+  "goal": "ต่อเติมเว็บ SiteGate (แทร็ก A ข้อ 7 · เลขผู้สอบ 21 · ป้ายเครื่อง hw-21a-49ym0p) ใน /workspace/plans/sitegate/app ให้ docker compose up -d --build เปิดได้ครบและ /api/health ตอบ 200 ตามเอกสารใน /workspace/cwn-id21-track-a/hw/docs · รอบก่อนแต่ละบล็อกเขียนได้ไฟล์เดียว จึงขาดโครง Next.js, route และหน้าเว็บส่วนใหญ่",
+  "blocks": [
+    {
+      "id": "F1",
+      "title": "โครง Next.js 15 + Dockerfile + instrumentation + .env.example",
+      "size": "M",
+      "depends_on": [],
+      "skill": "cyolo",
+      "difficulty": 3,
+      "output": "web",
+      "done": "web/package.json · web/tsconfig.json · web/next.config.* (output standalone) · web/Dockerfile · web/app/layout.tsx (มี build-stamp แสดง STUDENT_TAG) · web/instrumentation.ts เริ่ม Dispatcher จาก web/dispatcher/index.ts เมื่อ AI_MODE ตั้งไว้ · /workspace/plans/sitegate/app/.env.example (AI_MODE=mock, STUDENT_TAG=hw-21a-49ym0p, AI_BASE_URL, AI_API_KEY, TEST_KEY, DATABASE_URL) · npm install และ npx tsc --noEmit ผ่านกับไฟล์ที่มีอยู่ · docker compose build web ผ่าน",
+      "detail": "ไฟล์ที่มีอยู่แล้วและผ่านแล้ว ห้ามแก้ความหมาย (แก้ได้เฉพาะ import path หรือ type ให้ compile ผ่าน): docker-compose.yml, web/db/schema.sql, web/lib/rules.ts, web/dispatcher/index.ts, web/app/api/submit/route.ts, web/app/results/page.tsx, web/public/logo.png, mock-ai/*, nginx/nginx.conf, ai/* · อ่าน /workspace/cwn-id21-track-a/hw/docs/DESIGN.md หัวข้อการเปิดระบบ และ /workspace/course/05_Final_Homework/README.md หัวข้อ 'ข้อกำหนดของเว็บเพื่อการตรวจ' · ใช้ lib DB/auth กลางใน web/lib/ ที่ route อื่นใช้ร่วมกัน (เช่น web/lib/db.ts, web/lib/auth.ts) ถ้า submit/route.ts อ้างถึงอยู่แล้วให้สร้างให้ตรง",
+      "exclusive": false,
+      "timeout": 2400
+    },
+    {
+      "id": "F2",
+      "title": "API routes ที่เหลือ (Auth · Results · Override · Report/CSV · Telemetry · Test API · Health)",
+      "size": "L",
+      "depends_on": [
+        "F1"
+      ],
+      "skill": "yolo",
+      "difficulty": 3,
+      "output": "web/app/api",
+      "done": "ทุก route ตาม DESIGN.md มีไฟล์และตอบได้ · /api/health ตอบ 200 · CSV คอลัมน์ตาม G11 · สิทธิ์ตาม G12 · API สำหรับทดสอบตาม README ใช้ TEST_KEY · npx tsc --noEmit ผ่าน",
+      "detail": "ห้ามแก้ web/app/api/submit/route.ts (ผ่านแล้ว 42/42) · ใช้ web/lib/rules.ts, web/lib/db.ts, web/lib/auth.ts และ web/db/schema.sql ที่มีอยู่ · ตามหัวข้อ API และ API สำหรับทดสอบ ใน /workspace/cwn-id21-track-a/hw/docs/DESIGN.md และ README หัวข้อ 'ข้อกำหนดของเว็บเพื่อการตรวจ' · เขียนเฉพาะไฟล์ใต้ web/app/api/ (ไฟล์ใหม่ใน web/lib/ ได้ถ้าจำเป็น)",
+      "exclusive": false,
+      "timeout": 2400
+    },
+    {
+      "id": "F3",
+      "title": "หน้าเว็บที่เหลือพร้อม data-testid (login · submit · telemetry · report · หน้าแรก)",
+      "size": "L",
+      "depends_on": [
+        "F1"
+      ],
+      "skill": "yolo",
+      "difficulty": 3,
+      "output": "web/app",
+      "done": "ทุกหน้าและ data-testid ตามรายการใน DESIGN.md มีครบ · build-stamp แสดง STUDENT_TAG ทุกหน้า · /telemetry เฉพาะผู้ดูแลระบบ · ใช้โลโก้ web/public/logo.png · npx tsc --noEmit ผ่าน",
+      "detail": "ห้ามแก้ web/app/results/page.tsx และทุกไฟล์ใต้ web/app/api/ (บล็อกอื่นเป็นเจ้าของ) · เขียนเฉพาะ page.tsx / component ของหน้าที่ยังไม่มี · ตามหัวข้อหน้าเว็บและ data-testid ใน /workspace/cwn-id21-track-a/hw/docs/DESIGN.md",
+      "exclusive": false,
+      "timeout": 2400
+    },
+    {
+      "id": "F4",
+      "title": "รวมระบบ เปิด docker compose ครบ และ Smoke Test",
+      "size": "M",
+      "depends_on": [
+        "F2",
+        "F3"
+      ],
+      "skill": "review",
+      "difficulty": 3,
+      "output": "TEST.md",
+      "done": "ในโฟลเดอร์ app: cp .env.example .env && docker compose up -d --build เปิดครบ 5 service · curl 127.0.0.1:3430/api/health ได้ 200 ภายใน 600 วินาที · ส่งรายการจำลองตาม /workspace/cwn-id21-track-a/hw/docs/TEST-DATA.md แล้วได้สถานะตรงทุกค่าขอบ · unit test เดิมยังผ่าน · บันทึกผลจริงทับใน TEST.md พร้อมคำสั่งและผล",
+      "detail": "แก้ได้เฉพาะจุดเชื่อมต่อระหว่างไฟล์ (import, env, Dockerfile, compose) ห้ามเขียนกติกาใหม่ · ถ้ายังเปิดไม่ได้ ให้ระบุคำสั่งที่ล้มและข้อความ error ใน TEST.md ตามจริง ห้ามรายงานว่าผ่านถ้าไม่ได้รันจริง",
+      "exclusive": false,
+      "timeout": 2400
+    }
+  ]
+}

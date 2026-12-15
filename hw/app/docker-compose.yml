@@ -1,0 +1,76 @@
+services:
+  web:
+    build:
+      context: ./web
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-sitegate}:${POSTGRES_PASSWORD:-sitegate}@db:5432/${POSTGRES_DB:-sitegate}
+      AI_MODE: ${AI_MODE:-mock}
+      AI_BASE_URL: ${AI_BASE_URL:-http://nginx:8080}
+      AI_API_KEY: ${AI_API_KEY:-hw-mock-api-key}
+      STUDENT_TAG: ${STUDENT_TAG:-hw-21a-49ym0p}
+      TEST_KEY: ${TEST_KEY:-hw-test-key}
+      TZ: ${TZ:-Asia/Bangkok}
+    ports:
+      - "127.0.0.1:3430:3430"
+    depends_on:
+      db:
+        condition: service_healthy
+      nginx:
+        condition: service_started
+    restart: unless-stopped
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-sitegate}
+      POSTGRES_USER: ${POSTGRES_USER:-sitegate}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sitegate}
+      TZ: ${TZ:-Asia/Bangkok}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:1.27-alpine
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./logs:/var/log/nginx
+    depends_on:
+      - mock-ai-0
+      - mock-ai-1
+    restart: unless-stopped
+
+  mock-ai-0:
+    build:
+      context: ./mock-ai
+    environment:
+      AI_API_KEY: ${AI_API_KEY:-hw-mock-api-key}
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+      MOCK_INSTANCE: mock-ai-0
+    expose:
+      - "8101"
+    restart: unless-stopped
+
+  mock-ai-1:
+    build:
+      context: ./mock-ai
+    environment:
+      AI_API_KEY: ${AI_API_KEY:-hw-mock-api-key}
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+      MOCK_INSTANCE: mock-ai-1
+    expose:
+      - "8101"
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

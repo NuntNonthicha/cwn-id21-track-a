@@ -1,0 +1,19 @@
+{
+  "name": "sitegate-fix2",
+  "goal": "แก้ข้อบกพร่อง 4 ข้อของ SiteGate (แทร็ก A ข้อ 7 · ป้ายเครื่อง hw-21a-49ym0p) ใน /workspace/plans/sitegate/app ที่ผู้ตรวจ F4 ของรอบก่อนพบ แล้วทดสอบซ้ำให้สถานะตรงทุกค่าขอบตาม /workspace/cwn-id21-track-a/hw/docs/TEST-DATA.md",
+  "blocks": [
+    {
+      "id": "G1", "title": "แก้ mock-ai (AS-2 · fail2 · poison) · startup race · NGINX /lb/health", "size": "M",
+      "depends_on": [], "skill": "cyolo", "difficulty": 3, "output": ".", "timeout": 2400,
+      "done": "1) mock-ai/server.py ตัดนามสกุลก่อน แล้วจับชื่อทั้งชื่อแบบมี ^…$ ตามรูปแบบ p<P>_nh<NH>_nm<NM>_nv<NV> · ชื่อไม่ตรงรูปแบบหรือค่าเกิน 999 ให้ใช้ค่าตั้งต้น p3_nh0_nm0_nv0 ตาม DESIGN.md (AS-2) และ TEST-DATA.md บรรทัด 13 · 2) mock มีกรณี fail2 (ตอบ 500 สองครั้งแรกตาม X-Attempt) และ poison (ตอบ 500 ทุกครั้ง) ตาม TEST-DATA.md บรรทัด 14 และ G5 · 3) web/instrumentation.ts เรียก (await import('./lib/db')).ensureSchema() ก่อน startDispatcher ภายใน if (process.env.NEXT_RUNTIME === 'nodejs') · 4) nginx/nginx.conf มี location = /lb/health { return 200 '{\"status\":\"ok\",\"service\":\"nginx\"}'; } ก่อน location / และยังมี client_max_body_size 32m; · docker compose up -d --build แล้ว log ของ web ไม่มี relation \"items\" does not exist และ curl 127.0.0.1:8080/lb/health ได้ 200",
+      "detail": "แก้ได้เฉพาะ 4 ไฟล์นี้: mock-ai/server.py, mock-ai/Dockerfile (ถ้าจำเป็น), web/instrumentation.ts, nginx/nginx.conf · ห้ามแก้ไฟล์อื่น (rules.ts, dispatcher, route, page ผ่านแล้ว) · ห้ามใส่ API key จริงใน nginx.conf · อ่านรายงานผู้ตรวจรอบก่อนที่ /workspace/.agent-team/sitegate-fix-20261215-184250/out/F4.r1.review.md และ F4.r2.review.md",
+      "exclusive": false
+    },
+    {
+      "id": "G2", "title": "รวมระบบและทดสอบซ้ำ 26 ค่าขอบ + G5", "size": "M",
+      "depends_on": ["G1"], "skill": "review", "difficulty": 3, "output": "TEST.md", "timeout": 2400, "exclusive": true,
+      "done": "ในโฟลเดอร์ app: cp .env.example .env (ถ้ายังไม่มี) && docker compose up -d --build เปิดครบ 5 service · /api/health 200 · /lb/health 200 · ส่ง 26 รายการตาม TEST-DATA.md §2.1–2.2 ได้สถานะตรง 26/26 · กรณี fail2 จบ OK ที่ attempts=3 และ poison จบ ERROR ที่ attempts=3 ตาม G5 · rules self-test 288 และ dispatcher self-test 55 ยังผ่าน · log ไม่มี startup race · เขียนผลจริงทับ TEST.md พร้อมคำสั่งและผล",
+      "detail": "ห้ามรายงานว่าผ่านถ้าไม่ได้รันจริง · ถ้ายังไม่ผ่าน ให้ระบุคำสั่งที่ล้มและ error ใน TEST.md ตามจริง · เขียนเฉพาะ TEST.md"
+    }
+  ]
+}

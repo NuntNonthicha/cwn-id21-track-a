@@ -75,3 +75,27 @@ python3 $D plan sitegate-whatif --accounts yolo1:5,yolo2:80,cyolo1:80   # What-i
 ```
 
 `blocks.json` 12 บล็อกเขียนจาก `docs/REQUIREMENTS.md` และ `docs/DESIGN.md` ตามกติกาแตกบล็อกของ `dag-planner` (บล็อกแรก = โครงโปรเจกต์ · บล็อกสุดท้าย = รวม + ทดสอบ `exclusive`)
+
+## B3 · ให้ทีมรันจริง
+
+ทีมคือ yolo1 · yolo2 (Claude Code) และ cyolo1 (Codex CLI) ใน container `multi-account` คำสั่งทั้งหมดรันใน container:
+
+```bash
+D=/root/ai-accounts/.Claude/shared/skills/dag-planner/scripts/dagplan.py
+T=/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py
+python3 $T check && python3 $T quota --refresh yolo1 yolo2 cyolo1
+python3 $D plan sitegate --accounts yolo1,yolo2,cyolo1        # โควตาจริง
+python3 $D export sitegate && python3 $D run sitegate --detach  # run sitegate-20261215-180803
+# B02 ไม่มี image_gen · B09 หมดเวลา 600 s → resume run เดิม
+python3 $T run /workspace/.agent-team/sitegate-20261215-180803/graph.json --resume sitegate-20261215-180803 \
+  --workers yolo1,yolo2,cyolo1 --set "B02.prompt=<prompt เดิม> · ถ้าไม่มี image_gen ให้วาดด้วย Python ไลบรารีมาตรฐาน (zlib + struct) …" \
+  --set B09.timeout=1800 --set B08.timeout=1800 --set B12.timeout=1800 --set B11.timeout=1200
+python3 $D report sitegate
+# run ต่อ: output แบบโฟลเดอร์ (plan/sitegate-fix/blocks.json · plan/sitegate-fix2/blocks.json)
+python3 $D dag sitegate-fix --blocks /workspace/plans/sitegate-fix-blocks.json && python3 $D plan sitegate-fix --accounts yolo1,yolo2,cyolo1 \
+  && python3 $D export sitegate-fix && python3 $D run sitegate-fix --detach && python3 $D report sitegate-fix
+python3 $D dag sitegate-fix2 --blocks /workspace/plans/sitegate-fix2-blocks.json && python3 $D plan sitegate-fix2 --accounts yolo1,yolo2,cyolo1 \
+  && python3 $D export sitegate-fix2 && python3 $D run sitegate-fix2 --detach && python3 $D report sitegate-fix2
+```
+
+Prompt ของแต่ละบล็อกสร้างจาก `blocks.json` โดย `dagplan.py export` และเก็บไว้ใน `graph.json` ของแต่ละ run
