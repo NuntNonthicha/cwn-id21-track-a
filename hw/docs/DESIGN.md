@@ -2,7 +2,7 @@
 
 **ระบบ:** SiteGate — ตรวจอุปกรณ์ความปลอดภัยหน้าประตูไซต์ (`Person` · `NO-Hardhat` · `NO-Mask` · `NO-Safety Vest`)  
 **แทร็ก:** A · YOLO11s Fine-tune · FastAPI Micro-batching · NGINX 1.27 `least_conn` + Passive Failover  
-**เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`STUDENT_TAG`):** `hw-21a-<nonce6>` (รอ nonce จากผู้สอนวัน T0)  
+**เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`STUDENT_TAG`):** `hw-21a-49ym0p` (รอ nonce จากผู้สอนวัน T0)  
 **อ้างอิง:** [REQUIREMENTS.md](REQUIREMENTS.md) · [USER-STORIES.md](USER-STORIES.md) · `problems/07_sitegate.md` · `README.md` โจทย์กลาง
 
 ---
@@ -11,7 +11,7 @@
 
 ระบบมี 2 ฝั่งที่คุยกันด้วย HTTP โดยตรง **ไม่มีโบรกเกอร์ข้อความ**:
 1. **เครื่องเรา** (`hw/app/docker-compose.yml`): `web` (Next.js พอร์ต `3430` + Dispatcher ใน process เดียวกัน) · `db` (PostgreSQL = ข้อมูลหลัก + Outbox) · ชุดโหมดจำลอง `nginx` + `mock-ai-0` + `mock-ai-1`
-2. **เครื่องที่เช่า** (1 โหนด × 2 GPU VRAM ≥ 24 GB · ป้าย `hw-21a-<nonce6>`): NGINX 1.27 พอร์ต `8080` (พอร์ตเดียวที่เปิดออกอินเทอร์เน็ต) → FastAPI micro-batching พอร์ต `8101–8104` (`CUDA_VISIBLE_DEVICES=0`) และ `8201–8204` (`CUDA_VISIBLE_DEVICES=1`)
+2. **เครื่องที่เช่า** (1 โหนด × 2 GPU VRAM ≥ 24 GB · ป้าย `hw-21a-49ym0p`): NGINX 1.27 พอร์ต `8080` (พอร์ตเดียวที่เปิดออกอินเทอร์เน็ต) → FastAPI micro-batching พอร์ต `8101–8104` (`CUDA_VISIBLE_DEVICES=0`) และ `8201–8204` (`CUDA_VISIBLE_DEVICES=1`)
 
 ```mermaid
 flowchart LR
@@ -314,7 +314,7 @@ stateDiagram-v2
 ### 5.5 NGINX config และรูปแบบล็อก
 
 ```nginx
-log_format hw '$request_id|$msec|$upstream_addr|$upstream_response_time|$request_time|$status|$request_method|$uri|hw-21a-<nonce6>';
+log_format hw '$request_id|$msec|$upstream_addr|$upstream_response_time|$request_time|$status|$request_method|$uri|hw-21a-49ym0p';
 access_log /root/hw/results/serving/nginx_access.log hw;   # โหมดจำลอง: mount ออกมาที่ hw/app/logs/nginx_access.log
 error_log  /root/hw/results/serving/nginx_error.log warn;
 
@@ -443,7 +443,7 @@ cp .env.example .env
 docker compose up -d --build
 ```
 - หลังคำสั่งที่ 3 จบ `GET http://127.0.0.1:3430/api/health` ตอบ 200 `{"status":"ok"}` ภายใน **600 วินาที** โดยไม่ต้องแก้ไฟล์ใด (`web` รอ `db` healthy แล้ว migrate + seed เอง)
-- `hw/app/.env.example` (โหมดจำลอง): `AI_MODE=mock` · `AI_BASE_URL=http://nginx:8080` · `AI_API_KEY=hw-mock-api-key` · `ENABLE_TEST_API=1` · `TEST_KEY=hw-test-key` · `BUG_MODE=0` · `MOCK_DELAY_MS=200` · `STUDENT_TAG=hw-21a-<nonce6>` · `VAST_INSTANCE_ID=` (ว่างในโหมดจำลอง) · `TZ=Asia/Bangkok`
+- `hw/app/.env.example` (โหมดจำลอง): `AI_MODE=mock` · `AI_BASE_URL=http://nginx:8080` · `AI_API_KEY=hw-mock-api-key` · `ENABLE_TEST_API=1` · `TEST_KEY=hw-test-key` · `BUG_MODE=0` · `MOCK_DELAY_MS=200` · `STUDENT_TAG=hw-21a-49ym0p` · `VAST_INSTANCE_ID=` (ว่างในโหมดจำลอง) · `TZ=Asia/Bangkok`
 - ชื่อ service ใน `docker-compose.yml`: `web` · `db` · `nginx` · `mock-ai-0` · `mock-ai-1` (Dispatcher รันใน process ของ `web` ไม่เพิ่ม service)
 - NGINX โหมดจำลอง: `least_conn` + Failover (`proxy_next_upstream error timeout non_idempotent` · `max_fails=1 fail_timeout=10s`) + `log_format hw` เขียนที่ `hw/app/logs/nginx_access.log` (bind mount)
 - ชุด 30 รายการได้สถานะสุดท้ายครบภายใน **60 วินาที** (200 ms ต่อรายการ ÷ 4 worker × 2 upstream ≈ 2 วินาที)
@@ -518,7 +518,7 @@ docker compose up -d --build
 ```text
 hw/app/
 ├── docker-compose.yml     # web (3430) · db · nginx (8080) · mock-ai-0 · mock-ai-1
-├── .env.example           # AI_MODE=mock · STUDENT_TAG=hw-21a-<nonce6> · TEST_KEY=hw-test-key
+├── .env.example           # AI_MODE=mock · STUDENT_TAG=hw-21a-49ym0p · TEST_KEY=hw-test-key
 ├── logs/                  # nginx_access.log · nginx_error.log (โหมดจำลอง)
 ├── nginx/                 # nginx.conf.template (least_conn + failover + log_format hw)
 ├── mock-ai/               # server ตอบจากชื่อไฟล์ p<P>_nh<NH>_nm<NM>_nv<NV> · poison · fail2

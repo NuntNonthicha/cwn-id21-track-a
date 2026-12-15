@@ -1,6 +1,6 @@
 # PLAN · sitegate
 
-**โจทย์:** สร้างระบบ SiteGate (แทร็ก A ข้อ 7 · เลขผู้สอบ 21 · ป้ายเครื่อง hw-21a-<nonce6>) ครบทั้งเว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 และชุด AI: เทรน YOLO11s (≤ 60 นาที), Serving FastAPI Micro-batching 2 GPU หลัง NGINX least_conn, eval/loadgen/failover และ Live Training Dashboard ตามเอกสารใน /workspace/cwn-id21-track-a/hw/docs
+**โจทย์:** สร้างระบบ SiteGate (แทร็ก A ข้อ 7 · เลขผู้สอบ 21 · ป้ายเครื่อง hw-21a-49ym0p) ครบทั้งเว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 และชุด AI: เทรน YOLO11s (≤ 60 นาที), Serving FastAPI Micro-batching 2 GPU หลัง NGINX least_conn, eval/loadgen/failover และ Live Training Dashboard ตามเอกสารใน /workspace/cwn-id21-track-a/hw/docs
 
 วางแผนเมื่อ 14/12/2026 17:02 · MAX_AGENTS 6 · บัญชี cyolo1, yolo1, yolo2 · ตัวปรับเวลา k (ยังไม่มี calib.json → k=1)
 

@@ -2,7 +2,7 @@
 
 **ระบบ:** SiteGate — ตรวจอุปกรณ์ความปลอดภัย 3 อย่างของคนงานหน้าประตูไซต์ (หมวกนิรภัย · หน้ากาก · เสื้อสะท้อนแสง)  
 **แทร็ก:** A (YOLO11s Fine-tune · FastAPI Micro-batching · NGINX `least_conn`)  
-**เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`tag`):** `hw-21a-<nonce6>` · **Nonce / SEED:** ยังไม่ได้รับ (ผู้สอนแจกวัน T0 · SEED = `int(sha256(NONCE)[:8], 16)`)  
+**เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`tag`):** `hw-21a-49ym0p` · **Nonce / SEED:** ยังไม่ได้รับ (ผู้สอนแจกวัน T0 · SEED = `int(sha256(NONCE)[:8], 16)`)  
 **อ้างอิง:** [USER-STORIES.md](USER-STORIES.md) · `problems/07_sitegate.md` (อ้างเป็น `โจทย์ Lxx`) · `README.md` โจทย์กลาง (อ้างเป็น `README Lxx`)
 
 ---
@@ -93,7 +93,7 @@
 | **NFR-03** | Failover | แบบที่ 3 หยุด process กลุ่ม GPU 1 (พอร์ต `82xx`) ที่วินาทีที่ 30 (±2) ของการยิง 90 วินาที ด้วยผู้ใช้ `N_f = max(1, ⌊ความจุแบบที่ 3 × 0.5⌋)` → **error ในช่วง [40, 90) = 0** · โหมดจำลอง: `docker compose stop mock-ai-1` → รอ 10 วินาที → ส่ง 20 รายการ → ไม่ใช่ `ERROR` ครบ 20 | README L495–504 · L805 · บทสัมภาษณ์ L95 |
 | **NFR-04** | เวลาเปิดระบบและความเร็วโหมดจำลอง | `docker compose up -d --build` แล้ว `GET /api/health` ตอบ 200 ภายใน **600 วินาที** · ชุด 30 รายการได้สถานะสุดท้ายครบภายใน **60 วินาที** (`MOCK_DELAY_MS=200`) | README L737 · L741 |
 | **NFR-05** | ความปลอดภัย | ทุกคำขอ Dispatcher → NGINX มี `Authorization: Bearer <AI_API_KEY>` NGINX ตอบ 401 เมื่อขาดหรือผิด · ไม่ commit `.env` · ไม่เขียน API key/รหัสผ่านลง log · cookie `HttpOnly` + `SameSite=Lax` · Test API เปิดเฉพาะ `ENABLE_TEST_API=1` และต้องมี `X-Test-Key` · NGINX พอร์ต `8080` เป็นพอร์ตเดียวที่เปิดออกอินเทอร์เน็ต | บทสัมภาษณ์ L95 · README L256 · L759 |
-| **NFR-06** | ความถูกต้องและร่องรอย | Outbox ใช้ `FOR UPDATE SKIP LOCKED` · ตรวจ G6 ใต้ `pg_advisory_xact_lock` · `overrides` เพิ่มอย่างเดียว · `original_status` เขียนครั้งเดียว · `X-Request-Id`/`X-Upstream` บันทึกตามที่ได้รับ ไม่สร้างเอง · ล็อก NGINX ใช้ `log_format hw` ปิดท้ายด้วยป้าย `hw-21a-<nonce6>` ไฟล์เดียวไม่หมุน | README L688–690 · บทสัมภาษณ์ L63 |
+| **NFR-06** | ความถูกต้องและร่องรอย | Outbox ใช้ `FOR UPDATE SKIP LOCKED` · ตรวจ G6 ใต้ `pg_advisory_xact_lock` · `overrides` เพิ่มอย่างเดียว · `original_status` เขียนครั้งเดียว · `X-Request-Id`/`X-Upstream` บันทึกตามที่ได้รับ ไม่สร้างเอง · ล็อก NGINX ใช้ `log_format hw` ปิดท้ายด้วยป้าย `hw-21a-49ym0p` ไฟล์เดียวไม่หมุน | README L688–690 · บทสัมภาษณ์ L63 |
 | **NFR-07** | ทำซ้ำได้และไม่รั่ว | SEED จาก nonce ใช้ทุกไลบรารี · ห้ามใช้ Test Set (82 ภาพ) และชุดวัดผลลับในการเทรน/เลือก checkpoint/เลือก `conf_threshold` · ห้ามใช้ `best.pt` ของบทเรียน · ช่วง `train` ≤ **60 นาที** · ≥ **10 epoch** | โจทย์ L105–107 · L133–135 · README L333–334 |
 | **NFR-08** | ทดสอบได้ | ทุกหน้ามี `data-testid` และ `data-*` ครบตามข้อกำหนดของเว็บ · ค่าคงที่ของกติกาอยู่ใน `web/lib/rules.ts` ไฟล์เดียว (ทดสอบหน่วยได้ และ `BUG_MODE` แก้จุดเดียว) · `/results` ≥ 300 แถวหน้าเดียว | README L766–787 |
 

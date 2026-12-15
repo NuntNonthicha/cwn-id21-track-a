@@ -1,7 +1,7 @@
 # Test Plan · SiteGate (โจทย์ 7) — ระยะ D2
 
 **ระบบ:** SiteGate — ตรวจอุปกรณ์ความปลอดภัย 3 อย่างหน้าประตูไซต์ (`P` · `NH` · `NM` · `NV`)  
-**แทร็ก:** A · **เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`STUDENT_TAG`):** `hw-21a-<nonce6>` (ยังไม่ได้รับ nonce)  
+**แทร็ก:** A · **เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`STUDENT_TAG`):** `hw-21a-49ym0p` (ยังไม่ได้รับ nonce)  
 **อ้างอิง:** [REQUIREMENTS.md](../docs/REQUIREMENTS.md) (FR-01–FR-15 · G1–G12 · R1–R4) · [USER-STORIES.md](../docs/USER-STORIES.md) (US-01–US-22) · [DESIGN.md](../docs/DESIGN.md) §6–§7 · [TEST-DATA.md](../docs/TEST-DATA.md) · `problems/07_sitegate.md` หัวข้อ 9 · `README.md` ระยะ D (L436–445) · ข้อกำหนดของเว็บ (L725–808) · เพดานขนาด GIF (L632–639) · เกณฑ์ D2 (L970–973)
 
 > **หมายเหตุก่อนอ่าน**
@@ -180,7 +180,7 @@
 - **อ้างอิง:** FR-04 · G5 · US-07 · NFR-06
 - **เงื่อนไขก่อน:** `AI_MODE=mock` · S-RESET · S-LOGIN(`staff1`) · อ่านจำนวนบรรทัดของ `hw/app/logs/nginx_access.log` ไว้เป็น `L0`
 - **ขั้นตอน:** S-SUBMIT(`p5_nh0_nm0_nv0_poison.jpg`) → S-WAIT(1) → รอเพิ่ม 5 วินาที → นับบรรทัดใหม่ → S-SUBMIT(`p5_nh0_nm0_nv0_poison.jpg`) อีกครั้ง → S-WAIT(2)
-- **ผลที่คาด:** หลังส่งครั้งแรก บรรทัดใหม่ในล็อก = **3** พอดี ทุกบรรทัดช่องที่ 6 (`$status`) = `500` ช่องที่ 8 = `/v1/detect` ช่องที่ 9 = `hw-21a-<nonce6>` · ส่งซ้ำได้ HTTP **201** · มี `result-row` `data-item="p5_nh0_nm0_nv0_poison.jpg"` **2** แถว ทั้งคู่ `ERROR` `data-attempts="3"` · บรรทัดใหม่รวม = **6**
+- **ผลที่คาด:** หลังส่งครั้งแรก บรรทัดใหม่ในล็อก = **3** พอดี ทุกบรรทัดช่องที่ 6 (`$status`) = `500` ช่องที่ 8 = `/v1/detect` ช่องที่ 9 = `hw-21a-49ym0p` · ส่งซ้ำได้ HTTP **201** · มี `result-row` `data-item="p5_nh0_nm0_nv0_poison.jpg"` **2** แถว ทั้งคู่ `ERROR` `data-attempts="3"` · บรรทัดใหม่รวม = **6**
 - **ความสำคัญ:** P2 · **GIF:** `evidence/gif/TC-G5-2.gif`
 
 ### 4.5 G6 · เพดาน 429 · telemetry (4 ข้อ)
@@ -318,7 +318,7 @@
 - **อ้างอิง:** FR-09 · FR-12 · FR-15 · US-19 · NFR-04 · NFR-06 · V15
 - **เงื่อนไขก่อน:** `AI_MODE=mock` · S-RESET · จดจำนวนบรรทัด `hw/app/logs/nginx_access.log` เป็น `L0`
 - **ขั้นตอน:** S-LOGIN(`staff1`) → S-SUBMIT(`p5_nh0_nm0_nv0_lb01..lb30.jpg`) → S-WAIT(30) → S-LOGIN(`admin1`) `/telemetry` → อ่านบรรทัดล็อกใหม่
-- **ผลที่คาด:** ครบ 30 แถว `OK` ภายใน **60 วินาที** · `upstream-row` = **2** แถว `data-count` > 0 ทั้งคู่ ผลรวม = **30** · `data-state="up"` · บรรทัดล็อกใหม่ `/v1/detect` สถานะ 200 = **30** มีที่อยู่ upstream ต่างกัน **2** ค่า · ทุกบรรทัดมี 9 ช่องคั่นด้วย `|` และลงท้าย `|hw-21a-<nonce6>` · `data-upstream` ของ `result-row` อยู่ในชุดที่อยู่เดียวกับ `upstream-row`
+- **ผลที่คาด:** ครบ 30 แถว `OK` ภายใน **60 วินาที** · `upstream-row` = **2** แถว `data-count` > 0 ทั้งคู่ ผลรวม = **30** · `data-state="up"` · บรรทัดล็อกใหม่ `/v1/detect` สถานะ 200 = **30** มีที่อยู่ upstream ต่างกัน **2** ค่า · ทุกบรรทัดมี 9 ช่องคั่นด้วย `|` และลงท้าย `|hw-21a-49ym0p` · `data-upstream` ของ `result-row` อยู่ในชุดที่อยู่เดียวกับ `upstream-row`
 - **ความสำคัญ:** P1 · **GIF:** `evidence/gif/TC-LB-1.gif`
 
 #### TC-FO-1 · หยุด `mock-ai-1` แล้วไม่มี ERROR (V16)
@@ -355,7 +355,7 @@
 - **อ้างอิง:** FR-15 · US-20 · NFR-01 · NFR-03
 - **เงื่อนไขก่อน:** ระยะ C จบแล้ว · ไม่ต้องเปิดเว็บ
 - **ขั้นตอน:** Playwright test (Node `fs`) อ่าน `hw/results/serving/summary.json` · `nginx_access.log` · `hw/results/quality/baseline_predictions.jsonl` · `predictions.jsonl` → แสดงผลด้วย `page.setContent` เพื่ออัด GIF
-- **ผลที่คาด:** `summary.json` `slo` = p95 500 ms และ error rate < 1% · ทุก level ที่ `pass: true` ใน `c1` `c2` `c3` มี `p95_ms` ≤ **500** และ `error_rate_pct` < **1** · `failover.errors_40_90` = **0** · predictions ทั้ง 2 ไฟล์ = **150** บรรทัด · ทุกบรรทัดของ `nginx_access.log` มี 9 ช่องและลงท้าย `|hw-21a-<nonce6>` (ถ้า failover ไม่ผ่าน บันทึกตามจริง ไม่แก้ตัวเลข)
+- **ผลที่คาด:** `summary.json` `slo` = p95 500 ms และ error rate < 1% · ทุก level ที่ `pass: true` ใน `c1` `c2` `c3` มี `p95_ms` ≤ **500** และ `error_rate_pct` < **1** · `failover.errors_40_90` = **0** · predictions ทั้ง 2 ไฟล์ = **150** บรรทัด · ทุกบรรทัดของ `nginx_access.log` มี 9 ช่องและลงท้าย `|hw-21a-49ym0p` (ถ้า failover ไม่ผ่าน บันทึกตามจริง ไม่แก้ตัวเลข)
 - **ความสำคัญ:** P3 · **GIF:** `evidence/gif/TC-SERVE-1.gif`
 
 ---
