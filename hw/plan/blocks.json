@@ -67,7 +67,7 @@
       "difficulty": 2,
       "output": "nginx/nginx.conf",
       "done": "mock-ai ตอบ raw ตาม schema แทร็ก A จากชื่อไฟล์ p<P>_nh<NH>_nm<NM>_nv<NV> (ชื่อแบบอื่น = p3_nh0_nm0_nv0) · NGINX least_conn + Failover ตรวจ API key แนบ X-Upstream/X-Request-Id และเขียนล็อกตาม log_format ของ README",
-      "detail": "รูปแบบจำลองในหัวข้อ 4 ของ /workspace/course/05_Final_Homework/problems/07_sitegate.md · log_format ตาม /workspace/course/05_Final_Homework/README.md หัวข้อ 'รูปแบบล็อก NGINX' · proxy_next_upstream error timeout non_idempotent",
+      "detail": "รูปแบบจำลองในหัวข้อ 4 ของ /workspace/course/05_Final_Homework/problems/07_sitegate.md · log_format ตาม /workspace/course/05_Final_Homework/README.md หัวข้อ 'รูปแบบล็อก NGINX' · proxy_next_upstream error timeout non_idempotent · [กติกา T0 15 ธ.ค.] NGINX ≥ 1.18 · ใส่ client_max_body_size 32m; · nginx.conf ที่ commit ห้ามมี API key จริง (ใช้ตัวแทนแล้วแทนค่าตอนเปิดเครื่อง) · x_upstream อาจมีหลายที่อยู่คั่นด้วยจุลภาค ให้ parser รองรับ",
       "exclusive": false
     },
     {
@@ -129,7 +129,7 @@
       "difficulty": 3,
       "output": "ai/train/train.py",
       "done": "สคริปต์ดาวน์โหลด construction-site-safety รุ่น 28 (ROBOFLOW_API_KEY) · split.json train 2,605 / val 114 ไม่แตะ Test Set · เทรน yolo11s.pt ≥ 10 epoch seed จาก NONCE · บันทึก baseline.pt เมื่อจบ epoch 3 · หยุดเองก่อน 40 นาที · เขียน train-log.csv val-log.csv (ts_utc, tag) curves.png model-card.json train-config.json DATA-CARD.md · ทดสอบ 1 epoch บน CPU ด้วยข้อมูลชุดเล็กได้",
-      "detail": "ตามหัวข้อ 2–3 และ 6 ของ problems/07_sitegate.md และ /workspace/course/05_Final_Homework/README.md หัวข้อระยะ M, 'ค่าที่ได้จาก nonce', 'รูปแบบของไฟล์ผล' · SEED = int(sha256(NONCE)[:8],16) · ยึดชื่อคลาสไม่ใช่เลขคลาส · วัด f1_no_hardhat ของ baseline และ trained บน validation → val_predictions.jsonl · ไฟล์ผลเขียนลง ~/hw/results/train/",
+      "detail": "ตามหัวข้อ 2–3 และ 6 ของ problems/07_sitegate.md และ /workspace/course/05_Final_Homework/README.md หัวข้อระยะ M, 'ค่าที่ได้จาก nonce', 'รูปแบบของไฟล์ผล' · SEED = int(sha256(NONCE)[:8],16) · ยึดชื่อคลาสไม่ใช่เลขคลาส · วัด f1_no_hardhat ของ baseline และ trained บน validation → val_predictions.jsonl · ไฟล์ผลเขียนลง ~/hw/results/train/ · [กติกา T0] ตรึงรุ่นไลบรารีให้ตรงกับเครื่องเช่า (Ultralytics) · ตรวจพื้นที่ดิสก์ก่อนเทรน",
       "exclusive": false
     },
     {
@@ -143,7 +143,7 @@
       "difficulty": 3,
       "output": "ai/serve/cluster.sh",
       "done": "cluster.sh start c1|c2|c3 และ kill-gpu 1 ทำงานได้ · process กลุ่ม GPU 0 ตั้ง CUDA_VISIBLE_DEVICES=0 กลุ่ม GPU 1 ตั้ง =1 · nginx.conf nginx_c1.conf nginx_c2.conf ตรวจ API key, least_conn, log_format ของ README · micro-batching MAX_BATCH/รอ ms ตั้งได้ด้วย env",
-      "detail": "ตาม /workspace/course/05_Final_Homework/README.md หัวข้อ '2 แทร็ก' และ 'การวัด Serving' (c1 = 1 process MAX_BATCH=1 · c2 = 1 process micro-batching · c3 = หลาย process 2 GPU) · ตอบ raw ตาม schema แทร็ก A",
+      "detail": "ตาม /workspace/course/05_Final_Homework/README.md หัวข้อ '2 แทร็ก' และ 'การวัด Serving' (c1 = 1 process MAX_BATCH=1 · c2 = 1 process micro-batching · c3 = หลาย process 2 GPU) · ตอบ raw ตาม schema แทร็ก A · [กติกา T0 15 ธ.ค.] NGINX ≥ 1.18 · ใส่ client_max_body_size 32m; · nginx.conf ที่ commit ห้ามมี API key จริง (ใช้ตัวแทนแล้วแทนค่าตอนเปิดเครื่อง) · x_upstream อาจมีหลายที่อยู่คั่นด้วยจุลภาค ให้ parser รองรับ · เครื่องเช่า: ระวังรุ่น image vastai/pytorch และรุ่น Ultralytics · ตรวจพื้นที่ดิสก์ก่อนเริ่ม",
       "exclusive": false
     },
     {
@@ -158,7 +158,7 @@
       "difficulty": 3,
       "output": "ai/loadgen/loadgen.py",
       "done": "eval ส่ง hidden_eval ตาม ORDER ผ่าน 127.0.0.1:8080 พร้อมกัน 4 คำขอ เขียน baseline_predictions.jsonl / predictions.jsonl ตาม schema · loadgen closed-loop ขั้น N ของแทร็ก A กติกาหยุด SLO p95 ≤ 500 ms เขียน loadgen_raw.jsonl และ summary.json ตามนิยามของ hw_checker · failover 90 วินาที หยุด 82xx ที่วินาทีที่ 30 · dashboard จับภาพทุก 20 วินาที (Vast.ai · nvidia-smi · กราฟ loss/f1 ในภาพเดียว)",
-      "detail": "ตาม /workspace/course/05_Final_Homework/README.md หัวข้อ 'การวัดคุณภาพบนชุดวัดผลลับ', 'การวัด Serving', 'ระบบหลักฐาน' ขั้นที่ 4–5 · percentile แบบ nearest-rank · ผู้ใช้ u คำขอ j ใช้ ORDER[(u+j) % len]",
+      "detail": "ตาม /workspace/course/05_Final_Homework/README.md หัวข้อ 'การวัดคุณภาพบนชุดวัดผลลับ', 'การวัด Serving', 'ระบบหลักฐาน' ขั้นที่ 4–5 · percentile แบบ nearest-rank · ผู้ใช้ u คำขอ j ใช้ ORDER[(u+j) % len] · [กติกา T0] ล็อกเริ่มตอน eval ได้ · ล็อกใหญ่เกิน 50 MB ให้ gzip · failover: นับคำขอที่ค้างอยู่ระหว่างทาง ต้องอยู่ในช่วง [30,40) และเวลาใน error log ±1 วินาที · t_first = chunk แรกที่มีข้อความคำตอบ · หยุด recorder ด้วย kill <pid> (ห้าม -9) แล้วรอบรรทัด exit on signal ... final_push=ok",
       "exclusive": false
     },
     {
