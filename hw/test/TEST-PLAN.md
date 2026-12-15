@@ -1,7 +1,7 @@
 # Test Plan · SiteGate (โจทย์ 7) — ระยะ D2
 
 **ระบบ:** SiteGate — ตรวจอุปกรณ์ความปลอดภัย 3 อย่างหน้าประตูไซต์ (`P` · `NH` · `NM` · `NV`)  
-**แทร็ก:** A · **เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`STUDENT_TAG`):** `hw-21a-49ym0p` (ยังไม่ได้รับ nonce)  
+**แทร็ก:** A · **เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`STUDENT_TAG`):** `hw-21a-49ym0p`  
 **อ้างอิง:** [REQUIREMENTS.md](../docs/REQUIREMENTS.md) (FR-01–FR-15 · G1–G12 · R1–R4) · [USER-STORIES.md](../docs/USER-STORIES.md) (US-01–US-22) · [DESIGN.md](../docs/DESIGN.md) §6–§7 · [TEST-DATA.md](../docs/TEST-DATA.md) · `problems/07_sitegate.md` หัวข้อ 9 · `README.md` ระยะ D (L436–445) · ข้อกำหนดของเว็บ (L725–808) · เพดานขนาด GIF (L632–639) · เกณฑ์ D2 (L970–973)
 
 > **หมายเหตุก่อนอ่าน**
@@ -355,7 +355,7 @@
 - **อ้างอิง:** FR-15 · US-20 · NFR-01 · NFR-03
 - **เงื่อนไขก่อน:** ระยะ C จบแล้ว · ไม่ต้องเปิดเว็บ
 - **ขั้นตอน:** Playwright test (Node `fs`) อ่าน `hw/results/serving/summary.json` · `nginx_access.log` · `hw/results/quality/baseline_predictions.jsonl` · `predictions.jsonl` → แสดงผลด้วย `page.setContent` เพื่ออัด GIF
-- **ผลที่คาด:** `summary.json` `slo` = p95 500 ms และ error rate < 1% · ทุก level ที่ `pass: true` ใน `c1` `c2` `c3` มี `p95_ms` ≤ **500** และ `error_rate_pct` < **1** · `failover.errors_40_90` = **0** · predictions ทั้ง 2 ไฟล์ = **150** บรรทัด · ทุกบรรทัดของ `nginx_access.log` มี 9 ช่องและลงท้าย `|hw-21a-49ym0p` (ถ้า failover ไม่ผ่าน บันทึกตามจริง ไม่แก้ตัวเลข)
+- **ผลที่คาด:** `summary.json` `slo` = p95 500 ms และ error rate < 1% · ทุก level ที่ `pass: true` ใน `c1` `c2` `c3` มี `p95_ms` ≤ **500** และ `error_rate_pct` < **1** · `failover.errors_40_90` = **0** · predictions ทั้ง 2 ไฟล์ = **82** บรรทัด · ทุกบรรทัดของ `nginx_access.log` มี 9 ช่องและลงท้าย `|hw-21a-49ym0p` (ถ้า failover ไม่ผ่าน บันทึกตามจริง ไม่แก้ตัวเลข)
 - **ความสำคัญ:** P3 · **GIF:** `evidence/gif/TC-SERVE-1.gif`
 
 ---

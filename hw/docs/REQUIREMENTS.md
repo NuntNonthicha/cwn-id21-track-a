@@ -2,7 +2,7 @@
 
 **ระบบ:** SiteGate — ตรวจอุปกรณ์ความปลอดภัย 3 อย่างของคนงานหน้าประตูไซต์ (หมวกนิรภัย · หน้ากาก · เสื้อสะท้อนแสง)  
 **แทร็ก:** A (YOLO11s Fine-tune · FastAPI Micro-batching · NGINX `least_conn`)  
-**เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`tag`):** `hw-21a-49ym0p` · **Nonce / SEED:** ยังไม่ได้รับ (ผู้สอนแจกวัน T0 · SEED = `int(sha256(NONCE)[:8], 16)`)  
+**เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`tag`):** `hw-21a-49ym0p` · **Nonce / SEED:** ได้รับวัน T0 แล้ว · SEED = `13622113` (`int(sha256(NONCE)[:8], 16)`)  
 **อ้างอิง:** [USER-STORIES.md](USER-STORIES.md) · `problems/07_sitegate.md` (อ้างเป็น `โจทย์ Lxx`) · `README.md` โจทย์กลาง (อ้างเป็น `README Lxx`)
 
 ---
@@ -40,7 +40,7 @@
 | **FR-12** | โหมดจำลองและ Test API | `AI_MODE=mock`: `nginx` + `mock-ai-0` + `mock-ai-1` ตอบจากชื่อไฟล์ `p<P>_nh<NH>_nm<NM>_nv<NV>` (ค่าตั้งต้น `p3_nh0_nm0_nv0`) · `poison` → 500 ทุกครั้ง · `fail2` → 500 ใน 2 ครั้งแรก · `POST /api/test/reset` และ `POST /api/test/dispatcher` เมื่อ `ENABLE_TEST_API=1` + `X-Test-Key: hw-test-key` |
 | **FR-13** | `BUG_MODE=1` | ทำให้กติกาผิดที่ค่าขอบ 3 ข้อตาม `BUGS-SECRET.md` โดยไม่มีคำใบ้บนหน้าเว็บ |
 | **FR-14** | เตรียมข้อมูลและเทรน (`ai/train/`) | ดาวน์โหลด `construction-site-safety` รุ่น 28 (YOLO format) · Training Set 2,605 ภาพ · Validation Set 114 ภาพ · ไม่ใช้ Test Set 82 ภาพ · เทรน `yolo11s.pt` ครบ 10 คลาส ≥ 10 epoch ช่วง `train` ≤ 60 นาที · บันทึก `baseline.pt` เมื่อจบ epoch 3 และ `best.pt` · เขียน `split.json` `train-config.json` `train-log.csv` `val-log.csv` `model-card.json` และสำเนา `data.yaml` |
-| **FR-15** | Serving บน 2 GPU และชุดวัดผล (`ai/serving/`, `ai/bench/`) | FastAPI micro-batching พอร์ต `8101–8104` (GPU 0) และ `8201–8204` (GPU 1) หลัง NGINX 1.27 พอร์ต `8080` · สคริปต์วัดคุณภาพชุดลับ 150 ภาพ (`baseline_predictions.jsonl` · `predictions.jsonl`) · `loadgen` c1/c2/c3 · ทดสอบ Failover |
+| **FR-15** | Serving บน 2 GPU และชุดวัดผล (`ai/serving/`, `ai/bench/`) | FastAPI micro-batching พอร์ต `8101–8104` (GPU 0) และ `8201–8204` (GPU 1) หลัง NGINX 1.27 พอร์ต `8080` · สคริปต์วัดคุณภาพชุดลับ 82 ภาพ (`baseline_predictions.jsonl` · `predictions.jsonl`) · `loadgen` c1/c2/c3 · ทดสอบ Failover |
 
 ---
 
@@ -89,7 +89,7 @@
 | รหัส | หมวด | ข้อกำหนดและตัวเลข | ที่มา |
 |---|---|---|---|
 | **NFR-01** | Serving SLO | ทุกขั้นโหลดที่นับว่าผ่าน: **p95 ของ `latency_ms` ≤ 500 ms** และ **error rate < 1%** · วัดตาม protocol แทร็ก A (warm-up 10 วินาที + วัด 60 วินาที · ยิงผ่าน `http://127.0.0.1:8080` · timeout 60 วินาที · percentile แบบ nearest-rank บนคำขอที่สำเร็จ) | โจทย์ L231–232 (หัวข้อ 8) · บทสัมภาษณ์ L83 · L85 · README L466–493 |
-| **NFR-02** | คุณภาพโมเดล | บนชุดวัดผลลับ 150 ภาพ: **`f1_no_hardhat` ของโมเดลที่เทรน ≥ 0.800** และ **`f1_no_hardhat` ของโมเดลที่เทรน − ของ Baseline ≥ 0.050** (Baseline = checkpoint จบ epoch ที่ 3 ของการเทรนครั้งเดียวกัน ใช้ `conf_threshold` และ `imgsz` เดียวกัน) · ทศนิยม 3 ตำแหน่ง · เทียบด้วยจำนวนเต็ม (800 ในหน่วย 0.001 และ 50) | โจทย์ L219–220 (หัวข้อ 7) · L133 · L206 · บทสัมภาษณ์ L89 |
+| **NFR-02** | คุณภาพโมเดล | บนชุดวัดผลลับ 82 ภาพ: **`f1_no_hardhat` ของโมเดลที่เทรน ≥ 0.800** และ **`f1_no_hardhat` ของโมเดลที่เทรน − ของ Baseline ≥ 0.050** (Baseline = checkpoint จบ epoch ที่ 3 ของการเทรนครั้งเดียวกัน ใช้ `conf_threshold` และ `imgsz` เดียวกัน) · ทศนิยม 3 ตำแหน่ง · เทียบด้วยจำนวนเต็ม (800 ในหน่วย 0.001 และ 50) | โจทย์ L219–220 (หัวข้อ 7) · L133 · L206 · บทสัมภาษณ์ L89 |
 | **NFR-03** | Failover | แบบที่ 3 หยุด process กลุ่ม GPU 1 (พอร์ต `82xx`) ที่วินาทีที่ 30 (±2) ของการยิง 90 วินาที ด้วยผู้ใช้ `N_f = max(1, ⌊ความจุแบบที่ 3 × 0.5⌋)` → **error ในช่วง [40, 90) = 0** · โหมดจำลอง: `docker compose stop mock-ai-1` → รอ 10 วินาที → ส่ง 20 รายการ → ไม่ใช่ `ERROR` ครบ 20 | README L495–504 · L805 · บทสัมภาษณ์ L95 |
 | **NFR-04** | เวลาเปิดระบบและความเร็วโหมดจำลอง | `docker compose up -d --build` แล้ว `GET /api/health` ตอบ 200 ภายใน **600 วินาที** · ชุด 30 รายการได้สถานะสุดท้ายครบภายใน **60 วินาที** (`MOCK_DELAY_MS=200`) | README L737 · L741 |
 | **NFR-05** | ความปลอดภัย | ทุกคำขอ Dispatcher → NGINX มี `Authorization: Bearer <AI_API_KEY>` NGINX ตอบ 401 เมื่อขาดหรือผิด · ไม่ commit `.env` · ไม่เขียน API key/รหัสผ่านลง log · cookie `HttpOnly` + `SameSite=Lax` · Test API เปิดเฉพาะ `ENABLE_TEST_API=1` และต้องมี `X-Test-Key` · NGINX พอร์ต `8080` เป็นพอร์ตเดียวที่เปิดออกอินเทอร์เน็ต | บทสัมภาษณ์ L95 · README L256 · L759 |

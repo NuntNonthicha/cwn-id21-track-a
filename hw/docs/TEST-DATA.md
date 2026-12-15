@@ -95,8 +95,8 @@
 | **V15** กระจายงาน (โหมดจำลอง) | ชุดปกติ 30 ไฟล์ `p5_nh0_nm0_nv0_lb01..lb30.jpg` | `upstream-row` 2 แถว `data-count` > 0 ทั้งคู่ · `hw/app/logs/nginx_access.log` มี upstream 2 ที่อยู่ · ครบ 30 ภายใน 60 วินาที |
 | **V16** Failover (โหมดจำลอง) | `docker compose stop mock-ai-1` → รอ 10 วินาที → ชุดปกติ 20 ไฟล์ `p5_nh0_nm0_nv0_fo01..fo20.jpg` | ทั้ง 20 ได้ `OK` ไม่มี `ERROR` |
 | **Dataset สาธารณะ** | `construction-site-safety` รุ่น 28: Training 2,605 ภาพ · Validation 114 ภาพ · **ไม่ใช้ Test Set 82 ภาพ** | `split.json` จำนวนตรง · ไม่มีภาพของชุดวัดผลลับรั่ว (sha256) |
-| **ชุดวัดผลลับ** | `hidden_eval/` 150 ภาพ 640 × 640 เรียงตาม `ORDER` จาก nonce | Baseline และโมเดลที่เทรนครบ 150 บรรทัด · `f1_no_hardhat` ≥ 0.800 และห่าง Baseline ≥ 0.050 |
-| **Serving** | ภาพจาก `hidden_eval/` ตาม `ORDER` วนซ้ำ · ผู้ใช้ `u` คำขอ `j` ใช้ `ORDER[(u + j) % 150]` | ขั้นที่ผ่าน: p95 `latency_ms` ≤ 500 ms และ error rate < 1% |
+| **ชุดวัดผลลับ** | `hidden_eval/` 82 ภาพ 640 × 640 เรียงตาม `ORDER` จาก nonce | Baseline และโมเดลที่เทรนครบ 82 บรรทัด · `f1_no_hardhat` ≥ 0.800 และห่าง Baseline ≥ 0.050 |
+| **Serving** | ภาพจาก `hidden_eval/` ตาม `ORDER` วนซ้ำ · ผู้ใช้ `u` คำขอ `j` ใช้ `ORDER[(u + j) % 82]` | ขั้นที่ผ่าน: p95 `latency_ms` ≤ 500 ms และ error rate < 1% |
 
 ---
 

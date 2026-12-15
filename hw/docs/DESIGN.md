@@ -1,8 +1,8 @@
 # System Design Document · SiteGate (โจทย์ 7)
 
 **ระบบ:** SiteGate — ตรวจอุปกรณ์ความปลอดภัยหน้าประตูไซต์ (`Person` · `NO-Hardhat` · `NO-Mask` · `NO-Safety Vest`)  
-**แทร็ก:** A · YOLO11s Fine-tune · FastAPI Micro-batching · NGINX 1.27 `least_conn` + Passive Failover  
-**เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`STUDENT_TAG`):** `hw-21a-49ym0p` (รอ nonce จากผู้สอนวัน T0)  
+**แทร็ก:** A · YOLO11s Fine-tune · FastAPI Micro-batching · NGINX ≥ 1.18 `least_conn` + Passive Failover  
+**เลขผู้สอบ:** 21 · **ป้ายเครื่อง (`STUDENT_TAG`):** `hw-21a-49ym0p`  
 **อ้างอิง:** [REQUIREMENTS.md](REQUIREMENTS.md) · [USER-STORIES.md](USER-STORIES.md) · `problems/07_sitegate.md` · `README.md` โจทย์กลาง
 
 ---
@@ -11,7 +11,7 @@
 
 ระบบมี 2 ฝั่งที่คุยกันด้วย HTTP โดยตรง **ไม่มีโบรกเกอร์ข้อความ**:
 1. **เครื่องเรา** (`hw/app/docker-compose.yml`): `web` (Next.js พอร์ต `3430` + Dispatcher ใน process เดียวกัน) · `db` (PostgreSQL = ข้อมูลหลัก + Outbox) · ชุดโหมดจำลอง `nginx` + `mock-ai-0` + `mock-ai-1`
-2. **เครื่องที่เช่า** (1 โหนด × 2 GPU VRAM ≥ 24 GB · ป้าย `hw-21a-49ym0p`): NGINX 1.27 พอร์ต `8080` (พอร์ตเดียวที่เปิดออกอินเทอร์เน็ต) → FastAPI micro-batching พอร์ต `8101–8104` (`CUDA_VISIBLE_DEVICES=0`) และ `8201–8204` (`CUDA_VISIBLE_DEVICES=1`)
+2. **เครื่องที่เช่า** (1 โหนด × 2 GPU VRAM ≥ 24 GB · ป้าย `hw-21a-49ym0p`): NGINX ≥ 1.18 พอร์ต `8080` (พอร์ตเดียวที่เปิดออกอินเทอร์เน็ต) → FastAPI micro-batching พอร์ต `8101–8104` (`CUDA_VISIBLE_DEVICES=0`) และ `8201–8204` (`CUDA_VISIBLE_DEVICES=1`)
 
 ```mermaid
 flowchart LR
@@ -30,8 +30,8 @@ flowchart LR
         MNGX -->|"log_format hw"| MLOG["hw/app/logs/nginx_access.log"]
     end
 
-    subgraph GPU["เครื่องที่เช่า 1 โหนด 2 GPU - hw-21a-nonce6"]
-        NGX["NGINX 1.27 พอร์ต 8080<br>ตรวจ API key + least_conn + Failover"]
+    subgraph GPU["เครื่องที่เช่า 1 โหนด 2 GPU - hw-21a-49ym0p"]
+        NGX["NGINX ≥ 1.18 พอร์ต 8080<br>ตรวจ API key + least_conn + Failover"]
         G0["GPU 0: FastAPI YOLO11s<br>พอร์ต 8101-8104"]
         G1["GPU 1: FastAPI YOLO11s<br>พอร์ต 8201-8204"]
         NGX --> G0
@@ -263,7 +263,7 @@ stateDiagram-v2
 | `X-Attempt` | `1` · `2` · `3` | เลขครั้งที่ส่งของรายการนี้ (= `items.attempts`) ให้ mock ตอบ `fail2` ได้ถูกแม้ NGINX สลับ container |
 | `X-Item-Id` | uuid ของรายการ | ใช้ trace ภายใน |
 
-- Timeout: Dispatcher ตั้ง 60,000 ms ต่อครั้ง (นับจนได้คำตอบครบ) · NGINX `proxy_connect_timeout 2s` · `proxy_read_timeout 60s` · `client_max_body_size 6m`
+- Timeout: Dispatcher ตั้ง 60,000 ms ต่อครั้ง (นับจนได้คำตอบครบ) · NGINX `proxy_connect_timeout 2s` · `proxy_read_timeout 60s` · `client_max_body_size 32m`
 
 ### 5.3 Response `200 OK`
 
@@ -342,7 +342,7 @@ server {
         proxy_next_upstream error timeout non_idempotent;
         proxy_connect_timeout 2s;
         proxy_read_timeout 60s;
-        client_max_body_size 6m;
+        client_max_body_size 32m;
         add_header X-Request-Id $request_id always;
         add_header X-Upstream   $upstream_addr always;
     }
