@@ -30,17 +30,17 @@
 
 import { NextResponse } from 'next/server';
 import { Pool, type PoolClient } from 'pg';
-import { createHmac, randomUUID, timingSafeEqual } from 'node:crypto';
+import { randomUUID } from 'node:crypto';
 import { mkdir, rename, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
+import { currentAccount, type Account } from '../../../lib/auth';
 import {
   apiGuard,
   canSubmit,
   checkQueueCap,
   kindFromMagic,
   validateBatch,
-  type SessionUser,
   type UploadFileInfo,
 } from '../../../lib/rules';
 
@@ -51,11 +51,9 @@ export const dynamic = 'force-dynamic';
 /* Config                                                              */
 /* ------------------------------------------------------------------ */
 
-const SESSION_COOKIE = 'sg_session';
 const G6_ADVISORY_LOCK_KEY = 7006; // DESIGN.md §6.2
 const HEAD_BYTES = 16; // magic-byte sniffing needs ≥ 8
 
-const sessionSecret = (): string => process.env.SESSION_SECRET || 'sitegate-mock-session-secret';
 const uploadDir = (): string => path.resolve(process.env.UPLOAD_DIR || path.join(process.cwd(), 'uploads'));
 
 /* ------------------------------------------------------------------ */
@@ -80,58 +78,6 @@ function pool(): Pool {
 
 const json = (body: unknown, status: number, headers?: Record<string, string>) =>
   NextResponse.json(body, { status, headers: { 'Cache-Control': 'no-store', ...headers } });
-
-function readCookie(req: Request, name: string): string | null {
-  const raw = req.headers.get('cookie');
-  if (!raw) return null;
-  for (const part of raw.split(';')) {
-    const i = part.indexOf('=');
-    if (i < 0) continue;
-    if (part.slice(0, i).trim() === name) {
-      const v = part.slice(i + 1).trim();
-      try {
-        return decodeURIComponent(v);
-      } catch {
-        return v;
-      }
-    }
-  }
-  return null;
-}
-
-/** Verify the signed session cookie and return the username, or null. */
-function sessionUsername(req: Request): string | null {
-  const token = readCookie(req, SESSION_COOKIE);
-  if (!token) return null;
-  const dot = token.lastIndexOf('.');
-  if (dot <= 0) return null;
-  const payload = token.slice(0, dot);
-  const sig = Buffer.from(token.slice(dot + 1), 'base64url');
-  const want = createHmac('sha256', sessionSecret()).update(payload).digest();
-  if (sig.length !== want.length || !timingSafeEqual(sig, want)) return null;
-  try {
-    const data = JSON.parse(Buffer.from(payload, 'base64url').toString('utf8')) as { u?: unknown; exp?: unknown };
-    if (typeof data.u !== 'string' || !data.u) return null;
-    if (typeof data.exp === 'number' && data.exp * 1000 < Date.now()) return null;
-    return data.u;
-  } catch {
-    return null;
-  }
-}
-
-interface Account extends SessionUser {
-  id: number;
-}
-
-async function currentAccount(req: Request): Promise<Account | null> {
-  const username = sessionUsername(req);
-  if (!username) return null;
-  const { rows } = await pool().query<Account>(
-    'SELECT id, username, role, unit_code FROM accounts WHERE username = $1',
-    [username],
-  );
-  return rows[0] ?? null;
-}
 
 const TRUTHY = new Set(['true', '1', 'on', 'yes']);
 const isTruthy = (v: FormDataEntryValue | string | null | undefined): boolean =>

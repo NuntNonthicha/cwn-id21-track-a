@@ -7,7 +7,7 @@
 // The documented test password (Hw-test-pass) works only when AI_MODE=mock (lib/auth.ts).
 
 import { json, readBody, seeOther, str, dbUnavailable } from '../../../../lib/api';
-import { sessionCookie, signSession, verifyLogin, type Account } from '../../../../lib/auth';
+import { createSession, sessionCookie, verifyLogin, type Account } from '../../../../lib/auth';
 import { homePath } from '../../../../lib/rules';
 
 export const runtime = 'nodejs';
@@ -31,7 +31,7 @@ export async function POST(req: Request): Promise<Response> {
     return isForm ? seeOther('/login?error=1') : json({ error: LOGIN_ERROR }, 401);
   }
 
-  const cookie = sessionCookie(signSession(user.username));
+  const cookie = sessionCookie(await createSession(user));
   const redirect = homePath(user);
   if (isForm) return seeOther(redirect, { 'Set-Cookie': cookie });
   return json(

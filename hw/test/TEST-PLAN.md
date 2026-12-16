@@ -70,8 +70,8 @@
 #### TC-AUTH-2 · รหัสผิด · cookie · ออกจากระบบ
 - **อ้างอิง:** FR-01 · FR-10 · US-01 · NFR-05 · V1
 - **เงื่อนไขก่อน:** `AI_MODE=mock` · ยังไม่ล็อกอิน
-- **ขั้นตอน:** (1) `/login` กรอก `staff1` + `wrong-pass` → `login-submit` (2) กรอก `nobody` + `Hw-test-pass` → `login-submit` (3) S-LOGIN(`staff1`) → อ่าน `context.cookies()` (4) `POST /api/auth/logout` → `GET /api/auth/me` → `goto('/results')`
-- **ผลที่คาด:** (1)(2) `login-error` มองเห็นได้ · URL ยังเป็น `/login` · ไม่มี session cookie · `GET /api/auth/me` = **401** (3) session cookie มี `httpOnly: true` และ `sameSite: 'Lax'` (4) `/api/auth/me` = **401** · `/results` พากลับ `/login`
+- **ขั้นตอน:** (1) `/login` กรอก `staff1` + `wrong-pass` → `login-submit` (2) กรอก `nobody` + `Hw-test-pass` → `login-submit` (3) S-LOGIN(`staff1`) → อ่าน `context.cookies()` (4) `POST /api/auth/logout` → `GET /api/auth/me` → `goto('/results')` (5) ส่ง cookie เดิมก่อน logout ซ้ำจาก context ใหม่: `GET /api/auth/me` · `GET /api/results` · `POST /api/submit` · `GET /results`
+- **ผลที่คาด:** (1)(2) `login-error` มองเห็นได้ · URL ยังเป็น `/login` · ไม่มี session cookie · `GET /api/auth/me` = **401** (3) session cookie มี `httpOnly: true` และ `sameSite: 'Lax'` (4) `/api/auth/me` = **401** · `/results` พากลับ `/login` (5) ทั้ง 3 API = **401** และ `/results` redirect ไป `/login` (DESIGN ตาราง `SESSIONS`: logout ลบ session ฝั่งเซิร์ฟเวอร์)
 - **ความสำคัญ:** P1 · **GIF:** `evidence/gif/TC-AUTH-2.gif`
 
 #### TC-SYS-1 · `/api/health` และ `build-stamp` ทุกหน้า
@@ -352,7 +352,7 @@
 - **ความสำคัญ:** P3 · **GIF:** `evidence/gif/TC-TRAIN-1.gif`
 
 #### TC-SERVE-1 · ไฟล์ผล Serving และชุดวัดผลลับ (`results/serving/` · `results/quality/`)
-- **อ้างอิง:** FR-15 · US-20 · NFR-01 · NFR-03
+- **อ้างอิง:** FR-15 · US-20 · NFR-01 · NFR-02 · NFR-03
 - **เงื่อนไขก่อน:** ระยะ C จบแล้ว · ไม่ต้องเปิดเว็บ
 - **ขั้นตอน:** Playwright test (Node `fs`) อ่าน `hw/results/serving/summary.json` · `nginx_access.log` · `hw/results/quality/baseline_predictions.jsonl` · `predictions.jsonl` → แสดงผลด้วย `page.setContent` เพื่ออัด GIF
 - **ผลที่คาด:** `summary.json` `slo` = p95 500 ms และ error rate < 1% · ทุก level ที่ `pass: true` ใน `c1` `c2` `c3` มี `p95_ms` ≤ **500** และ `error_rate_pct` < **1** · `failover.errors_40_90` = **0** · predictions ทั้ง 2 ไฟล์ = **82** บรรทัด · บน validation ของตัวเอง (`COMPARE.md` · `results/train/model-card.json`): `f1_no_hardhat` ของโมเดลที่เทรน ≥ **0.800** และ − ของ Baseline ≥ **0.050** · Baseline และโมเดลที่เทรนใช้ `conf_threshold` และ `imgsz` ค่าเดียวกัน (ค่าบนชุดลับ 82 ภาพคิดโดย `hw_checker` เพราะเฉลยไม่อยู่กับพนักงาน) · ทุกบรรทัดของ `nginx_access.log` มี 9 ช่องและลงท้าย `|hw-21a-49ym0p` (ถ้า failover ไม่ผ่าน บันทึกตามจริง ไม่แก้ตัวเลข)

@@ -21,7 +21,7 @@
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { Pool, type PoolClient } from 'pg';
-import { createHmac, timingSafeEqual } from 'node:crypto';
+import { SESSION_COOKIE, accountFromToken, type Account } from '../../lib/auth';
 import type { CSSProperties } from 'react';
 
 import {
@@ -32,7 +32,6 @@ import {
   checkOverride,
   resultsUnitFilter,
   type ItemStatus,
-  type SessionUser,
 } from '../../lib/rules';
 
 export const dynamic = 'force-dynamic';
@@ -42,8 +41,6 @@ export const revalidate = 0;
 /* DB + session (same contract as api/submit/route.ts)                 */
 /* ------------------------------------------------------------------ */
 
-const SESSION_COOKIE = 'sg_session';
-const sessionSecret = (): string => process.env.SESSION_SECRET || 'sitegate-mock-session-secret';
 
 const g = globalThis as unknown as { __sitegatePgPool?: Pool };
 function pool(): Pool {
@@ -56,43 +53,9 @@ function pool(): Pool {
   return g.__sitegatePgPool;
 }
 
-interface Account extends SessionUser {
-  id: number;
-}
-
-function usernameFromToken(token: string | undefined): string | null {
-  if (!token) return null;
-  let t = token;
-  try {
-    t = decodeURIComponent(token);
-  } catch {
-    /* keep raw */
-  }
-  const dot = t.lastIndexOf('.');
-  if (dot <= 0) return null;
-  const payload = t.slice(0, dot);
-  const sig = Buffer.from(t.slice(dot + 1), 'base64url');
-  const want = createHmac('sha256', sessionSecret()).update(payload).digest();
-  if (sig.length !== want.length || !timingSafeEqual(sig, want)) return null;
-  try {
-    const data = JSON.parse(Buffer.from(payload, 'base64url').toString('utf8')) as { u?: unknown; exp?: unknown };
-    if (typeof data.u !== 'string' || !data.u) return null;
-    if (typeof data.exp === 'number' && data.exp * 1000 < Date.now()) return null;
-    return data.u;
-  } catch {
-    return null;
-  }
-}
-
+// Session check lives in lib/auth (signature + live `sessions` row · D1 M-3); throws when the DB is down.
 async function currentAccount(): Promise<Account | null> {
-  const jar = await cookies();
-  const username = usernameFromToken(jar.get(SESSION_COOKIE)?.value);
-  if (!username) return null;
-  const { rows } = await pool().query<Account>(
-    'SELECT id, username, role, unit_code FROM accounts WHERE username = $1',
-    [username],
-  );
-  return rows[0] ?? null;
+  return accountFromToken((await cookies()).get(SESSION_COOKIE)?.value);
 }
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;

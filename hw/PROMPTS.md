@@ -99,3 +99,84 @@ python3 $D dag sitegate-fix2 --blocks /workspace/plans/sitegate-fix2-blocks.json
 ```
 
 Prompt ของแต่ละบล็อกสร้างจาก `blocks.json` โดย `dagplan.py export` และเก็บไว้ใน `graph.json` ของแต่ละ run
+
+## D3 · ตรวจไขว้ Test Plan ด้วย CLI อีกค่าย
+
+Codex CLI (`cyolo1`) ผ่าน agent-team ใน container `multi-account` · run `20261216-131833-pkwy` · โหนด `D3A` (`cwd` `/workspace/d3/a` มีสำเนา TEST-PLAN · โจทย์ · REQUIREMENTS · USER-STORIES · DESIGN · TEST-DATA · ไม่มี BUGS-SECRET) · ผลดิบ `test/PLAN-REVIEW-raw.md` · agent หลัก (Claude Code) แก้ TEST-PLAN ตามข้อที่รุนแรงสูงแล้วสรุปใน `test/PLAN-REVIEW.md`
+
+````text
+คุณคือผู้ตรวจไขว้ Test Plan (ขั้น D3) ของโจทย์ 7 SiteGate · Test Plan เขียนโดย Claude Code (ค่าย Anthropic) คุณเป็น Codex CLI (ค่าย OpenAI)
+อ่าน /workspace/d3/a/TEST-PLAN.md เทียบกับ /workspace/d3/a/PROBLEM.md (ไฟล์โจทย์ โดยเฉพาะหัวข้อ Test Case ขั้นต่ำ) /workspace/d3/a/REQUIREMENTS.md /workspace/d3/a/USER-STORIES.md /workspace/d3/a/DESIGN.md /workspace/d3/a/TEST-DATA.md
+หาข้อบกพร่องของแผน: Test Case ขั้นต่ำของโจทย์ที่ขาดหรือเจตนาไม่ตรง · ค่าขอบที่ผิดหรือขาด (ต่ำกว่า/เท่ากับ/สูงกว่าเส้น) · ผลที่คาดหวังที่ขัดกับ REQUIREMENTS · FR หรือ BR ที่ไม่มี Test Case · Exit Criteria ที่วัดไม่ได้ · ขั้นตอนที่ทำจริงไม่ได้หรือกำกวม
+เขียนผลเป็นภาษาไทยลงไฟล์ /workspace/d3/a/REVIEW.md เท่านั้น รูปแบบ: ตาราง | # | รุนแรง (สูง/กลาง/ต่ำ) | Test Case หรือหัวข้อ | ปัญหา | หลักฐาน (ไฟล์:บรรทัด) | ข้อเสนอแก้ | แล้วสรุปจำนวนแต่ละระดับ
+"สูง" = ทำให้ Test Case ผ่านทั้งที่เว็บผิด หรือขาด Test Case ขั้นต่ำ/FR/BR · ห้ามแก้ไฟล์อื่น
+````
+
+## D4 · Playwright ทุก Test Case + GIF
+
+ส่งให้ subagent (Claude Code) เขียนและรันในคอนเทนเนอร์ทดสอบ · หลังได้ผล agent หลักแก้เว็บตามข้อที่เป็นเว็บผิด แก้สคริปต์ที่ผิด แล้วรันครบ 2 รอบใหม่ (รายละเอียดใน `test/TEST-REPORT.md`)
+
+````text
+Implement and run phase D4 (Playwright end-to-end tests with GIF evidence) for the homework web app SiteGate (track A). Report honestly; never fake a pass.
+
+## Where things are
+- App runs inside Docker container `multi-account` (`docker exec multi-account bash -lc '...'`; from Git Bash prefix `export MSYS_NO_PATHCONV=1` so `/workspace` paths aren't rewritten). Not reachable from the Windows host. It was started from a fresh clone: `/workspace/clone-a` (repo root, commit `c2d6dde`), compose dir `/workspace/clone-a/hw/app` (project `app`: web, db, nginx, mock-ai-0, mock-ai-1), `.env` copied from `.env.example` (BUG_MODE=0). Web `http://127.0.0.1:3430`, NGINX `http://127.0.0.1:8080`, NGINX log under `/workspace/clone-a/hw/app/logs/`. Healthy now; build-stamp = `hw-21a-49ym0p · mock · c2d6dde · <UTC>`.
+- Test plan to implement: `D:\chanwanich\cwn-id21\repos\cwn-id21-track-a\hw\test\TEST-PLAN.md` (57 test cases; P1 = 40; shared steps S-RESET, S-LOGIN, S-SUBMIT, S-WAIT…; exit criteria EX-1… in §6). Supporting: `hw/docs/DESIGN.md` (data-testids, Test API), `hw/docs/TEST-DATA.md` (mock filenames like `p5_nh1_nm0_nv0.jpg`), `hw/docs/REQUIREMENTS.md`, app source `hw/app/`.
+- A finished, working suite for the sibling app (track B, same course rules, similar structure) exists at `D:\chanwanich\cwn-id21\repos\cwn-id21-track-b\hw\test\e2e\` (playwright.config.ts, helpers.ts, files.ts, gif.mjs, bug-gif.mjs, specs/, README). REUSE its infrastructure (config, video, GIF conversion with a 3,000,000-byte cap, helpers pattern, one video per test, login via API for request contexts, bug-hunt runner TC-BUG-1 pattern) and adapt selectors/flows to SiteGate. Inside the container, Playwright 1.66 + Chromium are installed (`/workspace/e2e/node_modules`, browsers in `/opt/ms-playwright`; you can copy `/workspace/plans/invoiceflow/test-e2e/node_modules` or symlink), ffmpeg is installed. Work in `/workspace/plans/sitegate/test-e2e/`.
+- Lessons from track B: write test helpers so `APP_DIR` and `REPO_DIR` env vars point at the clone (`/workspace/clone-a/hw/app`, `/workspace/clone-a`); a unit-level timeout test must simulate any AI timer ≥ the limit (the app now aborts at limit + 1 ms because only "over 60 s" fails); key-pattern searches must use real key bodies (e.g. `\bsk-[A-Za-z0-9_-]{20,}`), not bare prefixes; G6-style fills must not overflow the queue cap unintentionally.
+
+## Hard rules
+- Stay blind for the later bug hunt: DO NOT open `hw/docs/BUGS-SECRET.md`, any `*bug*` test file, `hw/app/web/lib/__tests__/run.sh` or similar test runner scripts with comments, nor the header comment block of `hw/app/web/lib/rules.ts`; do not grep for BUG_MODE handling. Never set BUG_MODE=1 yourself — implement TC-BUG-1 (if the plan has a BUG_MODE case) so it is skipped unless `RUN_BUGHUNT=1`, following track B's pattern (flip BUG_MODE in `APP_DIR/.env`, `docker compose up -d web`, run the rule subset into `hw/test/evidence/bughunt/`, always restore BUG_MODE=0). If you accidentally read anything revealing, say so in the report.
+- Test cases needing GPU/training results (e.g. TC-TRAIN-1, TC-SERVE-1): implement, skip until the result files exist, report "ยังไม่รัน — รอระยะ M/C".
+- Do not modify application code. If the web disagrees with the plan, the test fails and you classify it (เว็บผิด / แผนผิด / สคริปต์ผิด) with evidence; for เว็บผิด give file:line of the likely cause. Fix สคริปต์ผิด in your own code. No git commit/push. No secrets printed; don't read `.env` beyond BUG_MODE handling.
+- Failover tests may stop `mock-ai-1` and must always restart it.
+- workers: 1, serial, every test starts with reset.
+
+## Outputs (final versions copied to host with docker cp)
+1. `D:\chanwanich\cwn-id21\repos\cwn-id21-track-a\hw\test\e2e\` — config, helpers, file generator, specs (titles start with the TC id), gif.mjs, README with run commands. No node_modules/results/videos (add a .gitignore).
+2. `D:\chanwanich\cwn-id21\repos\cwn-id21-track-a\hw\evidence\gif\TC-<id>.gif` — one per test case: 10 fps, 960 px wide, ≤ 3,000,000 bytes, ≤ 20 s, total ≤ 90 MB (speed up long videos; unit/skipped cases record their HTML-report page).
+3. `D:\chanwanich\cwn-id21\repos\cwn-id21-track-a\hw\test\TEST-REPORT.md` (Thai, same structure as track B's `hw/test/TEST-REPORT.md` — read it): run info and exact commands, per-TC table, totals, each failure classified with expected vs actual and cause, plan-correction proposals, exit criteria EX-… measured, transparency notes. Run the full suite TWICE in a row for the stability criterion and compare per-test results.
+
+## Report back (≤ 500 words)
+Pass/fail/skip counts, failing TCs with classification + one-line evidence (and file:line for web bugs), exit criteria status, GIF stats (count, max bytes, max seconds, total), flaky comparison, files written, anything uncertain or any blindness slip.
+````
+
+## D5 · ล่าบั๊ก `BUG_MODE=1`
+
+ไม่มีพรอมต์แยก · agent หลักรัน TC-BUG-1 ของชุด D4 เอง แล้วเปิด `BUGS-SECRET.md` หลังรันเสร็จเพื่อเทียบ
+
+```bash
+cd hw/test/e2e
+RUN_BUGHUNT=1 APP_DIR=<clone>/hw/app REPO_DIR=<clone> E2E_OUT=bughunt npx playwright test --grep TC-BUG-1
+node bug-gif.mjs <bughunt dir> <video dir>   # ตารางผลรายข้อ → evidence/gif/TC-BUG-1.gif
+```
+
+## D1 · Test Charter + EXPLORATION ด้วย playwright-cli
+
+Test Charter 5 ใบเขียนโดย agent หลัก (`test/CHARTERS.md`) · การสำรวจส่งให้ subagent (Claude Code) · agent หลักทำซ้ำข้อที่ไม่ตรงด้วย curl ก่อน commit
+
+````text
+You are doing phase D1 (exploratory testing) for track A of a homework project: SiteGate, a web app that checks safety gear at a site gate. Work only inside what is described here.
+
+## Where things are
+- Repo (Windows host): `D:\chanwanich\cwn-id21\repos\cwn-id21-track-a`. Read `hw/test/CHARTERS.md` (5 charters CH-1..CH-5, already committed), `hw/docs/REQUIREMENTS.md`, `hw/docs/DESIGN.md`, `hw/test/TEST-PLAN.md`.
+- Format template to follow closely: track B's finished D1 at `D:\chanwanich\cwn-id21\repos\cwn-id21-track-b\hw\test\EXPLORATION.md` and its evidence layout `...\track-b\hw\test\evidence\exploration\CH-1..CH-5`. Copy the structure (per-charter session header, a table where the EXPECTED result is written BEFORE the observed result, a mismatch column, then an observations list with severity), not the content.
+- The app runs inside Docker container `multi-account` (Docker Desktop). The host cannot reach it: run everything with `docker exec multi-account sh -c '...'`. In Git Bash, `export MSYS_NO_PATHCONV=1` first. Use Windows paths like `D:/...` (not `/d/...`) for any host-side git or docker cp argument.
+  - Stack: `/workspace/clone-a/hw/app` (compose project `app`, commit `0f1e931`). Web `http://127.0.0.1:3430`, NGINX `http://127.0.0.1:8080`. `.env` is a copy of `.env.example` (`AI_MODE=mock`, `BUG_MODE=0`, `ENABLE_TEST_API=1`, `TEST_KEY=hw-test-key`). Seed accounts and passwords are in DESIGN/.env.example.
+  - Tools already installed in the container: `playwright-cli` (`@playwright/cli` 0.1.26, global), Chromium headless shell, ffmpeg, curl. There may be leftover helper scripts in `/usr/local/bin` (`p`, `api`, `sub`, `ovr`, `login`) written for track B: check what they do before using them, they may point at track B values. Work in a new dir such as `/workspace/plans/sitegate/explore`.
+  - Test input images: filenames like `p5_nh1_nm0_nv0.jpg` drive the mock AI answer (P persons, NH no-helmet, NM, NV). `hw/test/e2e/files.ts` shows how real JPEGs are generated with ffmpeg.
+
+## What to produce (files on the Windows repo, do not commit or push)
+1. `hw/test/EXPLORATION.md`: for each charter CH-1..CH-5, run a real session with playwright-cli (and curl where the charter is about API/NGINX). Write the expected result from REQUIREMENTS/DESIGN/TEST-PLAN first, then what you observed. Aim for roughly 12-18 probes per charter. Record start/end time (UTC) per session. End with an observations list (severity low/medium/high, with the file:line or page and evidence pointer) and a summary count (rows, mismatches, observations).
+2. Evidence under `hw/test/evidence/exploration/CH-1` .. `CH-5`: screenshots (png) and short text logs (curl output, snapshots). Keep the total under about 5 MB. Copy out with `docker cp`.
+
+## Rules (must follow)
+- Blindness for the bug hunt: do NOT open `hw/docs/BUGS-SECRET.md`, any test file with `bug` in its name, `web/lib/__tests__/`, or `web/lib/rules.ts`, and do not search for `BUG_MODE` handling in code. Do not change `BUG_MODE`; it must stay `0`. If you open other web source files to understand behaviour, list them in the report.
+- Do not edit app code, `.env`, compose files, or anything under `hw/app`. Do not stop the stack. If a charter needs a container stopped (failover), restart it afterwards and confirm with `docker compose ps`.
+- Never print, commit or copy secrets: no Playwright storage state files, no cookies files, no `.env`. The mock key `hw-mock-api-key` and test key `hw-test-key` are public defaults and may appear.
+- Call a mismatch a mismatch only when observed differs from the documented expectation; say which document line. A guess about cause must be labelled as a hypothesis.
+- No commit, no push.
+
+## Report back
+Rows per charter, mismatches (with doc reference), observations by severity, evidence size, the list of web source files you opened, and anything you could not test and why.
+````

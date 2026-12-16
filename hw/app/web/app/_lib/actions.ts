@@ -5,7 +5,7 @@
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 
-import { SESSION_COOKIE, SESSION_TTL_SEC, signSession, verifyLogin, type Account } from '../../lib/auth';
+import { SESSION_COOKIE, SESSION_TTL_SEC, createSession, endSession, verifyLogin, type Account } from '../../lib/auth';
 import { homePath } from '../../lib/rules';
 
 export interface LoginState {
@@ -30,7 +30,7 @@ export async function loginAction(_prev: LoginState, formData: FormData): Promis
   if (!user) return { error: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', username };
 
   const jar = await cookies();
-  jar.set(SESSION_COOKIE, signSession(user.username), {
+  jar.set(SESSION_COOKIE, await createSession(user), {
     httpOnly: true,
     sameSite: 'lax',
     path: '/',
@@ -41,6 +41,7 @@ export async function loginAction(_prev: LoginState, formData: FormData): Promis
 
 export async function logoutAction(): Promise<void> {
   const jar = await cookies();
+  await endSession(jar.get(SESSION_COOKIE)?.value).catch((e) => console.error('[logout] end session failed', e));
   jar.delete(SESSION_COOKIE);
   redirect('/login');
 }

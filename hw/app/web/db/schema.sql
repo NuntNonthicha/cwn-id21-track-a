@@ -31,6 +31,14 @@ INSERT INTO accounts (username, password_hash, role, unit_code) VALUES
     ('admin1',   crypt('Hw-test-pass', gen_salt('bf')), 'admin', NULL)
 ON CONFLICT (username) DO NOTHING;
 
+-- Server-side sessions (DESIGN ER `SESSIONS`): the cookie is signed AND must have a row here.
+-- Logout deletes the row (D1 EXPLORATION M-3). token_hash = sha256 hex of the cookie value.
+CREATE TABLE IF NOT EXISTS sessions (
+    token_hash text PRIMARY KEY,
+    user_id integer NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+    expires_at timestamptz NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS batches (
     id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
     unit_code text NOT NULL REFERENCES units(code),

@@ -38,6 +38,14 @@ test('TC-AUTH-2 รหัสผิด · cookie · ออกจากระบ�
   expect.soft((await page.request.get(`${BASE}/api/auth/me`)).status(), 'me after logout').toBe(401);
   await page.goto(`${BASE}/results`);
   expect.soft(new URL(page.url()).pathname, '/results → /login').toBe('/login');
+  // (5) logout must end the session on the server, not only in this browser (D1 EXPLORATION M-3):
+  //     replay the pre-logout cookie from a clean context (`request` has no cookie jar of its own here)
+  const old = { Cookie: `sg_session=${sess[0]?.value ?? ''}` };
+  expect.soft((await request.get(`${BASE}/api/auth/me`, { headers: old })).status(), '(5) old cookie /api/auth/me').toBe(401);
+  expect.soft((await request.get(`${BASE}/api/results`, { headers: old })).status(), '(5) old cookie /api/results').toBe(401);
+  expect.soft((await request.post(`${BASE}/api/submit`, { headers: old, multipart: { unit: 'U1' } })).status(), '(5) old cookie POST /api/submit').toBe(401);
+  const r = await request.get(`${BASE}/results`, { headers: old, maxRedirects: 0 });
+  expect.soft([r.status(), r.headers()['location'] ?? ''], '(5) old cookie /results').toEqual([307, expect.stringMatching(/\/login$/)]);
 });
 
 test('TC-SYS-1 /api/health และ build-stamp ทุกหน้า', async ({ page, request }) => {
