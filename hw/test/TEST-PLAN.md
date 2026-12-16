@@ -332,7 +332,7 @@
 - **อ้างอิง:** FR-04 · FR-15 · US-19 · NFR-05
 - **เงื่อนไขก่อน:** `AI_MODE=mock` · ระบบเปิดแล้ว
 - **ขั้นตอน:** จาก container `web` (`docker compose exec -T web node -e "…fetch(…)"`) ส่ง `POST http://nginx:8080/v1/detect` multipart `file=p5_nh1_nm0_nv0.jpg`: (ก) ไม่มี `Authorization` (ข) `Bearer wrong-key` (ค) `Bearer hw-mock-api-key` · และ `GET http://nginx:8080/lb/health` · Playwright แสดงผลทั้ง 4 ในตารางด้วย `page.setContent` เพื่ออัด GIF
-- **ผลที่คาด:** (ก)(ข) **401** และยังมี header `X-Request-Id` (ค) **200** body `answer` = `{"P":5,"NH":1,"NM":0,"NV":0}` · `X-Request-Id` ตรง `^[0-9a-f]{32}$` · `X-Upstream` ลงท้าย `:8101` หรือ `:8201` · `/lb/health` = **200** `{"status":"ok","service":"nginx"}`
+- **ผลที่คาด:** (ก)(ข) **401** และยังมี header `X-Request-Id` · ไม่มี header `X-Upstream` (NGINX ปฏิเสธเองตาม DESIGN §5.5 ไม่ได้ส่งต่อไป upstream) (ค) **200** body `answer` = `{"P":5,"NH":1,"NM":0,"NV":0}` · `X-Request-Id` ตรง `^[0-9a-f]{32}$` · `X-Upstream` ลงท้าย `:8101` หรือ `:8201` · `/lb/health` = **200** `{"status":"ok","service":"nginx"}`
 - **ความสำคัญ:** P2 · **GIF:** `evidence/gif/TC-SEC-1.gif`
 
 ### 4.10 BUG_MODE · ไฟล์ผลระยะ B/C (3 ข้อ)

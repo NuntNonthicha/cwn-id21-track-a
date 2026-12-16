@@ -43,10 +43,14 @@ services:
 
   nginx:
     image: nginx:1.27-alpine
+    environment:
+      AI_API_KEY: ${AI_API_KEY:-hw-mock-api-key}
+      NGINX_ENVSUBST_OUTPUT_DIR: /etc/nginx
     ports:
       - "127.0.0.1:8080:8080"
     volumes:
-      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      # nginx.conf is a template: the image's envsubst step fills ${AI_API_KEY} at start-up (no key in git)
+      - ./nginx/nginx.conf:/etc/nginx/templates/nginx.conf.template:ro
       - ./logs:/var/log/nginx
     depends_on:
       - mock-ai-0
@@ -71,8 +75,9 @@ services:
       AI_API_KEY: ${AI_API_KEY:-hw-mock-api-key}
       MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
       MOCK_INSTANCE: mock-ai-1
+      PORT: "8201"
     expose:
-      - "8101"
+      - "8201"
     restart: unless-stopped
 
 volumes:
