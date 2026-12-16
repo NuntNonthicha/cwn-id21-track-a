@@ -116,6 +116,19 @@ start_worker() {
   printf 'GPU %s: port %s (MAX_BATCH=%s, MAX_WAIT_MS=%s, PID %s)\n' "$gpu" "$port" "$batch" "$wait_ms" "$(<"$pid_file")"
 }
 
+wait_ready() {
+  # uvicorn opens the port only after main.py has loaded and warmed up the model.
+  local port="$1" timeout="${READY_TIMEOUT_S:-180}" pid
+  pid="$(<"$RUN_DIR/worker-${port}.pid")"
+  for ((t=0; t<timeout; t++)); do
+    python3 -c 'import sys,urllib.request; urllib.request.urlopen(sys.argv[1], timeout=2)' \
+      "http://${SERVE_HOST}:${port}/healthz" 2>/dev/null && return 0
+    kill -0 "$pid" 2>/dev/null || die "worker on port $port exited; see $RUN_DIR/worker-${port}.log"
+    sleep 1
+  done
+  die "worker on port $port not ready after ${timeout}s; see $RUN_DIR/worker-${port}.log"
+}
+
 start_cluster() {
   local variant="$1" config p gpu port batch wait_ms
   check_uint PORTS_PER_GPU "$PORTS_PER_GPU" 1
@@ -154,6 +167,7 @@ start_cluster() {
     [[ "$variant" != c1 ]] || batch=1
     start_worker "$gpu" "$port" "$batch" "$wait_ms"
   done
+  for port in "${ports[@]}"; do wait_ready "$port"; done
 
   local upstream_block=""
   for port in "${ports[@]}"; do upstream_block+="        server 127.0.0.1:${port} max_fails=1 fail_timeout=10s;"$'\n'; done
@@ -188,7 +202,10 @@ Usage:
   cluster.sh kill-gpu 0|1
   cluster.sh stop
 
-Environment: AI_API_KEY (required), SERVE_MODULE (default main:app),
+Requires: nginx >= 1.18 and pip install ultralytics==8.3.253 fastapi uvicorn python-multipart
+Environment: AI_API_KEY (required), MODEL_PATH (required by main.py),
+TRAIN_CONFIG (default <hw>/results/train/train-config.json), READY_TIMEOUT_S (default 180),
+SERVE_MODULE (default main:app),
 MAX_BATCH (default 32), MAX_WAIT_MS (default 5), PORTS_PER_GPU (default 4),
 SERVE_RUN_DIR, SERVE_LOG_DIR, NGINX_BIN.
 USAGE

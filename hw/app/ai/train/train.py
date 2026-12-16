@@ -367,6 +367,11 @@ def cmd_prepare(args) -> dict:
 # ---------------------------------------------------------------- inference + metrics (ใช้ทั้ง train และ eval-val)
 def predict_raw(model, img: Path, imgsz: int, device) -> list[dict]:
     r = model.predict(source=str(img), imgsz=imgsz, conf=RAW_MIN_CONF, device=device, verbose=False)[0]
+    return boxes_of(r)
+
+
+def boxes_of(r) -> list[dict]:
+    """ultralytics Results → raw.boxes (ใช้ร่วมกับ ai/serve/main.py ให้รูปแบบตรงกันทุกที่)"""
     names = r.names
     out = []
     if r.boxes is not None and len(r.boxes):
