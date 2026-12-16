@@ -1,0 +1,3 @@
+"{\"testid\":\"report-row\",\"unit\":\"U1\",\"date\":\"2026-12-16\",\"okRate\":\"89.9\",\"alert\":\"red\",\"total\":\"202\",\"nOk\":\"179\",\"nWarn\":\"20\",\"nAlert\":\"0\",\"nInvalid\":\"2\",\"nError\":\"1\"} class= text=U1 · ไซต์ 1 202 179 20 0 2 1 89.9 แดง rateCellColor=rgb(185, 28, 28)
+{\"testid\":\"report-row\",\"unit\":\"U2\",\"date\":\"2026-12-16\",\"okRate\":\"90.0\",\"alert\":\"none\",\"total\":\"10\",\"nOk\":\"9\",\"nWarn\":\"1\",\"nAlert\":\"0\",\"nInvalid\":\"0\",\"nError\":\"0\"} class= text=U2 · ไซต์ 2 10 9 1 0 0 0 90.0 — rateCellColor=rgb(71, 85, 105)
+report-date=2026-12-16"

@@ -1,0 +1,2921 @@
+### 2026-12-16T10:09:10Z test-api reset -> {"ok":true}
+### 2026-12-16T10:09:11Z [as staff1] POST /api/submit -F files=@p5_nh0_nm1_nv0_u1a.jpg;filename=p5_nh0_nm1_nv0_u1a.jpg -F files=@p5_nh0_nm0_nv0_u1b.jpg;filename=p5_nh0_nm0_nv0_u1b.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:09:11 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","urgent":false,"count":2,"items":[{"id":"d41597c7-ce13-46aa-97eb-da7bf8c0e1cb","filename":"p5_nh0_nm1_nv0_u1a.jpg","status":"QUEUED"},{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","filename":"p5_nh0_nm0_nv0_u1b.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:09:11Z [as staff2] POST /api/submit -F files=@p5_nh0_nm1_nv0_u2a.jpg;filename=p5_nh0_nm1_nv0_u2a.jpg -F files=@p5_nh0_nm0_nv0_u2b.jpg;filename=p5_nh0_nm0_nv0_u2b.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:09:11 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"5c831f67-efa0-4c26-9daa-383f77b6b3da","unit":"U2","urgent":false,"count":2,"items":[{"id":"2330963c-d4cd-4d72-ba07-af903dfb1c99","filename":"p5_nh0_nm1_nv0_u2a.jpg","status":"QUEUED"},{"id":"14810a3b-b5ef-407b-ad40-8c6d8af32e3d","filename":"p5_nh0_nm0_nv0_u2b.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:09:14Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:09:14 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":4,"items":[{"id":"14810a3b-b5ef-407b-ad40-8c6d8af32e3d","batch_id":"5c831f67-efa0-4c26-9daa-383f77b6b3da","unit":"U2","filename":"p5_nh0_nm0_nv0_u2b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":4,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"5b30f4ff8842b2a7d0107d64d7174aa9","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.269Z","finished_at":"2026-12-16T10:09:11.610Z","overrides":[]},{"id":"2330963c-d4cd-4d72-ba07-af903dfb1c99","batch_id":"5c831f67-efa0-4c26-9daa-383f77b6b3da","unit":"U2","filename":"p5_nh0_nm1_nv0_u2a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":3,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.4:8201","request_id":"222f8eea971cab2ce3b285335cbadf45","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.269Z","finished_at":"2026-12-16T10:09:11.577Z","overrides":[]},{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm0_nv0_u1b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":2,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"fcabbb4507dbc51f8c58c1725f74dd41","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.342Z","overrides":[]},{"id":"d41597c7-ce13-46aa-97eb-da7bf8c0e1cb","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm1_nv0_u1a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":1,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.2:8101","request_id":"dc8c09619d34ca7aec2f278f4172fafb","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.321Z","overrides":[]}]}
+
+### 2026-12-16T10:09:14Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:09:16Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r65
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-17-422Z.yml)
+
+### 2026-12-16T10:09:17Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:09:19Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:09:21Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r66
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-23-890Z.yml)
+
+### 2026-12-16T10:09:25Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:09:27Z $ playwright-cli goto http://127.0.0.1:3430/
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r67
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-29-768Z.yml)
+
+### 2026-12-16T10:09:29Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/submit rows=0 ovr=0 units= nav=ส่งงาน/ผล status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:09:32Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r68
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-33-685Z.yml)
+
+### 2026-12-16T10:09:33Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/submit rows=0 ovr=0 units= nav=ส่งงาน/ผล status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:09:35Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r69
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-36-720Z.yml)
+
+### 2026-12-16T10:09:36Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/results rows=2 ovr=0 units=U1 nav= status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:09:38Z $ playwright-cli goto http://127.0.0.1:3430/report
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/report');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r70
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-40-045Z.yml)
+
+### 2026-12-16T10:09:40Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/login rows=0 ovr=0 units= nav=ส่งงาน/ผล status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:09:41Z $ playwright-cli goto http://127.0.0.1:3430/telemetry
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/telemetry');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r71
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-42-929Z.yml)
+
+### 2026-12-16T10:09:42Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/login rows=0 ovr=0 units= nav=ส่งงาน/ผล status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:09:44Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:09:45Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r72
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-47-413Z.yml)
+
+### 2026-12-16T10:09:47Z $ playwright-cli fill [data-testid=login-username] staff2
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff2');
+```
+
+### 2026-12-16T10:09:48Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:09:49Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r73
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-52-117Z.yml)
+
+### 2026-12-16T10:09:53Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:09:54Z $ playwright-cli goto http://127.0.0.1:3430/
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r74
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-56-594Z.yml)
+
+### 2026-12-16T10:09:56Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/submit rows=0 ovr=0 units= nav=ส่งงาน/ผล status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:09:58Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r75
+- [Snapshot](.playwright-cli/page-2026-12-16T10-09-59-669Z.yml)
+
+### 2026-12-16T10:09:59Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/submit rows=0 ovr=0 units= nav=ส่งงาน/ผล status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:01Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r76
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-02-146Z.yml)
+
+### 2026-12-16T10:10:02Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/results rows=2 ovr=0 units=U2 nav= status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:03Z $ playwright-cli goto http://127.0.0.1:3430/report
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/report');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r77
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-04-965Z.yml)
+
+### 2026-12-16T10:10:05Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/login rows=0 ovr=0 units= nav=ส่งงาน/ผล status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:06Z $ playwright-cli goto http://127.0.0.1:3430/telemetry
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/telemetry');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r78
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-08-133Z.yml)
+
+### 2026-12-16T10:10:08Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/login rows=0 ovr=0 units= nav=ส่งงาน/ผล status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:09Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:10:10Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r79
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-11-737Z.yml)
+
+### 2026-12-16T10:10:11Z $ playwright-cli fill [data-testid=login-username] reviewer1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('reviewer1');
+```
+
+### 2026-12-16T10:10:13Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:10:14Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r80
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-16-693Z.yml)
+
+### 2026-12-16T10:10:17Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/results | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:10:19Z $ playwright-cli goto http://127.0.0.1:3430/
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r81
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-20-963Z.yml)
+
+### 2026-12-16T10:10:21Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/results rows=4 ovr=4 units=U2,U1 nav= status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:22Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r82
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-23-728Z.yml)
+
+### 2026-12-16T10:10:23Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/login rows=0 ovr=0 units= nav=ผล/รายงานรายวัน status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:25Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r83
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-26-652Z.yml)
+
+### 2026-12-16T10:10:26Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/results rows=4 ovr=4 units=U2,U1 nav= status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:28Z $ playwright-cli goto http://127.0.0.1:3430/report
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/report');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/report
+- Page Title: SiteGate
+### Snapshot r84
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-30-015Z.yml)
+
+### 2026-12-16T10:10:30Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/report rows=0 ovr=0 units= nav=ผล/รายงานรายวัน status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:31Z $ playwright-cli goto http://127.0.0.1:3430/telemetry
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/telemetry');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r85
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-33-369Z.yml)
+
+### 2026-12-16T10:10:33Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/login rows=0 ovr=0 units= nav=ผล/รายงานรายวัน status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:34Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:10:36Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r86
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-37-527Z.yml)
+
+### 2026-12-16T10:10:37Z $ playwright-cli fill [data-testid=login-username] admin1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('admin1');
+```
+
+### 2026-12-16T10:10:39Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:10:40Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/telemetry
+- Page Title: SiteGate
+### Snapshot r87
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-42-829Z.yml)
+
+### 2026-12-16T10:10:44Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/telemetry | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:10:45Z $ playwright-cli goto http://127.0.0.1:3430/
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/telemetry
+- Page Title: SiteGate
+### Snapshot r88
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-47-339Z.yml)
+
+### 2026-12-16T10:10:47Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/telemetry rows=0 ovr=0 units= nav=สถานะระบบ status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:49Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r89
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-50-509Z.yml)
+
+### 2026-12-16T10:10:50Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/login rows=0 ovr=0 units= nav=สถานะระบบ status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:52Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r90
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-53-130Z.yml)
+
+### 2026-12-16T10:10:53Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/login rows=0 ovr=0 units= nav=สถานะระบบ status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:10:54Z $ playwright-cli goto http://127.0.0.1:3430/report
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/report');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r91
+- [Snapshot](.playwright-cli/page-2026-12-16T10-10-57-750Z.yml)
+
+### 2026-12-16T10:10:57Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/login rows=0 ovr=0 units= nav=สถานะระบบ status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:11:00Z $ playwright-cli goto http://127.0.0.1:3430/telemetry
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/telemetry');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/telemetry
+- Page Title: SiteGate
+### Snapshot r92
+- [Snapshot](.playwright-cli/page-2026-12-16T10-11-02-502Z.yml)
+
+### 2026-12-16T10:11:02Z $ playwright-cli eval () => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)
+### Result
+"/telemetry rows=0 ovr=0 units= nav=สถานะระบบ status=SiteGate"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + " rows=" + document.querySelectorAll("[data-testid=result-row]").length + " ovr=" + document.querySelectorAll("[data-testid=override-open]").length + " units=" + [...new Set([...document.querySelectorAll("[data-testid=result-row]")].map(r=>r.dataset.unit))].join(",") + " nav=" + [...document.querySelectorAll("nav a")].map(a=>a.innerText).join("/") + " status=" + (document.title)');
+```
+
+### 2026-12-16T10:11:20Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:11:21Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r93
+- [Snapshot](.playwright-cli/page-2026-12-16T10-11-23-580Z.yml)
+
+### 2026-12-16T10:11:23Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:11:25Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:11:27Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r94
+- [Snapshot](.playwright-cli/page-2026-12-16T10-11-30-550Z.yml)
+
+### 2026-12-16T10:11:31Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:11:33Z $ playwright-cli goto http://127.0.0.1:3430/report
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/report');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r95
+- [Snapshot](.playwright-cli/page-2026-12-16T10-11-35-262Z.yml)
+
+### 2026-12-16T10:11:35Z $ playwright-cli screenshot --filename=CH-4/01-staff1-report-redirect.png
+### Result
+- [Screenshot of viewport](CH-4/01-staff1-report-redirect.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-4/01-staff1-report-redirect.png
+await page.screenshot({
+  path: 'CH-4/01-staff1-report-redirect.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:11:36Z [as staff1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:36 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"U1","count":2,"items":[{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm0_nv0_u1b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":2,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"fcabbb4507dbc51f8c58c1725f74dd41","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.342Z","overrides":[]},{"id":"d41597c7-ce13-46aa-97eb-da7bf8c0e1cb","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm1_nv0_u1a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":1,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.2:8101","request_id":"dc8c09619d34ca7aec2f278f4172fafb","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.321Z","overrides":[]}]}
+
+### 2026-12-16T10:11:37Z [as staff1] GET /api/report 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:37Z [as staff1] GET /api/report.csv 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:37Z [as staff1] GET /api/telemetry 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:37Z [as staff1] POST /api/submit -F files=@files/p5_nh0_nm0_nv0_rb.jpg;filename=p5_nh0_nm0_nv0_rb_staff1.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"035c67a9-66c2-4856-83e2-27ac78834749","unit":"U1","urgent":false,"count":1,"items":[{"id":"53a000ce-0273-4132-a6be-f1a38e7465d4","filename":"p5_nh0_nm0_nv0_rb_staff1.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:11:37Z [as staff1] POST /api/items/2330963c-d4cd-4d72-ba07-af903dfb1c99/override -H Content-Type: application/json -d {"status":"ALERT","reason":"ทดสอบสิทธิ์การแก้ผล"}
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:37Z [as staff1] GET /api/auth/me 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"user":{"username":"staff1","role":"staff","unit":"U1"},"home":"/submit"}
+
+### 2026-12-16T10:11:37Z [as staff2] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"U2","count":2,"items":[{"id":"14810a3b-b5ef-407b-ad40-8c6d8af32e3d","batch_id":"5c831f67-efa0-4c26-9daa-383f77b6b3da","unit":"U2","filename":"p5_nh0_nm0_nv0_u2b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":4,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"5b30f4ff8842b2a7d0107d64d7174aa9","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.269Z","finished_at":"2026-12-16T10:09:11.610Z","overrides":[]},{"id":"2330963c-d4cd-4d72-ba07-af903dfb1c99","batch_id":"5c831f67-efa0-4c26-9daa-383f77b6b3da","unit":"U2","filename":"p5_nh0_nm1_nv0_u2a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":3,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.4:8201","request_id":"222f8eea971cab2ce3b285335cbadf45","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.269Z","finished_at":"2026-12-16T10:09:11.577Z","overrides":[]}]}
+
+### 2026-12-16T10:11:37Z [as staff2] GET /api/report 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:37Z [as staff2] GET /api/report.csv 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:37Z [as staff2] GET /api/telemetry 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:37Z [as staff2] POST /api/submit -F files=@files/p5_nh0_nm0_nv0_rb.jpg;filename=p5_nh0_nm0_nv0_rb_staff2.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"d49d36a9-b808-4567-bd11-9f50b21e49b9","unit":"U2","urgent":false,"count":1,"items":[{"id":"0c005126-a4aa-48df-9a6a-c7302d42465d","filename":"p5_nh0_nm0_nv0_rb_staff2.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:11:37Z [as staff2] POST /api/items/2330963c-d4cd-4d72-ba07-af903dfb1c99/override -H Content-Type: application/json -d {"status":"ALERT","reason":"ทดสอบสิทธิ์การแก้ผล"}
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:37Z [as staff2] GET /api/auth/me 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"user":{"username":"staff2","role":"staff","unit":"U2"},"home":"/submit"}
+
+### 2026-12-16T10:11:37Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":6,"items":[{"id":"0c005126-a4aa-48df-9a6a-c7302d42465d","batch_id":"d49d36a9-b808-4567-bd11-9f50b21e49b9","unit":"U2","filename":"p5_nh0_nm0_nv0_rb_staff2.jpg","urgent":false,"status":"PROCESSING","original_status":null,"seq":6,"attempts":1,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:11:37.734Z","finished_at":null,"overrides":[]},{"id":"53a000ce-0273-4132-a6be-f1a38e7465d4","batch_id":"035c67a9-66c2-4856-83e2-27ac78834749","unit":"U1","filename":"p5_nh0_nm0_nv0_rb_staff1.jpg","urgent":false,"status":"OK","original_status":"OK","seq":5,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"f4520dbc375a4684a3f06cc6b916861e","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:11:37.257Z","finished_at":"2026-12-16T10:11:37.534Z","overrides":[]},{"id":"14810a3b-b5ef-407b-ad40-8c6d8af32e3d","batch_id":"5c831f67-efa0-4c26-9daa-383f77b6b3da","unit":"U2","filename":"p5_nh0_nm0_nv0_u2b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":4,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"5b30f4ff8842b2a7d0107d64d7174aa9","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.269Z","finished_at":"2026-12-16T10:09:11.610Z","overrides":[]},{"id":"2330963c-d4cd-4d72-ba07-af903dfb1c99","batch_id":"5c831f67-efa0-4c26-9daa-383f77b6b3da","unit":"U2","filename":"p5_nh0_nm1_nv0_u2a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":3,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.4:8201","request_id":"222f8eea971cab2ce3b285335cbadf45","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.269Z","finished_at":"2026-12-16T10:09:11.577Z","overrides":[]},{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm0_nv0_u1b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":2,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"fcabbb4507dbc51f8c58c1725f74dd41","last_error":null,"submit_date":"2026-12-16","created_at":"2026-1
+### 2026-12-16T10:11:37Z [as reviewer1] GET /api/report 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:37 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"date":"2026-12-16","rows":[{"date":"2026-12-16","unit":"U1","total":3,"ok":2,"warn":1,"alert":0,"invalid":0,"error":0,"ok_rate":"66.7","alert_flag":"red"},{"date":"2026-12-16","unit":"U2","total":2,"ok":1,"warn":1,"alert":0,"invalid":0,"error":0,"ok_rate":"50.0","alert_flag":"red"}]}
+
+### 2026-12-16T10:11:38Z [as reviewer1] GET /api/report.csv 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-disposition: attachment; filename="sitegate-report-2026-12-16.csv"
+content-type: text/csv; charset=utf-8
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+date,unit,total,ok,warn,alert,invalid,error,ok_rate
+2026-12-16,U1,3,2,1,0,0,0,66.7
+2026-12-16,U2,3,2,1,0,0,0,66.7
+
+### 2026-12-16T10:11:38Z [as reviewer1] GET /api/telemetry 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as reviewer1] POST /api/submit -F files=@files/p5_nh0_nm0_nv0_rb.jpg;filename=p5_nh0_nm0_nv0_rb_reviewer1.jpg -F urgent=false
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as reviewer1] POST /api/items/2330963c-d4cd-4d72-ba07-af903dfb1c99/override -H Content-Type: application/json -d {"status":"ALERT","reason":"ทดสอบสิทธิ์การแก้ผล"}
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"item":{"id":"2330963c-d4cd-4d72-ba07-af903dfb1c99","status":"ALERT","original_status":"WARN"},"override":{"id":"1","status_before":"WARN","status_after":"ALERT","reason":"ทดสอบสิทธิ์การแก้ผล","edited_by":"reviewer1","edited_at":"2026-12-16T10:11:38.179Z"}}
+
+### 2026-12-16T10:11:38Z [as reviewer1] GET /api/auth/me 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"user":{"username":"reviewer1","role":"reviewer","unit":null},"home":"/results"}
+
+### 2026-12-16T10:11:38Z [as admin1] GET /api/results 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as admin1] GET /api/report 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as admin1] GET /api/report.csv 
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as admin1] GET /api/telemetry 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"pending":0,"paused":false,"upstreams":[{"upstream":"172.19.0.2:8101","state":"up","count":3,"last_response_at":"2026-12-16T10:11:37.527Z","last_ok_at":"2026-12-16T10:11:37.527Z","last_fail_at":null},{"upstream":"172.19.0.4:8201","state":"up","count":3,"last_response_at":"2026-12-16T10:11:37.996Z","last_ok_at":"2026-12-16T10:11:37.996Z","last_fail_at":null}]}
+
+### 2026-12-16T10:11:38Z [as admin1] POST /api/submit -F files=@files/p5_nh0_nm0_nv0_rb.jpg;filename=p5_nh0_nm0_nv0_rb_admin1.jpg -F urgent=false
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as admin1] POST /api/items/2330963c-d4cd-4d72-ba07-af903dfb1c99/override -H Content-Type: application/json -d {"status":"ALERT","reason":"ทดสอบสิทธิ์การแก้ผล"}
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as admin1] GET /api/auth/me 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"user":{"username":"admin1","role":"admin","unit":null},"home":"/telemetry"}
+
+### 2026-12-16T10:11:38Z [as -] GET /api/results 
+HTTP/1.1 401 Unauthorized
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"กรุณาเข้าสู่ระบบ","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as -] GET /api/report 
+HTTP/1.1 401 Unauthorized
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"กรุณาเข้าสู่ระบบ","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as -] GET /api/report.csv 
+HTTP/1.1 401 Unauthorized
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"กรุณาเข้าสู่ระบบ","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as -] GET /api/telemetry 
+HTTP/1.1 401 Unauthorized
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"กรุณาเข้าสู่ระบบ","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as -] POST /api/submit -F files=@files/p5_nh0_nm0_nv0_rb.jpg;filename=p5_nh0_nm0_nv0_rb_-.jpg -F urgent=false
+HTTP/1.1 401 Unauthorized
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"กรุณาเข้าสู่ระบบ","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as -] POST /api/items/2330963c-d4cd-4d72-ba07-af903dfb1c99/override -H Content-Type: application/json -d {"status":"ALERT","reason":"ทดสอบสิทธิ์การแก้ผล"}
+HTTP/1.1 401 Unauthorized
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"กรุณาเข้าสู่ระบบ","rule":"G12"}
+
+### 2026-12-16T10:11:38Z [as -] GET /api/auth/me 
+HTTP/1.1 401 Unauthorized
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"กรุณาเข้าสู่ระบบ","rule":"G12"}
+
+### 2026-12-16T10:11:39Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:39 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":6,"items":[{"id":"0c005126-a4aa-48df-9a6a-c7302d42465d","batch_id":"d49d36a9-b808-4567-bd11-9f50b21e49b9","unit":"U2","filename":"p5_nh0_nm0_nv0_rb_staff2.jpg","urgent":false,"status":"OK","original_status":"OK","seq":6,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"35937bb7a3ad3322d6a7e7a239561082","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:11:37.734Z","finished_at":"2026-12-16T10:11:38.004Z","overrides":[]},{"id":"53a000ce-0273-4132-a6be-f1a38e7465d4","batch_id":"035c67a9-66c2-4856-83e2-27ac78834749","unit":"U1","filename":"p5_nh0_nm0_nv0_rb_staff1.jpg","urgent":false,"status":"OK","original_status":"OK","seq":5,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"f4520dbc375a4684a3f06cc6b916861e","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:11:37.257Z","finished_at":"2026-12-16T10:11:37.534Z","overrides":[]},{"id":"14810a3b-b5ef-407b-ad40-8c6d8af32e3d","batch_id":"5c831f67-efa0-4c26-9daa-383f77b6b3da","unit":"U2","filename":"p5_nh0_nm0_nv0_u2b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":4,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"5b30f4ff8842b2a7d0107d64d7174aa9","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.269Z","finished_at":"2026-12-16T10:09:11.610Z","overrides":[]},{"id":"2330963c-d4cd-4d72-ba07-af903dfb1c99","batch_id":"5c831f67-efa0-4c26-9daa-383f77b6b3da","unit":"U2","filename":"p5_nh0_nm1_nv0_u2a.jpg","urgent":false,"status":"ALERT","original_status":"WARN","seq":3,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.4:8201","request_id":"222f8eea971cab2ce3b285335cbadf45","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.269Z","finished_at":"2026-12-16T10:09:11.577Z","overrides":[{"status_before":"WARN","status_after":"ALERT","reason":"ทดสอบสิทธิ์การแก้ผล","edited_by":"reviewer1","edited_at":"2026-12-16T10:11:38.179Z"}]},{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm0_nv0_u1b.jpg","urge
+### 2026-12-16T10:11:57Z [as staff1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:57 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"U1","count":3,"items":[{"id":"53a000ce-0273-4132-a6be-f1a38e7465d4","batch_id":"035c67a9-66c2-4856-83e2-27ac78834749","unit":"U1","filename":"p5_nh0_nm0_nv0_rb_staff1.jpg","urgent":false,"status":"OK","original_status":"OK","seq":5,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"f4520dbc375a4684a3f06cc6b916861e","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:11:37.257Z","finished_at":"2026-12-16T10:11:37.534Z","overrides":[]},{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm0_nv0_u1b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":2,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"fcabbb4507dbc51f8c58c1725f74dd41","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.342Z","overrides":[]},{"id":"d41597c7-ce13-46aa-97eb-da7bf8c0e1cb","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm1_nv0_u1a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":1,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.2:8101","request_id":"dc8c09619d34ca7aec2f278f4172fafb","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.321Z","overrides":[]}]}
+
+### 2026-12-16T10:11:57Z [as staff1] GET /api/results?unit=U2 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:57 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"U1","count":3,"items":[{"id":"53a000ce-0273-4132-a6be-f1a38e7465d4","batch_id":"035c67a9-66c2-4856-83e2-27ac78834749","unit":"U1","filename":"p5_nh0_nm0_nv0_rb_staff1.jpg","urgent":false,"status":"OK","original_status":"OK","seq":5,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"f4520dbc375a4684a3f06cc6b916861e","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:11:37.257Z","finished_at":"2026-12-16T10:11:37.534Z","overrides":[]},{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm0_nv0_u1b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":2,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"fcabbb4507dbc51f8c58c1725f74dd41","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.342Z","overrides":[]},{"id":"d41597c7-ce13-46aa-97eb-da7bf8c0e1cb","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm1_nv0_u1a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":1,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.2:8101","request_id":"dc8c09619d34ca7aec2f278f4172fafb","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.321Z","overrides":[]}]}
+
+### 2026-12-16T10:11:57Z [as staff1] GET /api/results?unit=ALL 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:57 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"U1","count":3,"items":[{"id":"53a000ce-0273-4132-a6be-f1a38e7465d4","batch_id":"035c67a9-66c2-4856-83e2-27ac78834749","unit":"U1","filename":"p5_nh0_nm0_nv0_rb_staff1.jpg","urgent":false,"status":"OK","original_status":"OK","seq":5,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"f4520dbc375a4684a3f06cc6b916861e","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:11:37.257Z","finished_at":"2026-12-16T10:11:37.534Z","overrides":[]},{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm0_nv0_u1b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":2,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"fcabbb4507dbc51f8c58c1725f74dd41","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.342Z","overrides":[]},{"id":"d41597c7-ce13-46aa-97eb-da7bf8c0e1cb","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm1_nv0_u1a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":1,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.2:8101","request_id":"dc8c09619d34ca7aec2f278f4172fafb","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.321Z","overrides":[]}]}
+
+### 2026-12-16T10:11:57Z [as staff1] GET /api/results?unit_code=U2 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:57 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"U1","count":3,"items":[{"id":"53a000ce-0273-4132-a6be-f1a38e7465d4","batch_id":"035c67a9-66c2-4856-83e2-27ac78834749","unit":"U1","filename":"p5_nh0_nm0_nv0_rb_staff1.jpg","urgent":false,"status":"OK","original_status":"OK","seq":5,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"f4520dbc375a4684a3f06cc6b916861e","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:11:37.257Z","finished_at":"2026-12-16T10:11:37.534Z","overrides":[]},{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm0_nv0_u1b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":2,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"fcabbb4507dbc51f8c58c1725f74dd41","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.342Z","overrides":[]},{"id":"d41597c7-ce13-46aa-97eb-da7bf8c0e1cb","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm1_nv0_u1a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":1,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.2:8101","request_id":"dc8c09619d34ca7aec2f278f4172fafb","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.321Z","overrides":[]}]}
+
+### 2026-12-16T10:11:57Z [as staff1] GET /api/items/2330963c-d4cd-4d72-ba07-af903dfb1c99/override 
+HTTP/1.1 405 Method Not Allowed
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+Date: Wed, 16 Dec 2026 10:11:57 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+
+### 2026-12-16T10:11:57Z [as staff2] POST /api/items/2330963c-d4cd-4d72-ba07-af903dfb1c99/override -H Content-Type: application/json -d {"status":"OK","reason":"ทดสอบสิทธิ์การแก้ผล"}
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:57 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไม่มีสิทธิ์","rule":"G12"}
+
+### 2026-12-16T10:11:58Z [as staff1] POST /api/auth/logout 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:58 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true}
+
+### 2026-12-16T10:11:58Z [as old] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:58 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"U1","count":3,"items":[{"id":"53a000ce-0273-4132-a6be-f1a38e7465d4","batch_id":"035c67a9-66c2-4856-83e2-27ac78834749","unit":"U1","filename":"p5_nh0_nm0_nv0_rb_staff1.jpg","urgent":false,"status":"OK","original_status":"OK","seq":5,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"f4520dbc375a4684a3f06cc6b916861e","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:11:37.257Z","finished_at":"2026-12-16T10:11:37.534Z","overrides":[]},{"id":"fb8f685e-5df1-4f11-bdc2-63b02da11624","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm0_nv0_u1b.jpg","urgent":false,"status":"OK","original_status":"OK","seq":2,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"fcabbb4507dbc51f8c58c1725f74dd41","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.342Z","overrides":[]},{"id":"d41597c7-ce13-46aa-97eb-da7bf8c0e1cb","batch_id":"ee3bf1d6-7b7f-4128-b3f8-24d7c7a6029e","unit":"U1","filename":"p5_nh0_nm1_nv0_u1a.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":1,"attempts":1,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.2:8101","request_id":"dc8c09619d34ca7aec2f278f4172fafb","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:09:11.037Z","finished_at":"2026-12-16T10:09:11.321Z","overrides":[]}]}
+
+### 2026-12-16T10:11:58Z [as fake] GET /api/results 
+HTTP/1.1 401 Unauthorized
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:58 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"กรุณาเข้าสู่ระบบ","rule":"G12"}
+
+### 2026-12-16T10:11:58Z [as reviewer1] POST /api/test/dispatcher -H Content-Type: application/json -d {"paused":true}
+HTTP/1.1 403 Forbidden
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:11:58 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"X-Test-Key ไม่ถูกต้อง"}
+
+### 2026-12-16T10:11:58Z test-api resume -> {"paused":false}
+### 2026-12-16T10:13:03Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:13:05Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r96
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-06-971Z.yml)
+
+### 2026-12-16T10:13:07Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:13:09Z $ playwright-cli fill [data-testid=login-password] wrong
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('wrong');
+```
+
+### 2026-12-16T10:13:10Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r97
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-13-907Z.yml)
+### Snapshot changes since r96
+```diff
+  - generic [active] [ref=f56e1]:
+    - main [ref=f56e8]:
+      - generic [ref=f56e10]:
+        - generic [ref=f56e11]:
+-         - textbox "ชื่อผู้ใช้" [required] [ref=f56e12]
++         - textbox "ชื่อผู้ใช้" [required] [ref=f56e12]: staff1
+        ...
++       - alert [ref=f56e18]: ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง
+```
+
+### 2026-12-16T10:13:15Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/login | ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:13:17Z $ playwright-cli screenshot --filename=CH-4/02-login-error.png
+### Result
+- [Screenshot of viewport](CH-4/02-login-error.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-4/02-login-error.png
+await page.screenshot({
+  path: 'CH-4/02-login-error.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:13:18Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:13:20Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r98
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-22-022Z.yml)
+
+### 2026-12-16T10:13:22Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:13:23Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:13:24Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r99
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-27-532Z.yml)
+
+### 2026-12-16T10:13:28Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:13:30Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r100
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-32-685Z.yml)
+
+### 2026-12-16T10:13:32Z $ playwright-cli click text=ออกจากระบบ
+### Error
+"text=ออกจากระบบ" does not match any elements.
+
+### 2026-12-16T10:13:35Z $ playwright-cli go-back
+### Ran Playwright code
+```js
+await page.goBack();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r101
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-37-494Z.yml)
+
+### 2026-12-16T10:13:38Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length
+### Result
+"/submit rows=0"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length');
+```
+
+### 2026-12-16T10:13:40Z $ playwright-cli reload
+### Ran Playwright code
+```js
+await page.reload();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r102
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-41-844Z.yml)
+
+### 2026-12-16T10:13:42Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length
+### Result
+"/submit rows=0"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length');
+```
+
+### 2026-12-16T10:13:44Z $ playwright-cli screenshot --filename=CH-4/03-after-logout-back.png
+### Result
+- [Screenshot of viewport](CH-4/03-after-logout-back.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-4/03-after-logout-back.png
+await page.screenshot({
+  path: 'CH-4/03-after-logout-back.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:13:45Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:13:46Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r103
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-47-609Z.yml)
+
+### 2026-12-16T10:13:47Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:13:49Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:13:50Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r104
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-52-875Z.yml)
+
+### 2026-12-16T10:13:54Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:13:55Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r105
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-57-801Z.yml)
+
+### 2026-12-16T10:13:57Z $ playwright-cli click [data-testid=submit-files]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-files]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+### Modal state
+- [File chooser]: can be handled by upload
+### Snapshot
+- [Snapshot](.playwright-cli/page-2026-12-16T10-13-59-169Z.yml)
+
+### 2026-12-16T10:13:59Z $ playwright-cli upload /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_stale.jpg
+### Ran Playwright code
+```js
+await fileChooser.setFiles(["/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_stale.jpg"])
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r106
+- [Snapshot](.playwright-cli/page-2026-12-16T10-14-00-701Z.yml)
+### Snapshot changes since r105
+```diff
+- - generic [active] [ref=f62e1]:
++ - generic [ref=f62e1]:
+    - main [ref=f62e13]:
+      - generic [ref=f62e15]:
+        - generic [ref=f62e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f62e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f62e17]
+```
+
+### 2026-12-16T10:14:00Z $ playwright-cli tab-new http://127.0.0.1:3430/login
+### Result
+- 0: [SiteGate](http://127.0.0.1:3430/submit)
+- 1: (current) [SiteGate](http://127.0.0.1:3430/login)
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Open tabs
+- 0: [SiteGate](http://127.0.0.1:3430/submit)
+- 1: (current) [SiteGate](http://127.0.0.1:3430/login)
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r107
+- [Snapshot](.playwright-cli/page-2026-12-16T10-14-02-136Z.yml)
+
+### 2026-12-16T10:14:02Z $ playwright-cli fill [data-testid=login-username] reviewer1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('reviewer1');
+```
+
+### 2026-12-16T10:14:03Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:14:04Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Open tabs
+- 0: [SiteGate](http://127.0.0.1:3430/submit)
+- 1: (current) [SiteGate](http://127.0.0.1:3430/results)
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r108
+- [Snapshot](.playwright-cli/page-2026-12-16T10-14-06-889Z.yml)
+
+### 2026-12-16T10:14:08Z $ playwright-cli tab-select 0
+### Result
+- 0: (current) [SiteGate](http://127.0.0.1:3430/submit)
+- 1: [SiteGate](http://127.0.0.1:3430/results)
+
+### 2026-12-16T10:14:09Z $ playwright-cli click [data-testid=submit-send]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-send]').click();
+```
+### Open tabs
+- 0: (current) [SiteGate](http://127.0.0.1:3430/submit)
+- 1: [SiteGate](http://127.0.0.1:3430/results)
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+- Console: 1 errors, 0 warnings
+### Snapshot r109
+- [Snapshot](.playwright-cli/page-2026-12-16T10-14-12-010Z.yml)
+### Snapshot changes since r106
+```diff
+- - generic [ref=f62e1]:
++ - generic [active] [ref=f62e1]:
+    - main [ref=f62e13]:
+      - generic [ref=f62e15]:
+        - generic [ref=f62e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f62e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f62e17]
+        ...
++       - alert [ref=f62e24]: ไม่มีสิทธิ์
+```
+### Events
+- New console entries: .playwright-cli/console-2026-12-16T10-13-57-306Z.log#L1
+
+### 2026-12-16T10:14:13Z $ playwright-cli eval () => [...document.querySelectorAll("[data-testid=submit-error],[data-testid=submit-ok]")].map(e=>e.dataset.testid+": "+e.innerText).join(" | ") + " header=" + document.querySelector("header").innerText.replace(/\n/g," ")
+### Result
+"submit-error: ไม่มีสิทธิ์ header=SiteGate ส่งงาน ผล staff1 · ผู้ส่งงาน · U1 ออกจากระบบ"
+### Ran Playwright code
+```js
+await page.evaluate('() => [...document.querySelectorAll("[data-testid=submit-error],[data-testid=submit-ok]")].map(e=>e.dataset.testid+": "+e.innerText).join(" | ") + " header=" + document.querySelector("header").innerText.replace(/\\n/g," ")');
+```
+
+### 2026-12-16T10:14:15Z $ playwright-cli requests
+### Result
+531. [POST] http://127.0.0.1:3430/api/submit => [403] Forbidden
+Note: 7 static requests not shown, run with --static option to see them.
+
+### 2026-12-16T10:14:17Z $ playwright-cli screenshot --filename=CH-4/04-stale-tab-submit.png
+### Result
+- [Screenshot of viewport](CH-4/04-stale-tab-submit.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-4/04-stale-tab-submit.png
+await page.screenshot({
+  path: 'CH-4/04-stale-tab-submit.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:14:19Z $ playwright-cli tab-close 1
+### Result
+- 0: (current) [SiteGate](http://127.0.0.1:3430/submit)
+
+### 2026-12-16T10:14:30Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:14:31Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r110
+- [Snapshot](.playwright-cli/page-2026-12-16T10-14-33-770Z.yml)
+
+### 2026-12-16T10:14:33Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:14:34Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:14:36Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r111
+- [Snapshot](.playwright-cli/page-2026-12-16T10-14-38-101Z.yml)
+
+### 2026-12-16T10:14:39Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:14:41Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r112
+- [Snapshot](.playwright-cli/page-2026-12-16T10-14-42-444Z.yml)
+
+### 2026-12-16T10:14:42Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length+" user="+(document.querySelector("header")?.innerText.replace(/\n/g," ")||"")
+### Result
+"/results rows=4 user="
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length+" user="+(document.querySelector("header")?.innerText.replace(/\\n/g," ")||"")');
+```
+
+### 2026-12-16T10:14:43Z $ playwright-cli snapshot
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r112
+```yaml
+- generic [active] [ref=f64e1]:
+  - main [ref=f64e2]:
+    - generic [ref=f64e3]:
+      - heading "ผลการตรวจ" [level=1] [ref=f64e4]
+      - generic [ref=f64e5]: staff1 · ไซต์ U1 · 4 รายการ
+      - link "รีเฟรช" [ref=f64e6] [cursor=pointer]:
+        - /url: ""
+    - table [ref=f64e8]:
+      - rowgroup [ref=f64e9]:
+        - row [ref=f64e10]:
+          - columnheader "ลำดับหยิบ" [ref=f64e11]
+          - columnheader "ไฟล์" [ref=f64e12]
+          - columnheader "ไซต์" [ref=f64e13]
+          - columnheader "ด่วน" [ref=f64e14]
+          - columnheader "สถานะ" [ref=f64e15]
+          - columnheader "P" [ref=f64e16]
+          - columnheader "NH" [ref=f64e17]
+          - columnheader "NM" [ref=f64e18]
+          - columnheader "NV" [ref=f64e19]
+          - columnheader "ครั้งที่ส่ง" [ref=f64e20]
+          - columnheader "Upstream" [ref=f64e21]
+          - columnheader "Request ID" [ref=f64e22]
+          - columnheader "เวลาส่ง" [ref=f64e23]
+          - columnheader "ประวัติการแก้" [ref=f64e24]
+      - rowgroup [ref=f64e25]:
+        - row [ref=f64e26]:
+          - cell "7" [ref=f64e27]
+          - cell "p5_nh0_nm0_nv0_afterlogout.jpg" [ref=f64e28]
+          - cell "U1" [ref=f64e29]
+          - cell [ref=f64e30]
+          - cell "OK" [ref=f64e31]
+          - cell "5" [ref=f64e32]
+          - cell "0" [ref=f64e33]
+          - cell "0" [ref=f64e34]
+          - cell "0" [ref=f64e35]
+          - cell "1" [ref=f64e36]
+          - cell "172.19.0.2:8101" [ref=f64e37]
+          - cell "e0c0ca5cb0a7bac40c23555fad4f9c08" [ref=f64e38]
+          - cell "2026-12-16 17:12:12" [ref=f64e39]
+          - cell [ref=f64e40]
+        - row [ref=f64e41]:
+          - cell "5" [ref=f64e42]
+          - cell "p5_nh0_nm0_nv0_rb_staff1.jpg" [ref=f64e43]
+          - cell "U1" [ref=f64e44]
+          - cell [ref=f64e45]
+          - cell "OK" [ref=f64e46]
+          - cell "5" [ref=f64e47]
+          - cell "0" [ref=f64e48]
+          - cell "0" [ref=f64e49]
+          - cell "0" [ref=f64e50]
+          - cell "1" [ref=f64e51]
+          - cell "172.19.0.2:8101" [ref=f64e52]
+          - cell "f4520dbc375a4684a3f06cc6b916861e" [ref=f64e53]
+          - cell "2026-12-16 17:11:37" [ref=f64e54]
+          - cell [ref=f64e55]
+        - row [ref=f64e56]:
+          - cell "2" [ref=f64e57]
+          - cell "p5_nh0_nm0_nv0_u1b.jpg" [ref=f64e58]
+          - cell "U1" [ref=f64e59]
+          - cell [ref=f64e60]
+          - cell "OK" [ref=f64e61]
+          - cell "5" [ref=f64e62]
+          - cell "0" [ref=f64e63]
+          - cell "0" [ref=f64e64]
+          - cell "0" [ref=f64e65]
+          - cell "1" [ref=f64e66]
+          - cell "172.19.0.4:8201" [ref=f64e67]
+          - cell "fcabbb4507dbc51f8c58c1725f74dd41" [ref=f64e68]
+          - cell "2026-12-16 17:09:11" [ref=f64e69]
+          - cell [ref=f64e70]
+        - row [ref=f64e71]:
+          - cell "1" [ref=f64e72]
+          - cell "p5_nh0_nm1_nv0_u1a.jpg" [ref=f64e73]
+          - cell "U1" [ref=f64e74]
+          - cell [ref=f64e75]
+          - cell "WARN" [ref=f64e76]
+          - cell "5" [ref=f64e77]
+          - cell "0" [ref=f64e78]
+          - cell "1" [ref=f64e79]
+          - cell "0" [ref=f64e80]
+          - cell "1" [ref=f64e81]
+          - cell "172.19.0.2:8101" [ref=f64e82]
+          - cell "dc8c09619d34ca7aec2f278f4172fafb" [ref=f64e83]
+          - cell "2026-12-16 17:09:11" [ref=f64e84]
+          - cell [ref=f64e85]
+  - contentinfo [ref=f64e86]: hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:14:42.237Z
+  - alert [ref=f64e87]
+```
+
+### 2026-12-16T10:14:44Z $ playwright-cli click getByRole("button", { name: "ออกจากระบบ" })
+### Error
+"getByRole("button", { name: "ออกจากระบบ" })" does not match any elements.
+
+### 2026-12-16T10:14:47Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length+" user="+(document.querySelector("header")?.innerText.replace(/\n/g," ")||"")
+### Result
+"/results rows=4 user="
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length+" user="+(document.querySelector("header")?.innerText.replace(/\\n/g," ")||"")');
+```
+
+### 2026-12-16T10:14:49Z $ playwright-cli go-back
+### Ran Playwright code
+```js
+await page.goBack();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r113
+- [Snapshot](.playwright-cli/page-2026-12-16T10-14-50-410Z.yml)
+
+### 2026-12-16T10:14:51Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length+" user="+(document.querySelector("header")?.innerText.replace(/\n/g," ")||"")
+### Result
+"/submit rows=0 user=SiteGate ส่งงาน ผล staff1 · ผู้ส่งงาน · U1 ออกจากระบบ"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length+" user="+(document.querySelector("header")?.innerText.replace(/\\n/g," ")||"")');
+```
+
+### 2026-12-16T10:14:53Z $ playwright-cli reload
+### Ran Playwright code
+```js
+await page.reload();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r114
+- [Snapshot](.playwright-cli/page-2026-12-16T10-14-54-099Z.yml)
+
+### 2026-12-16T10:14:55Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length+" user="+(document.querySelector("header")?.innerText.replace(/\n/g," ")||"")
+### Result
+"/submit rows=0 user=SiteGate ส่งงาน ผล staff1 · ผู้ส่งงาน · U1 ออกจากระบบ"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length+" user="+(document.querySelector("header")?.innerText.replace(/\\n/g," ")||"")');
+```
+
+### 2026-12-16T10:14:58Z $ playwright-cli screenshot --filename=CH-4/03-after-logout-back.png
+### Result
+- [Screenshot of viewport](CH-4/03-after-logout-back.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-4/03-after-logout-back.png
+await page.screenshot({
+  path: 'CH-4/03-after-logout-back.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:15:00Z $ playwright-cli cookie-list
+sg_session=<redacted signed token; payload {"u":"staff1","exp":...}> (domain: 127.0.0.1, path: /)
+
+### 2026-12-16T10:15:19Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r115
+- [Snapshot](.playwright-cli/page-2026-12-16T10-15-24-369Z.yml)
+
+### 2026-12-16T10:15:24Z $ playwright-cli snapshot
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r115
+```yaml
+- generic [active] [ref=f67e1]:
+  - main [ref=f67e2]:
+    - generic [ref=f67e3]:
+      - heading "ผลการตรวจ" [level=1] [ref=f67e4]
+      - generic [ref=f67e5]: staff1 · ไซต์ U1 · 4 รายการ
+      - link "รีเฟรช" [ref=f67e6] [cursor=pointer]:
+        - /url: ""
+    - table [ref=f67e8]:
+      - rowgroup [ref=f67e9]:
+        - row [ref=f67e10]:
+          - columnheader "ลำดับหยิบ" [ref=f67e11]
+          - columnheader "ไฟล์" [ref=f67e12]
+          - columnheader "ไซต์" [ref=f67e13]
+          - columnheader "ด่วน" [ref=f67e14]
+          - columnheader "สถานะ" [ref=f67e15]
+          - columnheader "P" [ref=f67e16]
+          - columnheader "NH" [ref=f67e17]
+          - columnheader "NM" [ref=f67e18]
+          - columnheader "NV" [ref=f67e19]
+          - columnheader "ครั้งที่ส่ง" [ref=f67e20]
+          - columnheader "Upstream" [ref=f67e21]
+          - columnheader "Request ID" [ref=f67e22]
+          - columnheader "เวลาส่ง" [ref=f67e23]
+          - columnheader "ประวัติการแก้" [ref=f67e24]
+      - rowgroup [ref=f67e25]:
+        - row [ref=f67e26]:
+          - cell "7" [ref=f67e27]
+          - cell "p5_nh0_nm0_nv0_afterlogout.jpg" [ref=f67e28]
+          - cell "U1" [ref=f67e29]
+          - cell [ref=f67e30]
+          - cell "OK" [ref=f67e31]
+          - cell "5" [ref=f67e32]
+          - cell "0" [ref=f67e33]
+          - cell "0" [ref=f67e34]
+          - cell "0" [ref=f67e35]
+          - cell "1" [ref=f67e36]
+          - cell "172.19.0.2:8101" [ref=f67e37]
+          - cell "e0c0ca5cb0a7bac40c23555fad4f9c08" [ref=f67e38]
+          - cell "2026-12-16 17:12:12" [ref=f67e39]
+          - cell [ref=f67e40]
+        - row [ref=f67e41]:
+          - cell "5" [ref=f67e42]
+          - cell "p5_nh0_nm0_nv0_rb_staff1.jpg" [ref=f67e43]
+          - cell "U1" [ref=f67e44]
+          - cell [ref=f67e45]
+          - cell "OK" [ref=f67e46]
+          - cell "5" [ref=f67e47]
+          - cell "0" [ref=f67e48]
+          - cell "0" [ref=f67e49]
+          - cell "0" [ref=f67e50]
+          - cell "1" [ref=f67e51]
+          - cell "172.19.0.2:8101" [ref=f67e52]
+          - cell "f4520dbc375a4684a3f06cc6b916861e" [ref=f67e53]
+          - cell "2026-12-16 17:11:37" [ref=f67e54]
+          - cell [ref=f67e55]
+        - row [ref=f67e56]:
+          - cell "2" [ref=f67e57]
+          - cell "p5_nh0_nm0_nv0_u1b.jpg" [ref=f67e58]
+          - cell "U1" [ref=f67e59]
+          - cell [ref=f67e60]
+          - cell "OK" [ref=f67e61]
+          - cell "5" [ref=f67e62]
+          - cell "0" [ref=f67e63]
+          - cell "0" [ref=f67e64]
+          - cell "0" [ref=f67e65]
+          - cell "1" [ref=f67e66]
+          - cell "172.19.0.4:8201" [ref=f67e67]
+          - cell "fcabbb4507dbc51f8c58c1725f74dd41" [ref=f67e68]
+          - cell "2026-12-16 17:09:11" [ref=f67e69]
+          - cell [ref=f67e70]
+        - row [ref=f67e71]:
+          - cell "1" [ref=f67e72]
+          - cell "p5_nh0_nm1_nv0_u1a.jpg" [ref=f67e73]
+          - cell "U1" [ref=f67e74]
+          - cell [ref=f67e75]
+          - cell "WARN" [ref=f67e76]
+          - cell "5" [ref=f67e77]
+          - cell "0" [ref=f67e78]
+          - cell "1" [ref=f67e79]
+          - cell "0" [ref=f67e80]
+          - cell "1" [ref=f67e81]
+          - cell "172.19.0.2:8101" [ref=f67e82]
+          - cell "dc8c09619d34ca7aec2f278f4172fafb" [ref=f67e83]
+          - cell "2026-12-16 17:09:11" [ref=f67e84]
+          - cell [ref=f67e85]
+  - contentinfo [ref=f67e86]: hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:15:24.030Z
+  - alert [ref=f67e87]
+```
+
+### 2026-12-16T10:15:25Z $ playwright-cli click
+error: 'target' argument: expected string, received undefined
+
+### 2026-12-16T10:15:29Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length
+### Result
+"/results rows=4"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length');
+```
+
+### 2026-12-16T10:15:31Z $ playwright-cli go-back
+### Ran Playwright code
+```js
+await page.goBack();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r116
+- [Snapshot](.playwright-cli/page-2026-12-16T10-15-33-293Z.yml)
+
+### 2026-12-16T10:15:34Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length
+### Result
+"/submit rows=0"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length');
+```
+
+### 2026-12-16T10:15:36Z $ playwright-cli reload
+### Ran Playwright code
+```js
+await page.reload();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r117
+- [Snapshot](.playwright-cli/page-2026-12-16T10-15-38-082Z.yml)
+
+### 2026-12-16T10:15:39Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length
+### Result
+"/submit rows=0"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length');
+```
+
+### 2026-12-16T10:15:41Z $ playwright-cli screenshot --filename=CH-4/03-after-logout-back.png
+### Result
+- [Screenshot of viewport](CH-4/03-after-logout-back.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-4/03-after-logout-back.png
+await page.screenshot({
+  path: 'CH-4/03-after-logout-back.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:15:48Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r118
+- [Snapshot](.playwright-cli/page-2026-12-16T10-15-49-841Z.yml)
+
+### 2026-12-16T10:15:49Z $ playwright-cli snapshot
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r118
+```yaml
+- generic [active] [ref=f70e1]:
+  - main [ref=f70e2]:
+    - generic [ref=f70e3]:
+      - heading "ผลการตรวจ" [level=1] [ref=f70e4]
+      - generic [ref=f70e5]: staff1 · ไซต์ U1 · 4 รายการ
+      - link "รีเฟรช" [ref=f70e6] [cursor=pointer]:
+        - /url: ""
+    - table [ref=f70e8]:
+      - rowgroup [ref=f70e9]:
+        - row [ref=f70e10]:
+          - columnheader "ลำดับหยิบ" [ref=f70e11]
+          - columnheader "ไฟล์" [ref=f70e12]
+          - columnheader "ไซต์" [ref=f70e13]
+          - columnheader "ด่วน" [ref=f70e14]
+          - columnheader "สถานะ" [ref=f70e15]
+          - columnheader "P" [ref=f70e16]
+          - columnheader "NH" [ref=f70e17]
+          - columnheader "NM" [ref=f70e18]
+          - columnheader "NV" [ref=f70e19]
+          - columnheader "ครั้งที่ส่ง" [ref=f70e20]
+          - columnheader "Upstream" [ref=f70e21]
+          - columnheader "Request ID" [ref=f70e22]
+          - columnheader "เวลาส่ง" [ref=f70e23]
+          - columnheader "ประวัติการแก้" [ref=f70e24]
+      - rowgroup [ref=f70e25]:
+        - row [ref=f70e26]:
+          - cell "7" [ref=f70e27]
+          - cell "p5_nh0_nm0_nv0_afterlogout.jpg" [ref=f70e28]
+          - cell "U1" [ref=f70e29]
+          - cell [ref=f70e30]
+          - cell "OK" [ref=f70e31]
+          - cell "5" [ref=f70e32]
+          - cell "0" [ref=f70e33]
+          - cell "0" [ref=f70e34]
+          - cell "0" [ref=f70e35]
+          - cell "1" [ref=f70e36]
+          - cell "172.19.0.2:8101" [ref=f70e37]
+          - cell "e0c0ca5cb0a7bac40c23555fad4f9c08" [ref=f70e38]
+          - cell "2026-12-16 17:12:12" [ref=f70e39]
+          - cell [ref=f70e40]
+        - row [ref=f70e41]:
+          - cell "5" [ref=f70e42]
+          - cell "p5_nh0_nm0_nv0_rb_staff1.jpg" [ref=f70e43]
+          - cell "U1" [ref=f70e44]
+          - cell [ref=f70e45]
+          - cell "OK" [ref=f70e46]
+          - cell "5" [ref=f70e47]
+          - cell "0" [ref=f70e48]
+          - cell "0" [ref=f70e49]
+          - cell "0" [ref=f70e50]
+          - cell "1" [ref=f70e51]
+          - cell "172.19.0.2:8101" [ref=f70e52]
+          - cell "f4520dbc375a4684a3f06cc6b916861e" [ref=f70e53]
+          - cell "2026-12-16 17:11:37" [ref=f70e54]
+          - cell [ref=f70e55]
+        - row [ref=f70e56]:
+          - cell "2" [ref=f70e57]
+          - cell "p5_nh0_nm0_nv0_u1b.jpg" [ref=f70e58]
+          - cell "U1" [ref=f70e59]
+          - cell [ref=f70e60]
+          - cell "OK" [ref=f70e61]
+          - cell "5" [ref=f70e62]
+          - cell "0" [ref=f70e63]
+          - cell "0" [ref=f70e64]
+          - cell "0" [ref=f70e65]
+          - cell "1" [ref=f70e66]
+          - cell "172.19.0.4:8201" [ref=f70e67]
+          - cell "fcabbb4507dbc51f8c58c1725f74dd41" [ref=f70e68]
+          - cell "2026-12-16 17:09:11" [ref=f70e69]
+          - cell [ref=f70e70]
+        - row [ref=f70e71]:
+          - cell "1" [ref=f70e72]
+          - cell "p5_nh0_nm1_nv0_u1a.jpg" [ref=f70e73]
+          - cell "U1" [ref=f70e74]
+          - cell [ref=f70e75]
+          - cell "WARN" [ref=f70e76]
+          - cell "5" [ref=f70e77]
+          - cell "0" [ref=f70e78]
+          - cell "1" [ref=f70e79]
+          - cell "0" [ref=f70e80]
+          - cell "1" [ref=f70e81]
+          - cell "172.19.0.2:8101" [ref=f70e82]
+          - cell "dc8c09619d34ca7aec2f278f4172fafb" [ref=f70e83]
+          - cell "2026-12-16 17:09:11" [ref=f70e84]
+          - cell [ref=f70e85]
+  - contentinfo [ref=f70e86]: hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:15:49.647Z
+  - alert [ref=f70e87]
+```
+
+### 2026-12-16T10:15:55Z $ playwright-cli snapshot
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r118
+```yaml
+- generic [active] [ref=f70e1]:
+  - main [ref=f70e2]:
+    - generic [ref=f70e3]:
+      - heading "ผลการตรวจ" [level=1] [ref=f70e4]
+      - generic [ref=f70e5]: staff1 · ไซต์ U1 · 4 รายการ
+      - link "รีเฟรช" [ref=f70e6] [cursor=pointer]:
+        - /url: ""
+    - table [ref=f70e8]:
+      - rowgroup [ref=f70e9]:
+        - row [ref=f70e10]:
+          - columnheader "ลำดับหยิบ" [ref=f70e11]
+          - columnheader "ไฟล์" [ref=f70e12]
+          - columnheader "ไซต์" [ref=f70e13]
+          - columnheader "ด่วน" [ref=f70e14]
+          - columnheader "สถานะ" [ref=f70e15]
+          - columnheader "P" [ref=f70e16]
+          - columnheader "NH" [ref=f70e17]
+          - columnheader "NM" [ref=f70e18]
+          - columnheader "NV" [ref=f70e19]
+          - columnheader "ครั้งที่ส่ง" [ref=f70e20]
+          - columnheader "Upstream" [ref=f70e21]
+          - columnheader "Request ID" [ref=f70e22]
+          - columnheader "เวลาส่ง" [ref=f70e23]
+          - columnheader "ประวัติการแก้" [ref=f70e24]
+      - rowgroup [ref=f70e25]:
+        - row [ref=f70e26]:
+          - cell "7" [ref=f70e27]
+          - cell "p5_nh0_nm0_nv0_afterlogout.jpg" [ref=f70e28]
+          - cell "U1" [ref=f70e29]
+          - cell [ref=f70e30]
+          - cell "OK" [ref=f70e31]
+          - cell "5" [ref=f70e32]
+          - cell "0" [ref=f70e33]
+          - cell "0" [ref=f70e34]
+          - cell "0" [ref=f70e35]
+          - cell "1" [ref=f70e36]
+          - cell "172.19.0.2:8101" [ref=f70e37]
+          - cell "e0c0ca5cb0a7bac40c23555fad4f9c08" [ref=f70e38]
+          - cell "2026-12-16 17:12:12" [ref=f70e39]
+          - cell [ref=f70e40]
+        - row [ref=f70e41]:
+          - cell "5" [ref=f70e42]
+          - cell "p5_nh0_nm0_nv0_rb_staff1.jpg" [ref=f70e43]
+          - cell "U1" [ref=f70e44]
+          - cell [ref=f70e45]
+          - cell "OK" [ref=f70e46]
+          - cell "5" [ref=f70e47]
+          - cell "0" [ref=f70e48]
+          - cell "0" [ref=f70e49]
+          - cell "0" [ref=f70e50]
+          - cell "1" [ref=f70e51]
+          - cell "172.19.0.2:8101" [ref=f70e52]
+          - cell "f4520dbc375a4684a3f06cc6b916861e" [ref=f70e53]
+          - cell "2026-12-16 17:11:37" [ref=f70e54]
+          - cell [ref=f70e55]
+        - row [ref=f70e56]:
+          - cell "2" [ref=f70e57]
+          - cell "p5_nh0_nm0_nv0_u1b.jpg" [ref=f70e58]
+          - cell "U1" [ref=f70e59]
+          - cell [ref=f70e60]
+          - cell "OK" [ref=f70e61]
+          - cell "5" [ref=f70e62]
+          - cell "0" [ref=f70e63]
+          - cell "0" [ref=f70e64]
+          - cell "0" [ref=f70e65]
+          - cell "1" [ref=f70e66]
+          - cell "172.19.0.4:8201" [ref=f70e67]
+          - cell "fcabbb4507dbc51f8c58c1725f74dd41" [ref=f70e68]
+          - cell "2026-12-16 17:09:11" [ref=f70e69]
+          - cell [ref=f70e70]
+        - row [ref=f70e71]:
+          - cell "1" [ref=f70e72]
+          - cell "p5_nh0_nm1_nv0_u1a.jpg" [ref=f70e73]
+          - cell "U1" [ref=f70e74]
+          - cell [ref=f70e75]
+          - cell "WARN" [ref=f70e76]
+          - cell "5" [ref=f70e77]
+          - cell "0" [ref=f70e78]
+          - cell "1" [ref=f70e79]
+          - cell "0" [ref=f70e80]
+          - cell "1" [ref=f70e81]
+          - cell "172.19.0.2:8101" [ref=f70e82]
+          - cell "dc8c09619d34ca7aec2f278f4172fafb" [ref=f70e83]
+          - cell "2026-12-16 17:09:11" [ref=f70e84]
+          - cell [ref=f70e85]
+  - contentinfo [ref=f70e86]: hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:15:49.647Z
+  - alert [ref=f70e87]
+```
+
+### 2026-12-16T10:16:06Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:16:07Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r119
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-09-077Z.yml)
+
+### 2026-12-16T10:16:09Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:16:11Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:16:12Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r120
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-14-254Z.yml)
+
+### 2026-12-16T10:16:15Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:16:17Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r121
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-18-997Z.yml)
+
+### 2026-12-16T10:16:19Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/submit banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:16:18.819Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:16:21Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r122
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-22-225Z.yml)
+
+### 2026-12-16T10:16:22Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/results banner=false logoutBtn=false build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:16:22.027Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:16:24Z $ playwright-cli goto http://127.0.0.1:3430/report
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/report');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r123
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-26-398Z.yml)
+
+### 2026-12-16T10:16:26Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:16:26.241Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:16:28Z $ playwright-cli goto http://127.0.0.1:3430/telemetry
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/telemetry');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r124
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-29-498Z.yml)
+
+### 2026-12-16T10:16:30Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:16:29.356Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:16:32Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r125
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-33-621Z.yml)
+
+### 2026-12-16T10:16:34Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:16:33.427Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:16:35Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:16:36Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r126
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-37-964Z.yml)
+
+### 2026-12-16T10:16:38Z $ playwright-cli fill [data-testid=login-username] reviewer1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('reviewer1');
+```
+
+### 2026-12-16T10:16:39Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:16:41Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r127
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-43-983Z.yml)
+
+### 2026-12-16T10:16:45Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/results | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:16:46Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r128
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-48-001Z.yml)
+
+### 2026-12-16T10:16:48Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:16:47.824Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:16:50Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r129
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-51-885Z.yml)
+
+### 2026-12-16T10:16:52Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/results banner=false logoutBtn=false build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:16:51.670Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:16:54Z $ playwright-cli goto http://127.0.0.1:3430/report
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/report');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/report
+- Page Title: SiteGate
+### Snapshot r130
+- [Snapshot](.playwright-cli/page-2026-12-16T10-16-55-937Z.yml)
+
+### 2026-12-16T10:16:56Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/report banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:16:55.488Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:17:00Z $ playwright-cli goto http://127.0.0.1:3430/telemetry
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/telemetry');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r131
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-02-788Z.yml)
+
+### 2026-12-16T10:17:03Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:17:02.454Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:17:06Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r132
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-07-967Z.yml)
+
+### 2026-12-16T10:17:08Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:17:07.581Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:17:11Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:17:13Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r133
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-15-594Z.yml)
+
+### 2026-12-16T10:17:15Z $ playwright-cli fill [data-testid=login-username] admin1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('admin1');
+```
+
+### 2026-12-16T10:17:17Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:17:19Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/telemetry
+- Page Title: SiteGate
+### Snapshot r134
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-23-078Z.yml)
+
+### 2026-12-16T10:17:24Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/telemetry | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:17:27Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r135
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-29-717Z.yml)
+
+### 2026-12-16T10:17:30Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:17:29.318Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:17:32Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r136
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-34-430Z.yml)
+
+### 2026-12-16T10:17:34Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:17:34.207Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:17:37Z $ playwright-cli goto http://127.0.0.1:3430/report
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/report');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r137
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-38-729Z.yml)
+
+### 2026-12-16T10:17:39Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:17:38.536Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:17:40Z $ playwright-cli goto http://127.0.0.1:3430/telemetry
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/telemetry');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/telemetry
+- Page Title: SiteGate
+### Snapshot r138
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-43-005Z.yml)
+
+### 2026-12-16T10:17:43Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/telemetry banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:17:42.463Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:17:45Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r139
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-46-432Z.yml)
+
+### 2026-12-16T10:17:46Z $ playwright-cli eval () => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")
+### Result
+"/login banner=true logoutBtn=true build-stamp=hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:17:46.234Z"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" banner="+!!document.querySelector("header")+" logoutBtn="+[...document.querySelectorAll("button")].some(b=>b.innerText.includes("ออกจากระบบ"))+" build-stamp="+(document.querySelector("[data-testid=build-stamp]")?.innerText||"MISSING")');
+```
+
+### 2026-12-16T10:17:48Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:17:49Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r140
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-50-941Z.yml)
+
+### 2026-12-16T10:17:50Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:17:52Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:17:54Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r141
+- [Snapshot](.playwright-cli/page-2026-12-16T10-17-56-874Z.yml)
+
+### 2026-12-16T10:17:58Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:17:59Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r142
+- [Snapshot](.playwright-cli/page-2026-12-16T10-18-01-270Z.yml)
+
+### 2026-12-16T10:18:01Z $ playwright-cli screenshot --full-page --filename=CH-4/05-results-no-header.png
+### Result
+- [Screenshot of full page](CH-4/05-results-no-header.png)
+### Ran Playwright code
+```js
+// Screenshot full page and save it as CH-4/05-results-no-header.png
+await page.screenshot({
+  fullPage: true,
+  path: 'CH-4/05-results-no-header.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:18:23Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:18:24Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r143
+- [Snapshot](.playwright-cli/page-2026-12-16T10-18-25-715Z.yml)
+
+### 2026-12-16T10:18:25Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:18:27Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:18:29Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r144
+- [Snapshot](.playwright-cli/page-2026-12-16T10-18-32-534Z.yml)
+
+### 2026-12-16T10:18:33Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:18:37Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r145
+- [Snapshot](.playwright-cli/page-2026-12-16T10-18-39-476Z.yml)
+
+### 2026-12-16T10:18:39Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r146
+- [Snapshot](.playwright-cli/page-2026-12-16T10-18-43-945Z.yml)
+
+### 2026-12-16T10:18:44Z $ playwright-cli snapshot
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r146
+```yaml
+- generic [active] [ref=f93e1]:
+  - banner [ref=f93e2]:
+    - link [ref=f93e3] [cursor=pointer]:
+      - /url: /
+      - img "SiteGate" [ref=f93e4]
+      - strong [ref=f93e5]: SiteGate
+    - navigation [ref=f93e6]:
+      - link "ส่งงาน" [ref=f93e7] [cursor=pointer]:
+        - /url: ""
+      - link "ผล" [ref=f93e8] [cursor=pointer]:
+        - /url: /results
+    - generic [ref=f93e9]:
+      - generic [ref=f93e10]: staff1 · ผู้ส่งงาน · U1
+      - button "ออกจากระบบ" [ref=f93e12]
+  - main [ref=f93e13]:
+    - heading "ส่งงาน · ไซต์ U1" [level=1] [ref=f93e14]
+    - generic [ref=f93e15]:
+      - generic [ref=f93e16]:
+        - text: รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)
+        - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f93e17]
+      - generic [ref=f93e18]:
+        - checkbox "ชุดด่วน (ไม่เกิน 5 รูป)" [ref=f93e19]
+        - text: ชุดด่วน (ไม่เกิน 5 รูป)
+      - button "ส่งงาน" [ref=f93e21]
+  - contentinfo [ref=f93e22]: hw-21a-49ym0p · mock · 0f1e931 · 2026-12-16T10:18:43.461Z
+  - alert [ref=f93e23]
+```
+
+### 2026-12-16T10:18:47Z $ playwright-cli click f93e12
+### Ran Playwright code
+```js
+await page.getByTestId('logout').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r147
+- [Snapshot](.playwright-cli/page-2026-12-16T10-18-50-236Z.yml)
+
+### 2026-12-16T10:18:51Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length
+### Result
+"/login rows=0"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length');
+```
+
+### 2026-12-16T10:18:53Z $ playwright-cli go-back
+### Ran Playwright code
+```js
+await page.goBack();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r148
+- [Snapshot](.playwright-cli/page-2026-12-16T10-18-55-088Z.yml)
+### Snapshot changes since r147
+```diff
+  - generic [active] [ref=f93e1]:
+    - banner [ref=f93e24]:
+-     - link "เข้าสู่ระบบ" [ref=f93e29] [cursor=pointer]:
+-       - /url: ""
++     - link "เข้าสู่ระบบ" [ref=f93e29] [cursor=pointer]:
++       - /url: /login
+```
+
+### 2026-12-16T10:18:56Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length
+### Result
+"/login rows=0"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+
+### 2026-12-16T10:18:58Z $ playwright-cli go-back
+### Ran Playwright code
+```js
+await page.goBack();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r149
+- [Snapshot](.playwright-cli/page-2026-12-16T10-19-00-349Z.yml)
+
+### 2026-12-16T10:19:01Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length
+### Result
+"/login rows=0"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length');
+```
+
+### 2026-12-16T10:19:03Z $ playwright-cli reload
+### Ran Playwright code
+```js
+await page.reload();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r150
+- [Snapshot](.playwright-cli/page-2026-12-16T10-19-05-263Z.yml)
+
+### 2026-12-16T10:19:06Z $ playwright-cli eval () => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length
+### Result
+"/login rows=0"
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname+" rows="+document.querySelectorAll("[data-testid=result-row]").length');
+```
+
+### 2026-12-16T10:19:08Z $ playwright-cli screenshot --filename=CH-4/03-after-logout-back.png
+### Result
+- [Screenshot of viewport](CH-4/03-after-logout-back.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-4/03-after-logout-back.png
+await page.screenshot({
+  path: 'CH-4/03-after-logout-back.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+

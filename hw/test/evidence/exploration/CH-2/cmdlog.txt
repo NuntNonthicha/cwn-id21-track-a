@@ -1,0 +1,267 @@
+### 2026-12-16T10:01:34Z test-api reset -> {"ok":true}
+### 2026-12-16T10:01:34Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:01:35Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r37
+- [Snapshot](.playwright-cli/page-2026-12-16T10-01-36-972Z.yml)
+
+### 2026-12-16T10:01:37Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:01:37Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:01:38Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r38
+- [Snapshot](.playwright-cli/page-2026-12-16T10-01-40-933Z.yml)
+
+### 2026-12-16T10:01:42Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:01:43Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r39
+- [Snapshot](.playwright-cli/page-2026-12-16T10-01-45-175Z.yml)
+
+### 2026-12-16T10:01:45Z $ playwright-cli click [data-testid=submit-files]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-files]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+### Modal state
+- [File chooser]: can be handled by upload
+### Snapshot
+- [Snapshot](.playwright-cli/page-2026-12-16T10-01-46-683Z.yml)
+
+### 2026-12-16T10:01:46Z $ playwright-cli upload /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh2_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm1_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm2_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm3_nv0.jpg /workspace/plans/sitegate/explore/files/p4_nh0_nm0_nv1.jpg /workspace/plans/sitegate/explore/files/p4_nh0_nm0_nv2.jpg /workspace/plans/sitegate/explore/files/p4_nh0_nm0_nv3.jpg /workspace/plans/sitegate/explore/files/p0_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p1_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p2_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p15_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p16_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p17_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p16_nh1_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm1_nv3.jpg /workspace/plans/sitegate/explore/files/p0_nh0_nm0_nv1.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm1_nv1.jpg /workspace/plans/sitegate/explore/files/p4_nh0_nm1_nv3.jpg /workspace/plans/sitegate/explore/files/p3_nh0_nm0_nv1.jpg /workspace/plans/sitegate/explore/files/p3_nh0_nm0_nv2.jpg /workspace/plans/sitegate/explore/files/p1_nh0_nm0_nv1.jpg /workspace/plans/sitegate/explore/files/p2_nh0_nm0_nv1.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv2.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv3.jpg /workspace/plans/sitegate/explore/files/p15_nh0_nm0_nv8.jpg /workspace/plans/sitegate/explore/files/p15_nh0_nm0_nv7.jpg /workspace/plans/sitegate/explore/files/p0_nh1_nm2_nv0.jpg /workspace/plans/sitegate/explore/files/p16_nh0_nm1_nv0.jpg
+### Ran Playwright code
+```js
+await fileChooser.setFiles(["/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh2_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm1_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm2_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm3_nv0.jpg","/workspace/plans/sitegate/explore/files/p4_nh0_nm0_nv1.jpg","/workspace/plans/sitegate/explore/files/p4_nh0_nm0_nv2.jpg","/workspace/plans/sitegate/explore/files/p4_nh0_nm0_nv3.jpg","/workspace/plans/sitegate/explore/files/p0_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p1_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p2_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p15_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p16_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p17_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p16_nh1_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm1_nv3.jpg","/workspace/plans/sitegate/explore/files/p0_nh0_nm0_nv1.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm1_nv1.jpg","/workspace/plans/sitegate/explore/files/p4_nh0_nm1_nv3.jpg","/workspace/plans/sitegate/explore/files/p3_nh0_nm0_nv1.jpg","/workspace/plans/sitegate/explore/files/p3_nh0_nm0_nv2.jpg","/workspace/plans/sitegate/explore/files/p1_nh0_nm0_nv1.jpg","/workspace/plans/sitegate/explore/files/p2_nh0_nm0_nv1.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv2.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv3.jpg","/workspace/plans/sitegate/explore/files/p15_nh0_nm0_nv8.jpg","/workspace/plans/sitegate/explore/files/p15_nh0_nm0_nv7.jpg","/workspace/plans/sitegate/explore/files/p0_nh1_nm2_nv0.jpg","/workspace/plans/sitegate/explore/files/p16_nh0_nm1_nv0.jpg"])
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r40
+- [Snapshot](.playwright-cli/page-2026-12-16T10-01-48-397Z.yml)
+### Snapshot changes since r39
+```diff
+- - generic [active] [ref=f17e1]:
++ - generic [ref=f17e1]:
+    - main [ref=f17e13]:
+      - generic [ref=f17e15]:
+        - generic [ref=f17e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f17e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f17e17]
+```
+
+### 2026-12-16T10:01:48Z $ playwright-cli click [data-testid=submit-send]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-send]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r41
+- [Snapshot](.playwright-cli/page-2026-12-16T10-01-50-779Z.yml)
+### Snapshot changes since r40
+```diff
+- - generic [ref=f17e1]:
++ - generic [active] [ref=f17e1]:
+    - main [ref=f17e13]:
+      - generic [ref=f17e15]:
+        - generic [ref=f17e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f17e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f17e17]
+        ...
++       - status [ref=f17e24]:
++         - text: ส่งแล้ว 30 รูป · ดูสถานะที่หน้า ผล
++         - link "ไปหน้าผล" [ref=f17e25] [cursor=pointer]:
++           - /url: /results
+```
+
+### 2026-12-16T10:01:52Z $ playwright-cli eval () => [...document.querySelectorAll('[data-testid=submit-error],[data-testid=submit-ok]')].map(e=>e.dataset.testid+': '+e.innerText).join(' | ')
+### Result
+"submit-ok: ส่งแล้ว 30 รูป · ดูสถานะที่หน้า ผล ไปหน้าผล"
+### Ran Playwright code
+```js
+await page.evaluate('() => [...document.querySelectorAll(\'[data-testid=submit-error],[data-testid=submit-ok]\')].map(e=>e.dataset.testid+\': \'+e.innerText).join(\' | \')');
+```
+
+### 2026-12-16T10:01:54Z $ playwright-cli requests
+### Result
+138. [POST] http://127.0.0.1:3430/api/submit => [201] Created
+Note: 7 static requests not shown, run with --static option to see them.
+
+### 2026-12-16T10:02:07Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r42
+- [Snapshot](.playwright-cli/page-2026-12-16T10-02-08-583Z.yml)
+
+### 2026-12-16T10:02:08Z $ playwright-cli click [data-testid=submit-files]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-files]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+### Modal state
+- [File chooser]: can be handled by upload
+### Snapshot
+- [Snapshot](.playwright-cli/page-2026-12-16T10-02-09-745Z.yml)
+
+### 2026-12-16T10:02:09Z $ playwright-cli upload /workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0_a.jpg /workspace/plans/sitegate/explore/files/P5_NH1_NM0_NV0.jpg /workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0.png /workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0.jpeg /workspace/plans/sitegate/explore/files/p05_nh01_nm00_nv00.jpg /workspace/plans/sitegate/explore/files/p5_nh1_nm0.jpg /workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0x.jpg /workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0-a.jpg /workspace/plans/sitegate/explore/files/x_p5_nh1_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0_.jpg /workspace/plans/sitegate/explore/files/p999_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh1000_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh999_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p1000_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_nh1.jpg /workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0_poisonless.jpg /workspace/plans/sitegate/explore/files/p5_nh_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p-1_nh0_nm0_nv0.jpg /workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0.jpg.jpg /workspace/plans/sitegate/explore/files/p4_nh0_nm0_nv2_fail2.jpg
+### Ran Playwright code
+```js
+await fileChooser.setFiles(["/workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0_a.jpg","/workspace/plans/sitegate/explore/files/P5_NH1_NM0_NV0.jpg","/workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0.png","/workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0.jpeg","/workspace/plans/sitegate/explore/files/p05_nh01_nm00_nv00.jpg","/workspace/plans/sitegate/explore/files/p5_nh1_nm0.jpg","/workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0x.jpg","/workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0-a.jpg","/workspace/plans/sitegate/explore/files/x_p5_nh1_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0_.jpg","/workspace/plans/sitegate/explore/files/p999_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh1000_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh999_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p1000_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_nh1.jpg","/workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0_poisonless.jpg","/workspace/plans/sitegate/explore/files/p5_nh_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p-1_nh0_nm0_nv0.jpg","/workspace/plans/sitegate/explore/files/p5_nh1_nm0_nv0.jpg.jpg","/workspace/plans/sitegate/explore/files/p4_nh0_nm0_nv2_fail2.jpg"])
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r43
+- [Snapshot](.playwright-cli/page-2026-12-16T10-02-11-423Z.yml)
+### Snapshot changes since r42
+```diff
+- - generic [active] [ref=f18e1]:
++ - generic [ref=f18e1]:
+    - main [ref=f18e13]:
+      - generic [ref=f18e15]:
+        - generic [ref=f18e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f18e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f18e17]
+```
+
+### 2026-12-16T10:02:11Z $ playwright-cli click [data-testid=submit-send]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-send]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r44
+- [Snapshot](.playwright-cli/page-2026-12-16T10-02-13-543Z.yml)
+### Snapshot changes since r43
+```diff
+- - generic [ref=f18e1]:
++ - generic [active] [ref=f18e1]:
+    - main [ref=f18e13]:
+      - generic [ref=f18e15]:
+        - generic [ref=f18e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f18e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f18e17]
+        ...
++       - status [ref=f18e24]:
++         - text: ส่งแล้ว 20 รูป · ดูสถานะที่หน้า ผล
++         - link "ไปหน้าผล" [ref=f18e25] [cursor=pointer]:
++           - /url: /results
+```
+
+### 2026-12-16T10:02:15Z $ playwright-cli eval () => [...document.querySelectorAll('[data-testid=submit-error],[data-testid=submit-ok]')].map(e=>e.dataset.testid+': '+e.innerText).join(' | ')
+### Result
+"submit-ok: ส่งแล้ว 20 รูป · ดูสถานะที่หน้า ผล ไปหน้าผล"
+### Ran Playwright code
+```js
+await page.evaluate('() => [...document.querySelectorAll(\'[data-testid=submit-error],[data-testid=submit-ok]\')].map(e=>e.dataset.testid+\': \'+e.innerText).join(\' | \')');
+```
+
+### 2026-12-16T10:02:17Z $ playwright-cli requests
+### Result
+146. [POST] http://127.0.0.1:3430/api/submit => [201] Created
+Note: 7 static requests not shown, run with --static option to see them.
+
+### 2026-12-16T10:02:26Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r45
+- [Snapshot](.playwright-cli/page-2026-12-16T10-02-27-832Z.yml)
+
+### 2026-12-16T10:02:27Z $ playwright-cli eval () => [...document.querySelectorAll("[data-testid=result-row]")].map(r=>{const c=n=>r.querySelector("[data-col="+n+"]")?.textContent.trim(); return [r.dataset.item,r.dataset.status,r.dataset.originalStatus,"P"+c("P"),"NH"+c("NH"),"NM"+c("NM"),"NV"+c("NV"),"seq"+r.dataset.seq,"att"+r.dataset.attempts].join(" ")}).join("\n")
+### Result
+"p4_nh0_nm0_nv2_fail2.jpg WARN WARN P4 NH0 NM0 NV2 seq50 att3\np5_nh1_nm0_nv0.jpg.jpg OK OK P3 NH0 NM0 NV0 seq49 att1\np-1_nh0_nm0_nv0.jpg OK OK P3 NH0 NM0 NV0 seq48 att1\np5_nh_nm0_nv0.jpg OK OK P3 NH0 NM0 NV0 seq47 att1\np5_nh1_nm0_nv0_poisonless.jpg ERROR ERROR P0 NH0 NM0 NV0 seq46 att3\np5_nh0_nm0_nv0_nh1.jpg OK OK P5 NH0 NM0 NV0 seq45 att1\np1000_nh0_nm0_nv0.jpg OK OK P3 NH0 NM0 NV0 seq44 att1\np5_nh999_nm0_nv0.jpg ALERT ALERT P5 NH999 NM0 NV0 seq43 att1\np5_nh1000_nm0_nv0.jpg OK OK P3 NH0 NM0 NV0 seq42 att1\np999_nh0_nm0_nv0.jpg INVALID INVALID P999 NH0 NM0 NV0 seq41 att1\np5_nh1_nm0_nv0_.jpg ALERT ALERT P5 NH1 NM0 NV0 seq40 att1\nx_p5_nh1_nm0_nv0.jpg OK OK P3 NH0 NM0 NV0 seq39 att1\np5_nh1_nm0_nv0-a.jpg OK OK P3 NH0 NM0 NV0 seq38 att1\np5_nh1_nm0_nv0x.jpg OK OK P3 NH0 NM0 NV0 seq37 att1\np5_nh1_nm0.jpg OK OK P3 NH0 NM0 NV0 seq36 att1\np05_nh01_nm00_nv00.jpg ALERT ALERT P5 NH1 NM0 NV0 seq35 att1\np5_nh1_nm0_nv0.jpeg ALERT ALERT P5 NH1 NM0 NV0 seq34 att1\np5_nh1_nm0_nv0.png ALERT ALERT P5 NH1 NM0 NV0 seq33 att1\nP5_NH1_NM0_NV0.jpg ALERT ALERT P5 NH1 NM0 NV0 seq32 att1\np5_nh1_nm0_nv0_a.jpg ALERT ALERT P5 NH1 NM0 NV0 seq31 att1\np16_nh0_nm1_nv0.jpg INVALID INVALID P16 NH0 NM1 NV0 seq30 att1\np0_nh1_nm2_nv0.jpg INVALID INVALID P0 NH1 NM2 NV0 seq29 att1\np15_nh0_nm0_nv7.jpg WARN WARN P15 NH0 NM0 NV7 seq28 att1\np15_nh0_nm0_nv8.jpg ALERT ALERT P15 NH0 NM0 NV8 seq27 att1\np5_nh0_nm0_nv3.jpg ALERT ALERT P5 NH0 NM0 NV3 seq26 att1\np5_nh0_nm0_nv2.jpg WARN WARN P5 NH0 NM0 NV2 seq25 att1\np2_nh0_nm0_nv1.jpg WARN WARN P2 NH0 NM0 NV1 seq24 att1\np1_nh0_nm0_nv1.jpg ALERT ALERT P1 NH0 NM0 NV1 seq23 att1\np3_nh0_nm0_nv2.jpg ALERT ALERT P3 NH0 NM0 NV2 seq22 att1\np3_nh0_nm0_nv1.jpg WARN WARN P3 NH0 NM0 NV1 seq21 att1\np4_nh0_nm1_nv3.jpg ALERT ALERT P4 NH0 NM1 NV3 seq20 att1\np5_nh0_nm1_nv1.jpg WARN WARN P5 NH0 NM1 NV1 seq19 att1\np0_nh0_nm0_nv1.jpg INVALID INVALID P0 NH0 NM0 NV1 seq18 att1\np5_nh0_nm1_nv3.jpg ALERT ALERT P5 NH0 NM1 NV3 seq17 att1\np16_nh1_nm0_nv0.jpg INVALID INVALID P16 NH1 NM0 NV0 seq16 att1\np17_nh0_nm0_nv0.jpg INVALID INVALID P17 NH0 NM0 NV0 seq15 att1\np16_nh0_nm0_nv0.jpg INVALID INVALID P16 NH0 NM0 NV0 seq14 att1\np15_nh0_nm0_nv0.jpg OK OK P15 NH0 NM0 NV0 seq13 att1\np2_nh0_nm0_nv0.jpg OK OK P2 NH0 NM0 NV0 seq12 att1\np1_nh0_nm0_nv0.jpg OK OK P1 NH0 NM0 NV0 seq11 att1\np0_nh0_nm0_nv0.jpg INVALID INVALID P0 NH0 NM0 NV0 seq10 att1\np4_nh0_nm0_nv3.jpg ALERT ALERT P4 NH0 NM0 NV3 seq9 att1\np4_nh0_nm0_nv2.jpg WARN WARN P4 NH0 NM0 NV2 seq8 att1\np4_nh0_nm0_nv1.jpg WARN WARN P4 NH0 NM0 NV1 seq7 att1\np5_nh0_nm3_nv0.jpg ALERT ALERT P5 NH0 NM3 NV0 seq6 att1\np5_nh0_nm2_nv0.jpg ALERT ALERT P5 NH0 NM2 NV0 seq5 att1\np5_nh0_nm1_nv0.jpg WARN WARN P5 NH0 NM1 NV0 seq4 att1\np5_nh2_nm0_nv0.jpg ALERT ALERT P5 NH2 NM0 NV0 seq3 att1\np5_nh1_nm0_nv0.jpg ALERT ALERT P5 NH1 NM0 NV0 seq2 att1\np5_nh0_nm0_nv0.jpg OK OK P5 NH0 NM0 NV0 seq1 att1"
+### Ran Playwright code
+```js
+await page.evaluate('() => [...document.querySelectorAll("[data-testid=result-row]")].map(r=>{const c=n=>r.querySelector("[data-col="+n+"]")?.textContent.trim(); return [r.dataset.item,r.dataset.status,r.dataset.originalStatus,"P"+c("P"),"NH"+c("NH"),"NM"+c("NM"),"NV"+c("NV"),"seq"+r.dataset.seq,"att"+r.dataset.attempts].join(" ")}).join("\\n")');
+```
+
+### 2026-12-16T10:02:29Z $ playwright-cli screenshot --full-page --filename=CH-2/01-results.png
+### Result
+- [Screenshot of full page](CH-2/01-results.png)
+### Ran Playwright code
+```js
+// Screenshot full page and save it as CH-2/01-results.png
+await page.screenshot({
+  fullPage: true,
+  path: 'CH-2/01-results.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:02:44Z $ playwright-cli eval () => { const hs=[...document.querySelectorAll("thead th")].map(t=>t.innerText).join(" | "); const rs=[...document.querySelectorAll("[data-testid=result-row]")]; const pick=n=>rs.find(r=>r.dataset.item===n); return hs+"\n"+["p5_nh1_nm0_nv0_poisonless.jpg","p4_nh0_nm0_nv2_fail2.jpg","p16_nh1_nm0_nv0.jpg","p5_nh0_nm1_nv0.jpg"].map(n=>pick(n).innerText.replace(/\s+/g," ")).join("\n") }
+### Result
+"ลำดับหยิบ | ไฟล์ | ไซต์ | ด่วน | สถานะ | P | NH | NM | NV | ครั้งที่ส่ง | Upstream | Request ID | เวลาส่ง | ประวัติการแก้\n46 p5_nh1_nm0_nv0_poisonless.jpg U1 ERROR HTTP 500: <!DOCTYPE HTML> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>Error response</title> </head> <body> <h1>Error respon 0 0 0 0 3 172.19.0.4:8201 21fa2efa1feeba9586746959c278e0ad 2026-12-16 17:02:12 \n50 p4_nh0_nm0_nv2_fail2.jpg U1 WARN 4 0 0 2 3 172.19.0.2:8101 e88829ccf7e86e052b1e0635e7ffa3d9 2026-12-16 17:02:12 \n16 p16_nh1_nm0_nv0.jpg U1 INVALID 16 1 0 0 1 172.19.0.4:8201 70f097b8cc10574c65c1bf5b6e46c428 2026-12-16 17:01:49 \n4 p5_nh0_nm1_nv0.jpg U1 WARN 5 0 1 0 1 172.19.0.4:8201 34c3b2390b8194bb717e56bf3b2f26d1 2026-12-16 17:01:49 "
+### Ran Playwright code
+```js
+await page.evaluate('() => { const hs=[...document.querySelectorAll("thead th")].map(t=>t.innerText).join(" | "); const rs=[...document.querySelectorAll("[data-testid=result-row]")]; const pick=n=>rs.find(r=>r.dataset.item===n); return hs+"\\n"+["p5_nh1_nm0_nv0_poisonless.jpg","p4_nh0_nm0_nv2_fail2.jpg","p16_nh1_nm0_nv0.jpg","p5_nh0_nm1_nv0.jpg"].map(n=>pick(n).innerText.replace(/\\s+/g," ")).join("\\n") }');
+```
+
+### 2026-12-16T10:02:46Z [as staff1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:02:46 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"U1","count":50,"items":[{"id":"e47db8ef-0b35-4ef2-a133-ebb9a7b7d25e","batch_id":"b4f63c1f-c108-436d-8776-14c96a2997ab","unit":"U1","filename":"p4_nh0_nm0_nv2_fail2.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":50,"attempts":3,"p":4,"nh":0,"nm":0,"nv":2,"upstream":"172.19.0.2:8101","request_id":"e88829ccf7e86e052b1e0635e7ffa3d9","last_error":"HTTP 500: <!DOCTYPE HTML> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>Error response</title> </head> <body> <h1>Error respon","submit_date":"2026-12-16","created_at":"2026-12-16T10:02:12.552Z","finished_at":"2026-12-16T10:02:13.873Z","overrides":[]},{"id":"d60cd43e-57de-4519-9936-ed0ec170f789","batch_id":"b4f63c1f-c108-436d-8776-14c96a2997ab","unit":"U1","filename":"p5_nh1_nm0_nv0.jpg.jpg","urgent":false,"status":"OK","original_status":"OK","seq":49,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"7e44fb4e492ca714c1becdb58cd0f682","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:02:12.552Z","finished_at":"2026-12-16T10:02:13.826Z","overrides":[]},{"id":"aa19a124-0fd8-40b5-9b6d-ff70be0f6c3c","batch_id":"b4f63c1f-c108-436d-8776-14c96a2997ab","unit":"U1","filename":"p-1_nh0_nm0_nv0.jpg","urgent":false,"status":"OK","original_status":"OK","seq":48,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"507d7657efbf6d68c7a07cf98462701b","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:02:12.552Z","finished_at":"2026-12-16T10:02:13.806Z","overrides":[]},{"id":"10fd37ae-c25e-49e1-89ee-f9fac0e472aa","batch_id":"b4f63c1f-c108-436d-8776-14c96a2997ab","unit":"U1","filename":"p5_nh_nm0_nv0.jpg","urgent":false,"status":"OK","original_status":"OK","seq":47,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"ed37b2fefeff682f6b0da87709024400","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:02:12.552Z","finished_at":"2026-12-16T10:02:13.758Z","overrides":[]},{"id":"45baca10-d297-43af-9fde-b5a3af4b5b5d","batch_id":"b4f63c1f-c108-436d-8776-14c96a2997ab","unit":"U1","filename":"p5_nh1_nm0_nv0_poisonless.jpg","urgent":false,"status":"ERROR","original_status":"ERROR

@@ -1,0 +1,4 @@
+{'status_before': 'WARN', 'status_after': 'OK', 'reason': 'ดับเบิลคลิกทดสอบบันทึก', 'edited_by': 'reviewer1', 'edited_at': '2026-12-16T10:23:54.504Z'}
+{'status_before': 'OK', 'status_after': 'OK', 'reason': 'ดับเบิลคลิกทดสอบบันทึก', 'edited_by': 'reviewer1', 'edited_at': '2026-12-16T10:23:54.674Z'}
+e50e883c history rows 2 [('WARN', 'ALERT', '10:24:34.439'), ('ALERT', 'ALERT', '10:24:34.750')]
+85cfed2f history rows 1 [('WARN', 'ALERT', '10:24:51.772')]

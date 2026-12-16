@@ -1,0 +1,5 @@
+"ลำดับหยิบ | ไฟล์ | ไซต์ | ด่วน | สถานะ | P | NH | NM | NV | ครั้งที่ส่ง | Upstream | Request ID | เวลาส่ง | ประวัติการแก้
+46 p5_nh1_nm0_nv0_poisonless.jpg U1 ERROR HTTP 500: <!DOCTYPE HTML> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>Error response</title> </head> <body> <h1>Error respon 0 0 0 0 3 172.19.0.4:8201 21fa2efa1feeba9586746959c278e0ad 2026-12-16 17:02:12 
+50 p4_nh0_nm0_nv2_fail2.jpg U1 WARN 4 0 0 2 3 172.19.0.2:8101 e88829ccf7e86e052b1e0635e7ffa3d9 2026-12-16 17:02:12 
+16 p16_nh1_nm0_nv0.jpg U1 INVALID 16 1 0 0 1 172.19.0.4:8201 70f097b8cc10574c65c1bf5b6e46c428 2026-12-16 17:01:49 
+4 p5_nh0_nm1_nv0.jpg U1 WARN 5 0 1 0 1 172.19.0.4:8201 34c3b2390b8194bb717e56bf3b2f26d1 2026-12-16 17:01:49 "

@@ -1,0 +1,10 @@
+200 {'QUEUED': 169, 'PROCESSING': 4, 'OK': 27}
+restart web 10:06:22
+health back after 2s 10:06:26
+200 {'QUEUED': 158, 'OK': 42}
+200 {'OK': 200}
+items 200 seq unique True max attempts 2 attempts hist {1: 196, 2: 4} status {'OK': 200}
+  r2_16.jpg OK 2 46 
+  r2_15.jpg OK 2 45 
+  r2_14.jpg OK 2 44 
+  r2_13.jpg OK 2 43 

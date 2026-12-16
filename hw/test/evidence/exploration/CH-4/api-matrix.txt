@@ -1,0 +1,6 @@
+user       results  report   csv      telem    submit   override me      
+staff1     200      403      403      403      201      403      200     
+staff2     200      403      403      403      201      403      200     
+reviewer1  200      200      200      403      403      200      200     
+admin1     403      403      403      200      403      403      200     
+-          401      401      401      401      401      401      401     

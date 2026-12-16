@@ -1,0 +1,56 @@
+### http://127.0.0.1:8080/lb/health
+HTTP/1.1 200 OK
+Content-Type: application/octet-stream
+{"status":"ok","service":"nginx"}
+### -XPOST -F file=@files/_base.jpg;filename=p5_nh1_nm0_nv0.jpg http://127.0.0.1:8080/v1/detect
+HTTP/1.1 401 Unauthorized
+Content-Type: text/html
+X-Request-Id: 7403a9a11956eaf76b7e65b3af7b22e6
+### -XPOST -H Authorization: Bearer wrong -F file=@files/_base.jpg;filename=p5_nh1_nm0_nv0.jpg http://127.0.0.1:8080/v1/detect
+HTTP/1.1 401 Unauthorized
+Content-Type: text/html
+X-Request-Id: fbd7b23b301c86d6a20d03b2acef8836
+### -XPOST -H Authorization: bearer hw-mock-api-key -F file=@files/_base.jpg;filename=p5_nh1_nm0_nv0.jpg http://127.0.0.1:8080/v1/detect
+HTTP/1.1 401 Unauthorized
+Content-Type: text/html;charset=utf-8
+X-Request-Id: 17bae080fdc5fc336d48103f3151c44b
+X-Upstream: 172.19.0.4:8201
+### -XPOST -H Authorization: Bearer hw-mock-api-key -F file=@files/_base.jpg;filename=p5_nh1_nm0_nv0.jpg http://127.0.0.1:8080/v1/detect
+HTTP/1.1 200 OK
+Content-Type: application/json
+X-Mock-Instance: mock-ai-0
+X-Request-Id: 984e1011d04f8c99dd01c00594321952
+X-Upstream: 172.19.0.2:8101
+{"answer": {"P": 5, "NH": 1, "NM": 0, "NV": 0}, "raw": {"boxes": []}}
+### -XPOST -H Authorization: Bearer hw-mock-api-key -H X-Attempt: 3 -F file=@files/_base.jpg;filename=fail2.jpg http://127.0.0.1:8080/v1/detect
+HTTP/1.1 200 OK
+Content-Type: application/json
+X-Mock-Instance: mock-ai-0
+X-Request-Id: 531220a2ba4e27fc2cd5706313a7d073
+X-Upstream: 172.19.0.2:8101
+{"answer": {"P": 3, "NH": 0, "NM": 0, "NV": 0}, "raw": {"boxes": []}}
+### -XPOST -H Authorization: Bearer hw-mock-api-key -F file=@/tmp/big.bin;filename=big.jpg http://127.0.0.1:8080/v1/detect
+HTTP/1.1 413 Request Entity Too Large
+Content-Type: text/html
+X-Request-Id: bc845b73c94cd4fbc20e876f76537c39
+### http://127.0.0.1:8080/
+HTTP/1.1 401 Unauthorized
+Content-Type: text/html
+X-Request-Id: 4448ac53ecd3c72f75f7210bb5e43b61
+### grep key in access log: 0 lines; untagged lines: 0
+### last 3 log lines
+531220a2ba4e27fc2cd5706313a7d073|1797415708.891|172.19.0.2:8101|0.211|0.210|200|POST|/v1/detect|hw-21a-49ym0p
+bc845b73c94cd4fbc20e876f76537c39|1797415708.997|-|-|0.001|413|POST|/v1/detect|hw-21a-49ym0p
+4448ac53ecd3c72f75f7210bb5e43b61|1797415709.023|-|-|0.000|401|GET|/|hw-21a-49ym0p
+### -XPOST -H Authorization: Bearer HW-MOCK-API-KEY -F file=@files/_base.jpg;filename=p6_nh0_nm1_nv3.jpg http://127.0.0.1:8080/v1/detect
+HTTP/1.1 401 Unauthorized
+X-Upstream: 172.19.0.4:8201
+### -XPOST -H Authorization: Bearer hw-mock-api-key -F file=@files/_base.jpg;filename=p6_nh0_nm1_nv3.jpg http://127.0.0.1:8080/v1/detect
+HTTP/1.1 200 OK
+X-Upstream: 172.19.0.2:8101
+{"answer": {"P": 6, "NH": 0, "NM": 1, "NV": 3}, "raw": {"boxes": []}}
+### -XPOST -H Authorization: Bearer hw-mock-api-key -F file=@files/_base.jpg;filename=p6_nh0_nm1_nv3.jpg http://127.0.0.1:8080/v1/detect
+HTTP/1.1 200 OK
+X-Upstream: 172.19.0.4:8201
+{"answer": {"P": 6, "NH": 0, "NM": 1, "NV": 3}, "raw": {"boxes": []}}
+detections|final_items|sum(answer counts) = 0|217|1117

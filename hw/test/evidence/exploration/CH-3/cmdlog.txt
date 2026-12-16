@@ -1,0 +1,1158 @@
+### 2026-12-16T10:03:26Z test-api reset -> {"ok":true}
+### 2026-12-16T10:03:26Z test-api pause -> {"paused":true}
+### 2026-12-16T10:03:26Z [as staff1] POST /api/submit -F files=@N01.jpg;filename=N01.jpg -F files=@N02.jpg;filename=N02.jpg -F files=@N03.jpg;filename=N03.jpg -F files=@N04.jpg;filename=N04.jpg -F files=@N05.jpg;filename=N05.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:26 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"c45334ad-6dc5-4c74-8216-857a8d60be4a","unit":"U1","urgent":false,"count":5,"items":[{"id":"f9ab3cf0-d1bd-443d-b49f-9423ee3ea8f2","filename":"N01.jpg","status":"QUEUED"},{"id":"6a5cfae4-0c6b-452e-b127-6dbf63b4c0b9","filename":"N02.jpg","status":"QUEUED"},{"id":"c6d28703-eda2-437b-83f7-e3eff1950e32","filename":"N03.jpg","status":"QUEUED"},{"id":"f16edf9c-ab68-4a7f-a7c4-ae3eb3a4526a","filename":"N04.jpg","status":"QUEUED"},{"id":"129a200f-1f51-4fa6-b093-0182339b71b5","filename":"N05.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:03:26Z [as staff1] POST /api/submit -F files=@U01.jpg;filename=U01.jpg -F files=@U02.jpg;filename=U02.jpg -F files=@U03.jpg;filename=U03.jpg -F files=@U04.jpg;filename=U04.jpg -F files=@U05.jpg;filename=U05.jpg -F urgent=true
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:26 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"3e138dc4-cdf8-4c9d-a502-3d72cc624a71","unit":"U1","urgent":true,"count":5,"items":[{"id":"e9f5d7e6-9ad5-413d-a951-82a2680e409f","filename":"U01.jpg","status":"QUEUED"},{"id":"6bb4c419-b031-46b3-9a88-2dc01a1d5cff","filename":"U02.jpg","status":"QUEUED"},{"id":"7214f768-c2ec-4712-93d5-0c652e5600d4","filename":"U03.jpg","status":"QUEUED"},{"id":"f9b4be36-1248-4453-950e-21e50080c42c","filename":"U04.jpg","status":"QUEUED"},{"id":"043d9f2e-7e4e-4cef-8ad9-5b69d2b815fc","filename":"U05.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:03:26Z [as staff1] POST /api/submit -F files=@N06.jpg;filename=N06.jpg -F files=@N07.jpg;filename=N07.jpg -F files=@N08.jpg;filename=N08.jpg -F files=@N09.jpg;filename=N09.jpg -F files=@N10.jpg;filename=N10.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:26 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"a17b7722-59d8-4ad2-a1a7-570f68337a69","unit":"U1","urgent":false,"count":5,"items":[{"id":"e87a1277-abe8-4e78-a860-9b8e1a61bd87","filename":"N06.jpg","status":"QUEUED"},{"id":"370777a2-e3d0-4f56-8f1a-e8bbe79ad2be","filename":"N07.jpg","status":"QUEUED"},{"id":"bc26d49b-c4d8-48e0-b548-5757720ee081","filename":"N08.jpg","status":"QUEUED"},{"id":"afce8a66-4bfa-4e22-aab5-c2bf01e0166a","filename":"N09.jpg","status":"QUEUED"},{"id":"69f08145-e58e-4bda-a717-2592dfdbcba5","filename":"N10.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:03:26Z [as staff1] POST /api/submit -F files=@U06.jpg;filename=U06.jpg -F files=@U07.jpg;filename=U07.jpg -F files=@U08.jpg;filename=U08.jpg -F files=@U09.jpg;filename=U09.jpg -F files=@U10.jpg;filename=U10.jpg -F urgent=true
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:26 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"1c8a1e2e-ebf2-4f77-ae4f-6ae684a7677b","unit":"U1","urgent":true,"count":5,"items":[{"id":"ec05b761-0954-458c-898a-105362ac6fd3","filename":"U06.jpg","status":"QUEUED"},{"id":"4463b936-22ba-4363-a6d9-02eed5545d15","filename":"U07.jpg","status":"QUEUED"},{"id":"9376fafa-39e3-4101-ace8-a29841ce6293","filename":"U08.jpg","status":"QUEUED"},{"id":"6823a909-3aa9-41ad-9f90-0421bb643179","filename":"U09.jpg","status":"QUEUED"},{"id":"c98d46af-630a-496d-b9a1-4997b5bb0f9e","filename":"U10.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:03:26Z [as admin1] GET /api/telemetry 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:26 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"pending":10,"paused":true,"upstreams":[]}
+
+### 2026-12-16T10:03:26Z test-api resume -> {"paused":false}
+### 2026-12-16T10:03:34Z [as staff1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:34 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"U1","count":20,"items":[{"id":"c98d46af-630a-496d-b9a1-4997b5bb0f9e","batch_id":"1c8a1e2e-ebf2-4f77-ae4f-6ae684a7677b","unit":"U1","filename":"U10.jpg","urgent":true,"status":"OK","original_status":"OK","seq":12,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"657870cc723f2fa3480bb67e6f5c40d8","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:03:26.814Z","finished_at":"2026-12-16T10:03:27.971Z","overrides":[]},{"id":"6823a909-3aa9-41ad-9f90-0421bb643179","batch_id":"1c8a1e2e-ebf2-4f77-ae4f-6ae684a7677b","unit":"U1","filename":"U09.jpg","urgent":true,"status":"OK","original_status":"OK","seq":11,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"556f310842d8dd93b1ce6004161838b1","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:03:26.814Z","finished_at":"2026-12-16T10:03:27.918Z","overrides":[]},{"id":"9376fafa-39e3-4101-ace8-a29841ce6293","batch_id":"1c8a1e2e-ebf2-4f77-ae4f-6ae684a7677b","unit":"U1","filename":"U08.jpg","urgent":true,"status":"OK","original_status":"OK","seq":9,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"38c9db8ddb254ac85fe72cb2416540c8","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:03:26.814Z","finished_at":"2026-12-16T10:03:27.828Z","overrides":[]},{"id":"4463b936-22ba-4363-a6d9-02eed5545d15","batch_id":"1c8a1e2e-ebf2-4f77-ae4f-6ae684a7677b","unit":"U1","filename":"U07.jpg","urgent":true,"status":"OK","original_status":"OK","seq":8,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"705d81b2805d8fe99ac6fe216b220fa2","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:03:26.814Z","finished_at":"2026-12-16T10:03:27.637Z","overrides":[]},{"id":"ec05b761-0954-458c-898a-105362ac6fd3","batch_id":"1c8a1e2e-ebf2-4f77-ae4f-6ae684a7677b","unit":"U1","filename":"U06.jpg","urgent":true,"status":"OK","original_status":"OK","seq":7,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"08fb24aa7f8b4991312215bafa0acaf0","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:03:26.814Z","finished_at":"20
+### 2026-12-16T10:03:43Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:03:44Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r46
+- [Snapshot](.playwright-cli/page-2026-12-16T10-03-45-422Z.yml)
+
+### 2026-12-16T10:03:45Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:03:46Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:03:47Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r47
+- [Snapshot](.playwright-cli/page-2026-12-16T10-03-49-720Z.yml)
+
+### 2026-12-16T10:03:50Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:03:52Z $ playwright-cli goto http://127.0.0.1:3430/results
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/results');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/results
+- Page Title: SiteGate
+### Snapshot r48
+- [Snapshot](.playwright-cli/page-2026-12-16T10-03-53-913Z.yml)
+
+### 2026-12-16T10:03:53Z $ playwright-cli screenshot --filename=CH-3/01-g4-results.png
+### Result
+- [Screenshot of viewport](CH-3/01-g4-results.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-3/01-g4-results.png
+await page.screenshot({
+  path: 'CH-3/01-g4-results.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:03:54Z test-api pause -> {"paused":true}
+### 2026-12-16T10:03:55Z [as staff1] POST /api/submit -F files=@V1.jpg;filename=V1.jpg -F files=@V2.jpg;filename=V2.jpg -F files=@V3.jpg;filename=V3.jpg -F files=@V4.jpg;filename=V4.jpg -F files=@V5.jpg;filename=V5.jpg -F urgent=true
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:55 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"a635d18f-b27b-4ae2-bce7-bdc424e15aa8","unit":"U1","urgent":true,"count":5,"items":[{"id":"6b90db5c-89c1-43fb-a1ec-240b136cf44b","filename":"V1.jpg","status":"QUEUED"},{"id":"e14b0966-9899-4865-aecb-ee1674ff9446","filename":"V2.jpg","status":"QUEUED"},{"id":"f9f5a822-706f-4d7d-8fd6-2f1303e9cbad","filename":"V3.jpg","status":"QUEUED"},{"id":"c1013ad8-ca3b-49ba-90a9-c152b4df3e53","filename":"V4.jpg","status":"QUEUED"},{"id":"16f8c7f1-6f5a-4d76-8f8f-aa4ce3908d6b","filename":"V5.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:03:55Z [as staff2] POST /api/submit -F files=@V6.jpg;filename=V6.jpg -F files=@V7.jpg;filename=V7.jpg -F files=@V8.jpg;filename=V8.jpg -F files=@V9.jpg;filename=V9.jpg -F files=@V10.jpg;filename=V10.jpg -F urgent=true
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:55 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"93e868a0-d6dc-4f05-85bb-f642a6acd987","unit":"U2","urgent":true,"count":5,"items":[{"id":"21cd8092-8dc7-41c1-9fe0-6270a1c96c6f","filename":"V6.jpg","status":"QUEUED"},{"id":"c1f4743f-dd2f-47e9-b62c-18ccfebdd99a","filename":"V7.jpg","status":"QUEUED"},{"id":"8a6412bc-e0d1-47de-900c-098b8210b0b8","filename":"V8.jpg","status":"QUEUED"},{"id":"21ca297e-ba6b-4237-a5ba-eb55df856eba","filename":"V9.jpg","status":"QUEUED"},{"id":"6a251b39-f8e9-4979-a594-6b3bfa35f257","filename":"V10.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:03:55Z test-api resume -> {"paused":false}
+### 2026-12-16T10:03:59Z test-api pause -> {"paused":true}
+### 2026-12-16T10:03:59Z [as staff1] POST /api/submit -F files=@X1.jpg;filename=X1.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"6befb728-dd1d-4369-8461-7104fe56d6f1","unit":"U1","urgent":false,"count":1,"items":[{"id":"f244621c-087b-4f28-ad8f-f7734681c954","filename":"X1.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:03:59Z [as staff1] POST /api/submit -F files=@W1.jpg;filename=W1.jpg -F files=@W2.jpg;filename=W2.jpg -F files=@W3.jpg;filename=W3.jpg -F files=@W4.jpg;filename=W4.jpg -F files=@W5.jpg;filename=W5.jpg -F urgent=true
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:03:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"6a7d09e1-3a90-4ef1-94af-b993802ab228","unit":"U1","urgent":true,"count":5,"items":[{"id":"115df006-9905-4e2c-af27-17cc2181d3b3","filename":"W1.jpg","status":"QUEUED"},{"id":"07c1b2bd-05b5-4d8d-a016-25ca39c531af","filename":"W2.jpg","status":"QUEUED"},{"id":"2e4b0de6-2103-46e0-9649-9d3f29c6652e","filename":"W3.jpg","status":"QUEUED"},{"id":"1725ce40-d894-4151-a90d-15fa0529a7ab","filename":"W4.jpg","status":"QUEUED"},{"id":"98e35583-402a-4b98-9b9b-853a6f5edd1e","filename":"W5.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:03:59Z test-api resume -> {"paused":false}
+### 2026-12-16T10:04:03Z test-api pause -> {"paused":true}
+### 2026-12-16T10:04:03Z [as staff1] POST /api/submit -F files=@Y1.jpg;filename=Y1.jpg -F files=@Y2.jpg;filename=Y2.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:04:03 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"cc302d18-e689-4c2c-ae07-f9b45fc11c45","unit":"U1","urgent":false,"count":2,"items":[{"id":"03fd4479-41e7-4b70-9cb3-d95e762334cd","filename":"Y1.jpg","status":"QUEUED"},{"id":"306744b1-cc84-42bc-ac3b-815650ada364","filename":"Y2.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:04:03Z [as staff1] POST /api/submit -F files=@Z1.jpg;filename=Z1.jpg -F files=@Z2.jpg;filename=Z2.jpg -F files=@Z3.jpg;filename=Z3.jpg -F urgent=true
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:04:03 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"f9ad69f2-5eda-414e-95db-613c7109ae43","unit":"U1","urgent":true,"count":3,"items":[{"id":"15c4a296-de5b-4c3e-84b0-63fbcf67f152","filename":"Z1.jpg","status":"QUEUED"},{"id":"25191647-f0cd-44ce-a603-3cf3254648cf","filename":"Z2.jpg","status":"QUEUED"},{"id":"2a770b37-a8d6-4ff0-a0c8-b0d9b54c236e","filename":"Z3.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:04:03Z test-api resume -> {"paused":false}
+### 2026-12-16T10:04:07Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:04:07 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":41,"items":[{"id":"2a770b37-a8d6-4ff0-a0c8-b0d9b54c236e","batch_id":"f9ad69f2-5eda-414e-95db-613c7109ae43","unit":"U1","filename":"Z3.jpg","urgent":true,"status":"OK","original_status":"OK","seq":40,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"467a876e39e09f73742975aff7572cb9","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:04:03.851Z","finished_at":"2026-12-16T10:04:04.217Z","overrides":[]},{"id":"25191647-f0cd-44ce-a603-3cf3254648cf","batch_id":"f9ad69f2-5eda-414e-95db-613c7109ae43","unit":"U1","filename":"Z2.jpg","urgent":true,"status":"OK","original_status":"OK","seq":39,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"52d7a2669a589f91233bfaaaa6270173","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:04:03.851Z","finished_at":"2026-12-16T10:04:04.200Z","overrides":[]},{"id":"15c4a296-de5b-4c3e-84b0-63fbcf67f152","batch_id":"f9ad69f2-5eda-414e-95db-613c7109ae43","unit":"U1","filename":"Z1.jpg","urgent":true,"status":"OK","original_status":"OK","seq":38,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"1be26fce8e7b98f3032d43c6416406df","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:04:03.851Z","finished_at":"2026-12-16T10:04:04.191Z","overrides":[]},{"id":"306744b1-cc84-42bc-ac3b-815650ada364","batch_id":"cc302d18-e689-4c2c-ae07-f9b45fc11c45","unit":"U1","filename":"Y2.jpg","urgent":false,"status":"OK","original_status":"OK","seq":41,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"8feab6abe06acc50edd2c931e46014f8","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:04:03.739Z","finished_at":"2026-12-16T10:04:04.399Z","overrides":[]},{"id":"03fd4479-41e7-4b70-9cb3-d95e762334cd","batch_id":"cc302d18-e689-4c2c-ae07-f9b45fc11c45","unit":"U1","filename":"Y1.jpg","urgent":false,"status":"OK","original_status":"OK","seq":37,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"287733dda2956c078c1ef9dee5493e5e","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:04:03.739Z","finished_at":"2
+### 2026-12-16T10:04:18Z [as staff1] POST /api/submit -F files=@p5_nh0_nm1_nv0_fail2.jpg;filename=p5_nh0_nm1_nv0_fail2.jpg -F files=@fail2.jpg;filename=fail2.jpg -F files=@p5_nh0_nm0_nv0_poison.jpg;filename=p5_nh0_nm0_nv0_poison.jpg -F files=@poison.jpg;filename=poison.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:04:18 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"ec37c1df-ea5c-4a56-8a8e-26f5f83c89f2","unit":"U1","urgent":false,"count":4,"items":[{"id":"46e355b5-fbed-4897-9101-ba11310270ec","filename":"p5_nh0_nm1_nv0_fail2.jpg","status":"QUEUED"},{"id":"a10a61f6-6709-4e98-91e6-90ba109adf32","filename":"fail2.jpg","status":"QUEUED"},{"id":"3873447c-22aa-45f3-82b6-22926a36faf9","filename":"p5_nh0_nm0_nv0_poison.jpg","status":"QUEUED"},{"id":"cf9348df-956a-40a9-b11a-80ac29e2eacd","filename":"poison.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:04:25Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:04:25 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":45,"items":[{"id":"cf9348df-956a-40a9-b11a-80ac29e2eacd","batch_id":"ec37c1df-ea5c-4a56-8a8e-26f5f83c89f2","unit":"U1","filename":"poison.jpg","urgent":false,"status":"ERROR","original_status":"ERROR","seq":45,"attempts":3,"p":0,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"e98b4b7e95d3a3fe1f590ac000d17db7","last_error":"HTTP 500: <!DOCTYPE HTML> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>Error response</title> </head> <body> <h1>Error respon","submit_date":"2026-12-16","created_at":"2026-12-16T10:04:18.924Z","finished_at":"2026-12-16T10:04:19.285Z","overrides":[]},{"id":"3873447c-22aa-45f3-82b6-22926a36faf9","batch_id":"ec37c1df-ea5c-4a56-8a8e-26f5f83c89f2","unit":"U1","filename":"p5_nh0_nm0_nv0_poison.jpg","urgent":false,"status":"ERROR","original_status":"ERROR","seq":44,"attempts":3,"p":0,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"d2a78aed599536a0ba8ffde0b6664546","last_error":"HTTP 500: <!DOCTYPE HTML> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>Error response</title> </head> <body> <h1>Error respon","submit_date":"2026-12-16","created_at":"2026-12-16T10:04:18.924Z","finished_at":"2026-12-16T10:04:19.261Z","overrides":[]},{"id":"a10a61f6-6709-4e98-91e6-90ba109adf32","batch_id":"ec37c1df-ea5c-4a56-8a8e-26f5f83c89f2","unit":"U1","filename":"fail2.jpg","urgent":false,"status":"OK","original_status":"OK","seq":43,"attempts":3,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"f49ddf65c68f4fc9e7ce052c229c6486","last_error":"HTTP 500: <!DOCTYPE HTML> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>Error response</title> </head> <body> <h1>Error respon","submit_date":"2026-12-16","created_at":"2026-12-16T10:04:18.924Z","finished_at":"2026-12-16T10:04:19.428Z","overrides":[]},{"id":"46e355b5-fbed-4897-9101-ba11310270ec","batch_id":"ec37c1df-ea5c-4a56-8a8e-26f5f83c89f2","unit":"U1","filename":"p5_nh0_nm1_nv0_fail2.jpg","urgent":false,"status":"WARN","original_status":"WARN","seq":42,"attempts":3,"p":5,"nh":0,"nm":1,"nv":0,"upstream":"172.19.0.4:8201","request_id":"687905835e2f41919683781f3bfe6453","last_error":"HTTP 500: <!DOCTYPE HTML> <html lang=\"en\"> <head> <meta chars
+### 2026-12-16T10:04:35Z [as admin1] GET /api/telemetry 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:04:35 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"pending":0,"paused":false,"upstreams":[{"upstream":"172.19.0.2:8101","state":"up","count":25,"last_response_at":"2026-12-16T10:04:19.423Z","last_ok_at":"2026-12-16T10:04:19.423Z","last_fail_at":"2026-12-16T10:04:19.255Z"},{"upstream":"172.19.0.4:8201","state":"up","count":28,"last_response_at":"2026-12-16T10:04:19.442Z","last_ok_at":"2026-12-16T10:04:19.442Z","last_fail_at":"2026-12-16T10:04:19.278Z"}]}
+
+### 2026-12-16T10:04:35Z [as staff1] POST /api/submit -F files=@p5_nh0_nm0_nv0_after1.jpg;filename=p5_nh0_nm0_nv0_after1.jpg -F files=@p5_nh0_nm0_nv0_after2.jpg;filename=p5_nh0_nm0_nv0_after2.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:04:35 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"59905edc-b03f-4ee9-b9bf-e90fdf69646f","unit":"U1","urgent":false,"count":2,"items":[{"id":"b710047f-7d1a-4458-83a9-1ca9dbda82fa","filename":"p5_nh0_nm0_nv0_after1.jpg","status":"QUEUED"},{"id":"02e32372-add0-49ca-8629-45d383e50d45","filename":"p5_nh0_nm0_nv0_after2.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:04:38Z [as admin1] GET /api/telemetry 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:04:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"pending":0,"paused":false,"upstreams":[{"upstream":"172.19.0.2:8101","state":"up","count":26,"last_response_at":"2026-12-16T10:04:36.113Z","last_ok_at":"2026-12-16T10:04:36.113Z","last_fail_at":"2026-12-16T10:04:19.255Z"},{"upstream":"172.19.0.4:8201","state":"up","count":29,"last_response_at":"2026-12-16T10:04:36.231Z","last_ok_at":"2026-12-16T10:04:36.231Z","last_fail_at":"2026-12-16T10:04:19.278Z"}]}
+
+### 2026-12-16T10:04:38Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:04:40Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r49
+- [Snapshot](.playwright-cli/page-2026-12-16T10-04-41-333Z.yml)
+
+### 2026-12-16T10:04:41Z $ playwright-cli fill [data-testid=login-username] admin1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('admin1');
+```
+
+### 2026-12-16T10:04:42Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:04:43Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/telemetry
+- Page Title: SiteGate
+### Snapshot r50
+- [Snapshot](.playwright-cli/page-2026-12-16T10-04-45-581Z.yml)
+
+### 2026-12-16T10:04:46Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/telemetry | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:04:48Z $ playwright-cli goto http://127.0.0.1:3430/telemetry
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/telemetry');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/telemetry
+- Page Title: SiteGate
+### Snapshot r51
+- [Snapshot](.playwright-cli/page-2026-12-16T10-04-49-396Z.yml)
+
+### 2026-12-16T10:04:49Z $ playwright-cli eval () => document.querySelector("[data-testid=telemetry-pending]").innerText + " || " + [...document.querySelectorAll("[data-testid=upstream-row]")].map(r=>r.dataset.upstream+" "+r.dataset.state+" "+r.dataset.count).join(" ; ")
+### Result
+"0 || 172.19.0.2:8101 up 26 ; 172.19.0.4:8201 up 29"
+### Ran Playwright code
+```js
+await page.evaluate('() => document.querySelector("[data-testid=telemetry-pending]").innerText + " || " + [...document.querySelectorAll("[data-testid=upstream-row]")].map(r=>r.dataset.upstream+" "+r.dataset.state+" "+r.dataset.count).join(" ; ")');
+```
+
+### 2026-12-16T10:05:07Z [as staff1] POST /api/submit -F files=@poison_only.jpg;filename=poison_only.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:07 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"31791af2-f037-4b1c-8522-409494fe2b19","unit":"U1","urgent":false,"count":1,"items":[{"id":"0e1ccd92-c576-411b-85cb-ff2c6a5ae37d","filename":"poison_only.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:05:10Z [as admin1] GET /api/telemetry 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:10 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"pending":0,"paused":false,"upstreams":[{"upstream":"172.19.0.2:8101","state":"down","count":27,"last_response_at":"2026-12-16T10:05:07.806Z","last_ok_at":"2026-12-16T10:04:36.113Z","last_fail_at":"2026-12-16T10:05:07.806Z"},{"upstream":"172.19.0.4:8201","state":"down","count":31,"last_response_at":"2026-12-16T10:05:07.835Z","last_ok_at":"2026-12-16T10:04:36.231Z","last_fail_at":"2026-12-16T10:05:07.835Z"}]}
+
+### 2026-12-16T10:05:26Z test-api pause -> {"paused":true}
+### 2026-12-16T10:05:27Z [as staff2] POST /api/submit -F files=@q1_01.jpg;filename=q1_01.jpg -F files=@q1_02.jpg;filename=q1_02.jpg -F files=@q1_03.jpg;filename=q1_03.jpg -F files=@q1_04.jpg;filename=q1_04.jpg -F files=@q1_05.jpg;filename=q1_05.jpg -F files=@q1_06.jpg;filename=q1_06.jpg -F files=@q1_07.jpg;filename=q1_07.jpg -F files=@q1_08.jpg;filename=q1_08.jpg -F files=@q1_09.jpg;filename=q1_09.jpg -F files=@q1_10.jpg;filename=q1_10.jpg -F files=@q1_11.jpg;filename=q1_11.jpg -F files=@q1_12.jpg;filename=q1_12.jpg -F files=@q1_13.jpg;filename=q1_13.jpg -F files=@q1_14.jpg;filename=q1_14.jpg -F files=@q1_15.jpg;filename=q1_15.jpg -F files=@q1_16.jpg;filename=q1_16.jpg -F files=@q1_17.jpg;filename=q1_17.jpg -F files=@q1_18.jpg;filename=q1_18.jpg -F files=@q1_19.jpg;filename=q1_19.jpg -F files=@q1_20.jpg;filename=q1_20.jpg -F files=@q1_21.jpg;filename=q1_21.jpg -F files=@q1_22.jpg;filename=q1_22.jpg -F files=@q1_23.jpg;filename=q1_23.jpg -F files=@q1_24.jpg;filename=q1_24.jpg -F files=@q1_25.jpg;filename=q1_25.jpg -F files=@q1_26.jpg;filename=q1_26.jpg -F files=@q1_27.jpg;filename=q1_27.jpg -F files=@q1_28.jpg;filename=q1_28.jpg -F files=@q1_29.jpg;filename=q1_29.jpg -F files=@q1_30.jpg;filename=q1_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"b1d96a91-6157-427a-a28a-db18789d5c5e","unit":"U2","urgent":false,"count":30,"items":[{"id":"d67d0c03-be70-4525-9d94-1929943b0840","filename":"q1_01.jpg","status":"QUEUED"},{"id":"f9352f5d-a321-463e-9b0f-9172a2cd2849","filename":"q1_02.jpg","status":"QUEUED"},{"id":"fe50de1d-efa9-456f-a762-11313c7dead7","filename":"q1_03.jpg","status":"QUEUED"},{"id":"660daac6-0ad6-4bec-854d-cf0240a6b79b","filename":"q1_04.jpg","status":"QUEUED"},{"id":"e2a4f1d8-4109-460f-b5da-e210d44e06c4","filename":"q1_05.jpg","status":"QUEUED"},{"id":"266cc60e-6a91-4357-975c-f84196035626","filename":"q1_06.jpg","status":"QUEUED"},{"id":"10f71917-38f1-42b3-a9f6-70880734c80e","filename":"q1_07.jpg","status":"QUEUED"},{"id":"78f6e392-df29-4ba5-aae9-eadaaa546913","filename":"q1_08.jpg","status":"QUEUED"},{"id":"898e7749-6b14-4dac-9d28-f1ac97e0aec9","filename":"q1_09.jpg","status":"QUEUED"},{"id":"469ace53-9aaf-4200-b3ff-eea883e1aff1","filename":"q1_10.jpg","status":"QUEUED"},{"id":"cfeeed45-78f2-4a2e-9f19-20513828b5f5","filename":"q1_11.jpg","status":"QUEUED"},{"id":"f1b42404-4502-42d1-b9ef-3052818a728c","filename":"q1_12.jpg","status":"QUEUED"},{"id":"3c465920-7c8c-4cee-961d-8e295b890f9b","filename":"q1_13.jpg","status":"QUEUED"},{"id":"2d6484b8-9b76-4b15-8ad6-ea5b239cfa58","filename":"q1_14.jpg","status":"QUEUED"},{"id":"960fbd0e-f2ba-41b9-8daf-12cc9a49f02a","filename":"q1_15.jpg","status":"QUEUED"},{"id":"ff4c3d67-248c-4fc8-a611-6a548225fccc","filename":"q1_16.jpg","status":"QUEUED"},{"id":"abc1e5f9-48be-4ff6-b6a2-0f733d5436d3","filename":"q1_17.jpg","status":"QUEUED"},{"id":"8f7f23e8-701e-4fb9-8ab8-6a3bf92470e9","filename":"q1_18.jpg","status":"QUEUED"},{"id":"de9e0b15-23c9-454e-8acf-319ec92d67eb","filename":"q1_19.jpg","status":"QUEUED"},{"id":"1f4847b5-b3a3-4865-ab1c-93483e7554eb","filename":"q1_20.jpg","status":"QUEUED"},{"id":"ebde7cea-8837-47d3-b5f8-c2bbbcb45477","filename":"q1_21.jpg","status":"QUEUED"},{"id":"e17faeb0-e0d2-4a27-aa87-9930f9dddc8a","filename":"q1_22.jpg","status":"QUEUED"},{"id":"d7226e98-e5ad-410e-91a1-5d6376f5a0c3","filename":"q1_23.jpg","status":"QUEUED"},{"id":"c3cb003c-a9d8-434c-9b28-f5b512095cc4","filename":"q1_24.jpg","status":"QUEUED"},{"id":"d3862632-8e52-4f6
+### 2026-12-16T10:05:27Z [as staff1] POST /api/submit -F files=@q2_01.jpg;filename=q2_01.jpg -F files=@q2_02.jpg;filename=q2_02.jpg -F files=@q2_03.jpg;filename=q2_03.jpg -F files=@q2_04.jpg;filename=q2_04.jpg -F files=@q2_05.jpg;filename=q2_05.jpg -F files=@q2_06.jpg;filename=q2_06.jpg -F files=@q2_07.jpg;filename=q2_07.jpg -F files=@q2_08.jpg;filename=q2_08.jpg -F files=@q2_09.jpg;filename=q2_09.jpg -F files=@q2_10.jpg;filename=q2_10.jpg -F files=@q2_11.jpg;filename=q2_11.jpg -F files=@q2_12.jpg;filename=q2_12.jpg -F files=@q2_13.jpg;filename=q2_13.jpg -F files=@q2_14.jpg;filename=q2_14.jpg -F files=@q2_15.jpg;filename=q2_15.jpg -F files=@q2_16.jpg;filename=q2_16.jpg -F files=@q2_17.jpg;filename=q2_17.jpg -F files=@q2_18.jpg;filename=q2_18.jpg -F files=@q2_19.jpg;filename=q2_19.jpg -F files=@q2_20.jpg;filename=q2_20.jpg -F files=@q2_21.jpg;filename=q2_21.jpg -F files=@q2_22.jpg;filename=q2_22.jpg -F files=@q2_23.jpg;filename=q2_23.jpg -F files=@q2_24.jpg;filename=q2_24.jpg -F files=@q2_25.jpg;filename=q2_25.jpg -F files=@q2_26.jpg;filename=q2_26.jpg -F files=@q2_27.jpg;filename=q2_27.jpg -F files=@q2_28.jpg;filename=q2_28.jpg -F files=@q2_29.jpg;filename=q2_29.jpg -F files=@q2_30.jpg;filename=q2_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"e78520ea-7860-4a68-83ad-dba4a1b5aa0e","unit":"U1","urgent":false,"count":30,"items":[{"id":"bdb2f891-632f-4972-a209-8eaad58a7592","filename":"q2_01.jpg","status":"QUEUED"},{"id":"84e732e4-1f94-4e53-bca8-3274ccc6ae30","filename":"q2_02.jpg","status":"QUEUED"},{"id":"c7ecde19-08de-48e7-a91c-279a01e5cb72","filename":"q2_03.jpg","status":"QUEUED"},{"id":"d6dab648-85d3-4f26-9f6f-a664b273b96e","filename":"q2_04.jpg","status":"QUEUED"},{"id":"be99c0f2-9a61-4550-b60e-ec51458eaa8a","filename":"q2_05.jpg","status":"QUEUED"},{"id":"3022870d-6646-40ef-9eec-73002ca328b1","filename":"q2_06.jpg","status":"QUEUED"},{"id":"f27bd329-a78e-418a-8785-5e5d26d754f0","filename":"q2_07.jpg","status":"QUEUED"},{"id":"d6fc4799-f357-4c58-993b-029c648f450f","filename":"q2_08.jpg","status":"QUEUED"},{"id":"f5032252-c96a-45e7-87a7-201c30fd5c06","filename":"q2_09.jpg","status":"QUEUED"},{"id":"641d20cd-c9cb-4d60-b35b-58f4c62b372d","filename":"q2_10.jpg","status":"QUEUED"},{"id":"5230894a-9668-41d7-9402-4472d6854a36","filename":"q2_11.jpg","status":"QUEUED"},{"id":"353801cb-379e-493c-b630-8504ceef3cb4","filename":"q2_12.jpg","status":"QUEUED"},{"id":"75002b2b-dd09-4c8b-902d-554f137d87db","filename":"q2_13.jpg","status":"QUEUED"},{"id":"f85d1a47-7234-44cd-af61-be261e15dcdd","filename":"q2_14.jpg","status":"QUEUED"},{"id":"693865e3-b879-4d0e-8f1f-d220e930cada","filename":"q2_15.jpg","status":"QUEUED"},{"id":"c5fce5a0-958f-4cfe-b1f3-c72411bd22be","filename":"q2_16.jpg","status":"QUEUED"},{"id":"fd35dde5-31e2-4b07-820a-b213e072dcfb","filename":"q2_17.jpg","status":"QUEUED"},{"id":"fc848623-3b48-415e-8cca-5b7fd1dfbc56","filename":"q2_18.jpg","status":"QUEUED"},{"id":"343bc3d1-a46a-479b-a494-0cf54ed102d1","filename":"q2_19.jpg","status":"QUEUED"},{"id":"7c964020-2066-40c4-a50d-554b3eb27eae","filename":"q2_20.jpg","status":"QUEUED"},{"id":"c3a985eb-c281-4841-89a1-e67369f40f72","filename":"q2_21.jpg","status":"QUEUED"},{"id":"58fd923e-b86e-43d1-9d1c-80c5dbdd14fc","filename":"q2_22.jpg","status":"QUEUED"},{"id":"ed958342-6d48-4b25-ae62-8d1c5b30e445","filename":"q2_23.jpg","status":"QUEUED"},{"id":"6d241c7c-7560-43b6-8480-890b416e14f2","filename":"q2_24.jpg","status":"QUEUED"},{"id":"7c1950ff-16ac-4bc
+### 2026-12-16T10:05:28Z [as staff2] POST /api/submit -F files=@q3_01.jpg;filename=q3_01.jpg -F files=@q3_02.jpg;filename=q3_02.jpg -F files=@q3_03.jpg;filename=q3_03.jpg -F files=@q3_04.jpg;filename=q3_04.jpg -F files=@q3_05.jpg;filename=q3_05.jpg -F files=@q3_06.jpg;filename=q3_06.jpg -F files=@q3_07.jpg;filename=q3_07.jpg -F files=@q3_08.jpg;filename=q3_08.jpg -F files=@q3_09.jpg;filename=q3_09.jpg -F files=@q3_10.jpg;filename=q3_10.jpg -F files=@q3_11.jpg;filename=q3_11.jpg -F files=@q3_12.jpg;filename=q3_12.jpg -F files=@q3_13.jpg;filename=q3_13.jpg -F files=@q3_14.jpg;filename=q3_14.jpg -F files=@q3_15.jpg;filename=q3_15.jpg -F files=@q3_16.jpg;filename=q3_16.jpg -F files=@q3_17.jpg;filename=q3_17.jpg -F files=@q3_18.jpg;filename=q3_18.jpg -F files=@q3_19.jpg;filename=q3_19.jpg -F files=@q3_20.jpg;filename=q3_20.jpg -F files=@q3_21.jpg;filename=q3_21.jpg -F files=@q3_22.jpg;filename=q3_22.jpg -F files=@q3_23.jpg;filename=q3_23.jpg -F files=@q3_24.jpg;filename=q3_24.jpg -F files=@q3_25.jpg;filename=q3_25.jpg -F files=@q3_26.jpg;filename=q3_26.jpg -F files=@q3_27.jpg;filename=q3_27.jpg -F files=@q3_28.jpg;filename=q3_28.jpg -F files=@q3_29.jpg;filename=q3_29.jpg -F files=@q3_30.jpg;filename=q3_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"ad42f0fc-6650-4991-a072-7c535266e008","unit":"U2","urgent":false,"count":30,"items":[{"id":"a928d701-b4d5-4914-900c-ae2fd5b68c60","filename":"q3_01.jpg","status":"QUEUED"},{"id":"a2e67ccd-ba80-4d63-ae4f-d25e44aa8e4a","filename":"q3_02.jpg","status":"QUEUED"},{"id":"afe9c7f6-a2b2-4939-86cc-86a12ebe5228","filename":"q3_03.jpg","status":"QUEUED"},{"id":"2f6692d5-0fba-41ad-be8a-5901f8d304d2","filename":"q3_04.jpg","status":"QUEUED"},{"id":"9d2240c5-679d-40de-b1d5-31fb8f7c0a01","filename":"q3_05.jpg","status":"QUEUED"},{"id":"48c27f21-3395-472c-b84c-be45d6548498","filename":"q3_06.jpg","status":"QUEUED"},{"id":"92d10250-7bb7-40cf-b7de-9f2e96dedab6","filename":"q3_07.jpg","status":"QUEUED"},{"id":"5c6ce6d9-7932-4f7c-a6b8-28c95b2fa5a8","filename":"q3_08.jpg","status":"QUEUED"},{"id":"caf6ae97-43e4-4c4d-b932-a33a90ff1bfe","filename":"q3_09.jpg","status":"QUEUED"},{"id":"5750607c-4799-485e-9f4f-58d94f4dfd7b","filename":"q3_10.jpg","status":"QUEUED"},{"id":"38e8500c-5343-4135-8d52-84c18460d077","filename":"q3_11.jpg","status":"QUEUED"},{"id":"852283bc-2887-471c-82f2-4966457f9638","filename":"q3_12.jpg","status":"QUEUED"},{"id":"3deabfb8-c899-4d80-866d-11d640ce5bd4","filename":"q3_13.jpg","status":"QUEUED"},{"id":"e6236e81-a927-40ba-aa07-63e7b36355f2","filename":"q3_14.jpg","status":"QUEUED"},{"id":"0ea27a18-4be8-4303-bdbe-a9fd4b5ad8ff","filename":"q3_15.jpg","status":"QUEUED"},{"id":"940b65b5-02e6-4fb5-92e2-456b61e2eff1","filename":"q3_16.jpg","status":"QUEUED"},{"id":"ffe58665-acd8-400e-a31b-8b30478c9193","filename":"q3_17.jpg","status":"QUEUED"},{"id":"18cb8a86-2392-4951-893a-b35fe7c2d1fa","filename":"q3_18.jpg","status":"QUEUED"},{"id":"8fb019f7-180d-4837-b790-f543d8d26bb2","filename":"q3_19.jpg","status":"QUEUED"},{"id":"8964ff64-8fd6-4628-892b-170c0d89ea5b","filename":"q3_20.jpg","status":"QUEUED"},{"id":"9353ebdd-115e-4ff8-b7e9-248dff0f6e84","filename":"q3_21.jpg","status":"QUEUED"},{"id":"a24629a8-8f7f-436c-bf30-1869dd50c983","filename":"q3_22.jpg","status":"QUEUED"},{"id":"50d964d3-392a-4d3c-8836-5fe07fc3b00a","filename":"q3_23.jpg","status":"QUEUED"},{"id":"e8f0f45b-1f0a-4a57-8771-3a0882290a48","filename":"q3_24.jpg","status":"QUEUED"},{"id":"5e3f36c7-eb25-44e
+### 2026-12-16T10:05:28Z [as staff1] POST /api/submit -F files=@q4_01.jpg;filename=q4_01.jpg -F files=@q4_02.jpg;filename=q4_02.jpg -F files=@q4_03.jpg;filename=q4_03.jpg -F files=@q4_04.jpg;filename=q4_04.jpg -F files=@q4_05.jpg;filename=q4_05.jpg -F files=@q4_06.jpg;filename=q4_06.jpg -F files=@q4_07.jpg;filename=q4_07.jpg -F files=@q4_08.jpg;filename=q4_08.jpg -F files=@q4_09.jpg;filename=q4_09.jpg -F files=@q4_10.jpg;filename=q4_10.jpg -F files=@q4_11.jpg;filename=q4_11.jpg -F files=@q4_12.jpg;filename=q4_12.jpg -F files=@q4_13.jpg;filename=q4_13.jpg -F files=@q4_14.jpg;filename=q4_14.jpg -F files=@q4_15.jpg;filename=q4_15.jpg -F files=@q4_16.jpg;filename=q4_16.jpg -F files=@q4_17.jpg;filename=q4_17.jpg -F files=@q4_18.jpg;filename=q4_18.jpg -F files=@q4_19.jpg;filename=q4_19.jpg -F files=@q4_20.jpg;filename=q4_20.jpg -F files=@q4_21.jpg;filename=q4_21.jpg -F files=@q4_22.jpg;filename=q4_22.jpg -F files=@q4_23.jpg;filename=q4_23.jpg -F files=@q4_24.jpg;filename=q4_24.jpg -F files=@q4_25.jpg;filename=q4_25.jpg -F files=@q4_26.jpg;filename=q4_26.jpg -F files=@q4_27.jpg;filename=q4_27.jpg -F files=@q4_28.jpg;filename=q4_28.jpg -F files=@q4_29.jpg;filename=q4_29.jpg -F files=@q4_30.jpg;filename=q4_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"5453bb69-78eb-4027-9558-244e9a1c72c0","unit":"U1","urgent":false,"count":30,"items":[{"id":"755c147f-0196-4749-9f49-ac0e0f9bc36c","filename":"q4_01.jpg","status":"QUEUED"},{"id":"3dace7d2-9727-4e6f-b9a6-5dcd551a16e1","filename":"q4_02.jpg","status":"QUEUED"},{"id":"518ffdb1-f447-4ddf-b28e-0eb1a54ddbb8","filename":"q4_03.jpg","status":"QUEUED"},{"id":"d61dc11d-4a2c-4b62-8dfb-ad5e5135fb4d","filename":"q4_04.jpg","status":"QUEUED"},{"id":"48691ae3-56f2-415d-893f-66620e45c324","filename":"q4_05.jpg","status":"QUEUED"},{"id":"b5a270a5-38b0-4901-b0c8-1cb0dc03de10","filename":"q4_06.jpg","status":"QUEUED"},{"id":"a28da762-3e41-4b08-acad-12c0cb0794f9","filename":"q4_07.jpg","status":"QUEUED"},{"id":"c7e3d2b2-65b8-4243-ada7-7afbd521a3e3","filename":"q4_08.jpg","status":"QUEUED"},{"id":"7ff4b02f-0e80-4064-b771-10277315fe45","filename":"q4_09.jpg","status":"QUEUED"},{"id":"8ab96672-edb1-4578-b730-863524a5b4dd","filename":"q4_10.jpg","status":"QUEUED"},{"id":"121d94fc-7282-4d28-adc2-ec01455e2977","filename":"q4_11.jpg","status":"QUEUED"},{"id":"cb6a940f-64ac-4920-9302-e96fed1c9a14","filename":"q4_12.jpg","status":"QUEUED"},{"id":"68fc0ca4-a070-4977-8c7a-2647fa8d85b6","filename":"q4_13.jpg","status":"QUEUED"},{"id":"e20bc2ad-bd15-4304-a8df-b6b533843588","filename":"q4_14.jpg","status":"QUEUED"},{"id":"254e297a-e2f9-46f2-8b8d-c9faa7cc37d7","filename":"q4_15.jpg","status":"QUEUED"},{"id":"378e051e-a24f-4004-a015-d9779a0ec3fe","filename":"q4_16.jpg","status":"QUEUED"},{"id":"18f6f3fa-05a4-4a8a-a0d1-17a45c0c791b","filename":"q4_17.jpg","status":"QUEUED"},{"id":"63c6c246-d317-46d5-bd9c-a5ac5405bf74","filename":"q4_18.jpg","status":"QUEUED"},{"id":"8f5128cf-9a8c-4d64-9a86-559027a20461","filename":"q4_19.jpg","status":"QUEUED"},{"id":"d340c9c6-48d3-451c-948f-ef61b6175970","filename":"q4_20.jpg","status":"QUEUED"},{"id":"2661f75c-3dbe-4e7d-919e-7fb3dcef0b32","filename":"q4_21.jpg","status":"QUEUED"},{"id":"73c55667-7a32-4cfb-9dd7-6053922489ba","filename":"q4_22.jpg","status":"QUEUED"},{"id":"cc9c7325-ef80-4b3c-8dcd-3a6a03c6572b","filename":"q4_23.jpg","status":"QUEUED"},{"id":"0f752782-2499-465c-b13c-dbbc9a9cfb9e","filename":"q4_24.jpg","status":"QUEUED"},{"id":"09e25325-ef4d-427
+### 2026-12-16T10:05:28Z [as staff2] POST /api/submit -F files=@q5_01.jpg;filename=q5_01.jpg -F files=@q5_02.jpg;filename=q5_02.jpg -F files=@q5_03.jpg;filename=q5_03.jpg -F files=@q5_04.jpg;filename=q5_04.jpg -F files=@q5_05.jpg;filename=q5_05.jpg -F files=@q5_06.jpg;filename=q5_06.jpg -F files=@q5_07.jpg;filename=q5_07.jpg -F files=@q5_08.jpg;filename=q5_08.jpg -F files=@q5_09.jpg;filename=q5_09.jpg -F files=@q5_10.jpg;filename=q5_10.jpg -F files=@q5_11.jpg;filename=q5_11.jpg -F files=@q5_12.jpg;filename=q5_12.jpg -F files=@q5_13.jpg;filename=q5_13.jpg -F files=@q5_14.jpg;filename=q5_14.jpg -F files=@q5_15.jpg;filename=q5_15.jpg -F files=@q5_16.jpg;filename=q5_16.jpg -F files=@q5_17.jpg;filename=q5_17.jpg -F files=@q5_18.jpg;filename=q5_18.jpg -F files=@q5_19.jpg;filename=q5_19.jpg -F files=@q5_20.jpg;filename=q5_20.jpg -F files=@q5_21.jpg;filename=q5_21.jpg -F files=@q5_22.jpg;filename=q5_22.jpg -F files=@q5_23.jpg;filename=q5_23.jpg -F files=@q5_24.jpg;filename=q5_24.jpg -F files=@q5_25.jpg;filename=q5_25.jpg -F files=@q5_26.jpg;filename=q5_26.jpg -F files=@q5_27.jpg;filename=q5_27.jpg -F files=@q5_28.jpg;filename=q5_28.jpg -F files=@q5_29.jpg;filename=q5_29.jpg -F files=@q5_30.jpg;filename=q5_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"bbc209b9-8f0a-4e4e-a494-7991e58c3714","unit":"U2","urgent":false,"count":30,"items":[{"id":"ba7c6c9e-7a66-4e57-a30e-e4c7709daeec","filename":"q5_01.jpg","status":"QUEUED"},{"id":"706f7e50-fc22-48ba-a331-38700658da88","filename":"q5_02.jpg","status":"QUEUED"},{"id":"134a1e0b-8ae9-430a-8c54-4c63524cde1c","filename":"q5_03.jpg","status":"QUEUED"},{"id":"98f2f2a2-d270-4885-a02c-62b2afb4a3a7","filename":"q5_04.jpg","status":"QUEUED"},{"id":"9d6031fe-9d4b-4fa7-8f9e-5caa0bf34083","filename":"q5_05.jpg","status":"QUEUED"},{"id":"b0dbfe5f-d976-475c-9892-99696dc854dd","filename":"q5_06.jpg","status":"QUEUED"},{"id":"623d66cf-f23e-4db1-9d38-02aaf15861c2","filename":"q5_07.jpg","status":"QUEUED"},{"id":"d4842d08-69f9-4eb1-93fa-ae3ebfe796b9","filename":"q5_08.jpg","status":"QUEUED"},{"id":"e95cdaea-1371-46c6-8f21-9990eb6764b0","filename":"q5_09.jpg","status":"QUEUED"},{"id":"a964dee5-47b9-425f-bff5-d7fa8ea024fc","filename":"q5_10.jpg","status":"QUEUED"},{"id":"c74746f7-f72b-4371-9615-b140406f6653","filename":"q5_11.jpg","status":"QUEUED"},{"id":"c5138655-c5ac-49b7-99c1-692eb989da13","filename":"q5_12.jpg","status":"QUEUED"},{"id":"f244aaeb-3d07-44f7-822f-7abb3f784711","filename":"q5_13.jpg","status":"QUEUED"},{"id":"aa976316-640b-4a72-b12a-1b823dc25e0b","filename":"q5_14.jpg","status":"QUEUED"},{"id":"fa39ed87-1517-424b-9c7a-6cbdea90a8a4","filename":"q5_15.jpg","status":"QUEUED"},{"id":"afc0069f-868d-49af-bb36-911d10973ae8","filename":"q5_16.jpg","status":"QUEUED"},{"id":"9537f19a-2ed9-4d94-bc1c-ece539248e14","filename":"q5_17.jpg","status":"QUEUED"},{"id":"d6575321-aef6-4d09-8f7f-4fdfd5443212","filename":"q5_18.jpg","status":"QUEUED"},{"id":"65f32cdf-9eaa-40d0-88a6-cb42e1f86555","filename":"q5_19.jpg","status":"QUEUED"},{"id":"11c9911f-1941-471d-ad86-04e63eb2d86d","filename":"q5_20.jpg","status":"QUEUED"},{"id":"598f222f-005f-4bec-aba0-5afe583b648e","filename":"q5_21.jpg","status":"QUEUED"},{"id":"d4bf52b2-253c-4730-8f69-4c006e82c8a9","filename":"q5_22.jpg","status":"QUEUED"},{"id":"ee966513-e0bd-40a2-9f83-97666b045b68","filename":"q5_23.jpg","status":"QUEUED"},{"id":"e4e364b4-8792-452e-bec9-3b454082f240","filename":"q5_24.jpg","status":"QUEUED"},{"id":"22f91dba-cae6-427
+### 2026-12-16T10:05:29Z [as staff1] POST /api/submit -F files=@q6_01.jpg;filename=q6_01.jpg -F files=@q6_02.jpg;filename=q6_02.jpg -F files=@q6_03.jpg;filename=q6_03.jpg -F files=@q6_04.jpg;filename=q6_04.jpg -F files=@q6_05.jpg;filename=q6_05.jpg -F files=@q6_06.jpg;filename=q6_06.jpg -F files=@q6_07.jpg;filename=q6_07.jpg -F files=@q6_08.jpg;filename=q6_08.jpg -F files=@q6_09.jpg;filename=q6_09.jpg -F files=@q6_10.jpg;filename=q6_10.jpg -F files=@q6_11.jpg;filename=q6_11.jpg -F files=@q6_12.jpg;filename=q6_12.jpg -F files=@q6_13.jpg;filename=q6_13.jpg -F files=@q6_14.jpg;filename=q6_14.jpg -F files=@q6_15.jpg;filename=q6_15.jpg -F files=@q6_16.jpg;filename=q6_16.jpg -F files=@q6_17.jpg;filename=q6_17.jpg -F files=@q6_18.jpg;filename=q6_18.jpg -F files=@q6_19.jpg;filename=q6_19.jpg -F files=@q6_20.jpg;filename=q6_20.jpg -F files=@q6_21.jpg;filename=q6_21.jpg -F files=@q6_22.jpg;filename=q6_22.jpg -F files=@q6_23.jpg;filename=q6_23.jpg -F files=@q6_24.jpg;filename=q6_24.jpg -F files=@q6_25.jpg;filename=q6_25.jpg -F files=@q6_26.jpg;filename=q6_26.jpg -F files=@q6_27.jpg;filename=q6_27.jpg -F files=@q6_28.jpg;filename=q6_28.jpg -F files=@q6_29.jpg;filename=q6_29.jpg -F files=@q6_30.jpg;filename=q6_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:29 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"b33710fa-20db-4932-b968-5ff7c8b86148","unit":"U1","urgent":false,"count":30,"items":[{"id":"5ad42c04-0317-4dfa-9244-8e700cbd25b2","filename":"q6_01.jpg","status":"QUEUED"},{"id":"7b2856fe-f84d-4676-8509-e60ccb8c2ca7","filename":"q6_02.jpg","status":"QUEUED"},{"id":"f6987ef3-d725-421a-861d-dc2eceb6ad38","filename":"q6_03.jpg","status":"QUEUED"},{"id":"812b8680-d8f8-4d81-8cec-59887e30e068","filename":"q6_04.jpg","status":"QUEUED"},{"id":"ea9e1bd8-5d2f-45cc-8d94-75dbea4c15ef","filename":"q6_05.jpg","status":"QUEUED"},{"id":"15c09769-4085-4db3-a107-4b0d96a055ac","filename":"q6_06.jpg","status":"QUEUED"},{"id":"ee1e0ae1-43b7-43db-8e81-6b148bc1edae","filename":"q6_07.jpg","status":"QUEUED"},{"id":"ad8021b6-a772-4107-9173-f357d712c837","filename":"q6_08.jpg","status":"QUEUED"},{"id":"2d705790-92fe-41ae-8d5a-ce69b58faf97","filename":"q6_09.jpg","status":"QUEUED"},{"id":"d1e6d53f-f89c-4b2f-ae22-9e376771a419","filename":"q6_10.jpg","status":"QUEUED"},{"id":"5d9db5c5-ad80-41aa-b962-175b37bacf66","filename":"q6_11.jpg","status":"QUEUED"},{"id":"4a9e726e-2acc-4260-82fb-96d8aa342f55","filename":"q6_12.jpg","status":"QUEUED"},{"id":"587d4281-69dd-448e-b17f-51cc70ea65a4","filename":"q6_13.jpg","status":"QUEUED"},{"id":"d7c8dd16-8a5f-494b-9f40-d71881f055c5","filename":"q6_14.jpg","status":"QUEUED"},{"id":"65e3655c-57a5-4e68-9407-8b7df674a64b","filename":"q6_15.jpg","status":"QUEUED"},{"id":"4904dad0-901e-45f6-8d1f-8f998ddedd29","filename":"q6_16.jpg","status":"QUEUED"},{"id":"e1ddd423-1a53-4185-aedd-66e2ca70a68d","filename":"q6_17.jpg","status":"QUEUED"},{"id":"c61d9a8f-5d4d-4ccf-a99e-221cb0eda79d","filename":"q6_18.jpg","status":"QUEUED"},{"id":"b96636b1-a4d0-44ce-a1ad-7a01c06ee862","filename":"q6_19.jpg","status":"QUEUED"},{"id":"6413f2c6-352d-42f6-a422-c86f63150688","filename":"q6_20.jpg","status":"QUEUED"},{"id":"b66c01fe-9af9-4401-9f8a-cc1418211573","filename":"q6_21.jpg","status":"QUEUED"},{"id":"b674df69-dd69-47e7-8827-16cba53d6238","filename":"q6_22.jpg","status":"QUEUED"},{"id":"8fb331f8-56a7-4d7e-a260-08cb0a48d290","filename":"q6_23.jpg","status":"QUEUED"},{"id":"0a3b5ab9-f6cc-4bd4-8a4a-c04951292d93","filename":"q6_24.jpg","status":"QUEUED"},{"id":"2800abab-bd5c-47d
+### 2026-12-16T10:05:29Z [as staff1] POST /api/submit -F files=@q7_01.jpg;filename=q7_01.jpg -F files=@q7_02.jpg;filename=q7_02.jpg -F files=@q7_03.jpg;filename=q7_03.jpg -F files=@q7_04.jpg;filename=q7_04.jpg -F files=@q7_05.jpg;filename=q7_05.jpg -F files=@q7_06.jpg;filename=q7_06.jpg -F files=@q7_07.jpg;filename=q7_07.jpg -F files=@q7_08.jpg;filename=q7_08.jpg -F files=@q7_09.jpg;filename=q7_09.jpg -F files=@q7_10.jpg;filename=q7_10.jpg -F files=@q7_11.jpg;filename=q7_11.jpg -F files=@q7_12.jpg;filename=q7_12.jpg -F files=@q7_13.jpg;filename=q7_13.jpg -F files=@q7_14.jpg;filename=q7_14.jpg -F files=@q7_15.jpg;filename=q7_15.jpg -F files=@q7_16.jpg;filename=q7_16.jpg -F files=@q7_17.jpg;filename=q7_17.jpg -F files=@q7_18.jpg;filename=q7_18.jpg -F files=@q7_19.jpg;filename=q7_19.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:29 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"c2b031e9-ef21-4717-8f6d-cd4e60efff2c","unit":"U1","urgent":false,"count":19,"items":[{"id":"134d73ec-bbd7-4c01-8dd9-b085b78efde5","filename":"q7_01.jpg","status":"QUEUED"},{"id":"f5a963f4-8f56-4937-b958-6a46968d4d70","filename":"q7_02.jpg","status":"QUEUED"},{"id":"a9faa89c-bd6c-45fc-8fde-fe4ae4d813b7","filename":"q7_03.jpg","status":"QUEUED"},{"id":"d5fc0e0c-3387-4f8f-ba27-021a4429f7e1","filename":"q7_04.jpg","status":"QUEUED"},{"id":"85db368c-3b33-47e9-ba4e-b0cc9d4c2732","filename":"q7_05.jpg","status":"QUEUED"},{"id":"3a9068cc-669a-41af-bc4d-092cff9b5022","filename":"q7_06.jpg","status":"QUEUED"},{"id":"7bc7a80a-03d2-4b72-b757-48dd4e84f6ef","filename":"q7_07.jpg","status":"QUEUED"},{"id":"8e42e037-c69b-4a69-ae8b-cf97d7cf0c53","filename":"q7_08.jpg","status":"QUEUED"},{"id":"8688ef67-3abf-472b-9d79-d77a347e5c81","filename":"q7_09.jpg","status":"QUEUED"},{"id":"95c6d4fa-f08c-4e79-9bab-7c3d17924f9b","filename":"q7_10.jpg","status":"QUEUED"},{"id":"b03fcae4-ee7b-4245-8952-ed8af691249c","filename":"q7_11.jpg","status":"QUEUED"},{"id":"ee23646c-fb86-4e8f-af56-ca58ce27cc2e","filename":"q7_12.jpg","status":"QUEUED"},{"id":"31d7ee8b-d88d-48af-be6c-dfac92259cbc","filename":"q7_13.jpg","status":"QUEUED"},{"id":"c625f5b8-c7be-4d79-80bd-8a91a26db156","filename":"q7_14.jpg","status":"QUEUED"},{"id":"83745da6-8a37-4e8e-b44d-6bb9080a9815","filename":"q7_15.jpg","status":"QUEUED"},{"id":"c05d5d55-7e41-430e-bdaa-6f6132b971d1","filename":"q7_16.jpg","status":"QUEUED"},{"id":"bf50ba7e-1e30-4f3e-be98-63b0c9cfe3fc","filename":"q7_17.jpg","status":"QUEUED"},{"id":"bb604a19-45dc-4784-8530-392fec342d7e","filename":"q7_18.jpg","status":"QUEUED"},{"id":"582e6e71-a836-46e4-a064-9f0526162f3c","filename":"q7_19.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:05:29Z [as admin1] GET /api/telemetry 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:29 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"pending":199,"paused":true,"upstreams":[{"upstream":"172.19.0.2:8101","state":"down","count":27,"last_response_at":"2026-12-16T10:05:07.806Z","last_ok_at":"2026-12-16T10:04:36.113Z","last_fail_at":"2026-12-16T10:05:07.806Z"},{"upstream":"172.19.0.4:8201","state":"down","count":31,"last_response_at":"2026-12-16T10:05:07.835Z","last_ok_at":"2026-12-16T10:04:36.231Z","last_fail_at":"2026-12-16T10:05:07.835Z"}]}
+
+### 2026-12-16T10:05:29Z [as staff1] POST /api/submit -F files=@g200.jpg;filename=g200.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:29 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"7655a02f-4a24-4d7c-a53c-de5852f0cfd9","unit":"U1","urgent":false,"count":1,"items":[{"id":"cd407805-77cf-46e0-9e57-a2a0b134ab33","filename":"g200.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:05:30Z [as staff2] POST /api/submit -F files=@g201.jpg;filename=g201.jpg -F urgent=false
+HTTP/1.1 429 Too Many Requests
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+retry-after: 60
+Date: Wed, 16 Dec 2026 10:05:30 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"คิวรูปปกติเต็ม ลองใหม่ใน 60 วินาที","rule":"G6","retry_after":60}
+
+### 2026-12-16T10:05:30Z [as staff2] POST /api/submit -F files=@g201.jpg;filename=g201.jpg -F urgent=false
+HTTP/1.1 429 Too Many Requests
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+retry-after: 60
+Date: Wed, 16 Dec 2026 10:05:30 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"คิวรูปปกติเต็ม ลองใหม่ใน 60 วินาที","rule":"G6","retry_after":60}
+
+### 2026-12-16T10:05:30Z [as staff1] POST /api/submit -F files=@h1.jpg;filename=h1.jpg -F files=@h2.jpg;filename=h2.jpg -F files=@h3.jpg;filename=h3.jpg -F files=@h4.jpg;filename=h4.jpg -F files=@h5.jpg;filename=h5.jpg -F files=@h6.jpg;filename=h6.jpg -F files=@h7.jpg;filename=h7.jpg -F files=@h8.jpg;filename=h8.jpg -F urgent=false
+HTTP/1.1 429 Too Many Requests
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+retry-after: 60
+Date: Wed, 16 Dec 2026 10:05:30 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"คิวรูปปกติเต็ม ลองใหม่ใน 60 วินาที","rule":"G6","retry_after":60}
+
+### 2026-12-16T10:05:30Z [as staff1] POST /api/submit -F files=@h1.jpg;filename=h1.jpg -F files=@h2.jpg;filename=h2.jpg -F files=@h3.jpg;filename=h3.jpg -F files=@h4.jpg;filename=h4.jpg -F files=@h5.jpg;filename=h5.jpg -F files=@h6.jpg;filename=h6.jpg -F files=@h7.jpg;filename=h7.jpg -F files=@h8.jpg;filename=h8.jpg -F files=@h9.jpg;filename=h9.jpg -F urgent=false
+HTTP/1.1 429 Too Many Requests
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+retry-after: 120
+Date: Wed, 16 Dec 2026 10:05:30 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"คิวรูปปกติเต็ม ลองใหม่ใน 120 วินาที","rule":"G6","retry_after":120}
+
+### 2026-12-16T10:05:31Z [as staff1] POST /api/submit -F files=@k01.jpg;filename=k01.jpg -F files=@k02.jpg;filename=k02.jpg -F files=@k03.jpg;filename=k03.jpg -F files=@k04.jpg;filename=k04.jpg -F files=@k05.jpg;filename=k05.jpg -F files=@k06.jpg;filename=k06.jpg -F files=@k07.jpg;filename=k07.jpg -F files=@k08.jpg;filename=k08.jpg -F files=@k09.jpg;filename=k09.jpg -F files=@k10.jpg;filename=k10.jpg -F files=@k11.jpg;filename=k11.jpg -F files=@k12.jpg;filename=k12.jpg -F files=@k13.jpg;filename=k13.jpg -F files=@k14.jpg;filename=k14.jpg -F files=@k15.jpg;filename=k15.jpg -F files=@k16.jpg;filename=k16.jpg -F files=@k17.jpg;filename=k17.jpg -F files=@k18.jpg;filename=k18.jpg -F files=@k19.jpg;filename=k19.jpg -F files=@k20.jpg;filename=k20.jpg -F files=@k21.jpg;filename=k21.jpg -F files=@k22.jpg;filename=k22.jpg -F files=@k23.jpg;filename=k23.jpg -F files=@k24.jpg;filename=k24.jpg -F files=@k25.jpg;filename=k25.jpg -F files=@k26.jpg;filename=k26.jpg -F files=@k27.jpg;filename=k27.jpg -F files=@k28.jpg;filename=k28.jpg -F files=@k29.jpg;filename=k29.jpg -F files=@k30.jpg;filename=k30.jpg -F urgent=false
+HTTP/1.1 429 Too Many Requests
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+retry-after: 240
+Date: Wed, 16 Dec 2026 10:05:31 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"คิวรูปปกติเต็ม ลองใหม่ใน 240 วินาที","rule":"G6","retry_after":240}
+
+### 2026-12-16T10:05:31Z [as staff1] POST /api/submit -F files=@k01.jpg;filename=k01.jpg -F files=@k02.jpg;filename=k02.jpg -F files=@k03.jpg;filename=k03.jpg -F files=@k04.jpg;filename=k04.jpg -F files=@k05.jpg;filename=k05.jpg -F files=@k06.jpg;filename=k06.jpg -F files=@k07.jpg;filename=k07.jpg -F files=@k08.jpg;filename=k08.jpg -F files=@k09.jpg;filename=k09.jpg -F files=@k10.jpg;filename=k10.jpg -F files=@k11.jpg;filename=k11.jpg -F files=@k12.jpg;filename=k12.jpg -F files=@k13.jpg;filename=k13.jpg -F files=@k14.jpg;filename=k14.jpg -F files=@k15.jpg;filename=k15.jpg -F files=@k16.jpg;filename=k16.jpg -F urgent=false
+HTTP/1.1 429 Too Many Requests
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+retry-after: 120
+Date: Wed, 16 Dec 2026 10:05:31 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"คิวรูปปกติเต็ม ลองใหม่ใน 120 วินาที","rule":"G6","retry_after":120}
+
+### 2026-12-16T10:05:32Z [as staff1] POST /api/submit -F files=@k01.jpg;filename=k01.jpg -F files=@k02.jpg;filename=k02.jpg -F files=@k03.jpg;filename=k03.jpg -F files=@k04.jpg;filename=k04.jpg -F files=@k05.jpg;filename=k05.jpg -F files=@k06.jpg;filename=k06.jpg -F files=@k07.jpg;filename=k07.jpg -F files=@k08.jpg;filename=k08.jpg -F files=@k09.jpg;filename=k09.jpg -F files=@k10.jpg;filename=k10.jpg -F files=@k11.jpg;filename=k11.jpg -F files=@k12.jpg;filename=k12.jpg -F files=@k13.jpg;filename=k13.jpg -F files=@k14.jpg;filename=k14.jpg -F files=@k15.jpg;filename=k15.jpg -F files=@k16.jpg;filename=k16.jpg -F files=@k17.jpg;filename=k17.jpg -F urgent=false
+HTTP/1.1 429 Too Many Requests
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+retry-after: 180
+Date: Wed, 16 Dec 2026 10:05:32 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"คิวรูปปกติเต็ม ลองใหม่ใน 180 วินาที","rule":"G6","retry_after":180}
+
+### 2026-12-16T10:05:32Z [as staff1] POST /api/submit -F files=@ur1.jpg;filename=ur1.jpg -F files=@ur2.jpg;filename=ur2.jpg -F files=@ur3.jpg;filename=ur3.jpg -F files=@ur4.jpg;filename=ur4.jpg -F files=@ur5.jpg;filename=ur5.jpg -F urgent=true
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:32 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"5a7b6b2c-b108-4492-a070-f64b582de2cc","unit":"U1","urgent":true,"count":5,"items":[{"id":"9ee924f3-b3ca-43d3-aef2-f8503b8e7868","filename":"ur1.jpg","status":"QUEUED"},{"id":"b23534aa-508d-414b-aa67-d5b50cb17b49","filename":"ur2.jpg","status":"QUEUED"},{"id":"f661d1fa-0cb6-4554-9b1f-c267fbc9fb17","filename":"ur3.jpg","status":"QUEUED"},{"id":"07d29124-5621-4c82-b735-d27489366916","filename":"ur4.jpg","status":"QUEUED"},{"id":"254d33b9-995a-48af-9a2e-fad6b79087a0","filename":"ur5.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:05:32Z [as staff1] POST /api/submit -F files=@ur1.jpg;filename=ur1.jpg -F files=@ur2.jpg;filename=ur2.jpg -F files=@ur3.jpg;filename=ur3.jpg -F files=@ur4.jpg;filename=ur4.jpg -F files=@ur5.jpg;filename=ur5.jpg -F files=@ur6.jpg;filename=ur6.jpg -F urgent=true
+HTTP/1.1 400 Bad Request
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:32 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ชุดด่วนส่งได้ไม่เกิน 5 รูป","rule":"G3"}
+
+### 2026-12-16T10:05:33Z [as staff1] POST /api/submit -F files=@x_fake.jpg;filename=x_fake.jpg -F urgent=false
+HTTP/1.1 400 Bad Request
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:33 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"error":"ไฟล์ x_fake.jpg ไม่ใช่ภาพ JPG หรือ PNG","rule":"G2"}
+
+### 2026-12-16T10:05:33Z [as admin1] GET /api/telemetry 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:05:33 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"pending":200,"paused":true,"upstreams":[{"upstream":"172.19.0.2:8101","state":"down","count":27,"last_response_at":"2026-12-16T10:05:07.806Z","last_ok_at":"2026-12-16T10:04:36.113Z","last_fail_at":"2026-12-16T10:05:07.806Z"},{"upstream":"172.19.0.4:8201","state":"down","count":31,"last_response_at":"2026-12-16T10:05:07.835Z","last_ok_at":"2026-12-16T10:04:36.231Z","last_fail_at":"2026-12-16T10:05:07.835Z"}]}
+
+### 2026-12-16T10:05:43Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:05:44Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r52
+- [Snapshot](.playwright-cli/page-2026-12-16T10-05-46-415Z.yml)
+
+### 2026-12-16T10:05:46Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:05:47Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:05:48Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r53
+- [Snapshot](.playwright-cli/page-2026-12-16T10-05-50-385Z.yml)
+
+### 2026-12-16T10:05:51Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:05:53Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r54
+- [Snapshot](.playwright-cli/page-2026-12-16T10-05-54-361Z.yml)
+
+### 2026-12-16T10:05:54Z $ playwright-cli click [data-testid=submit-files]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-files]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+### Modal state
+- [File chooser]: can be handled by upload
+### Snapshot
+- [Snapshot](.playwright-cli/page-2026-12-16T10-05-55-742Z.yml)
+
+### 2026-12-16T10:05:55Z $ playwright-cli upload /workspace/plans/sitegate/explore/files/g201ui.jpg
+### Ran Playwright code
+```js
+await fileChooser.setFiles(["/workspace/plans/sitegate/explore/files/g201ui.jpg"])
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r55
+- [Snapshot](.playwright-cli/page-2026-12-16T10-05-57-211Z.yml)
+### Snapshot changes since r54
+```diff
+- - generic [active] [ref=f25e1]:
++ - generic [ref=f25e1]:
+    - main [ref=f25e13]:
+      - generic [ref=f25e15]:
+        - generic [ref=f25e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f25e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f25e17]
+```
+
+### 2026-12-16T10:05:57Z $ playwright-cli click [data-testid=submit-send]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-send]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+- Console: 1 errors, 0 warnings
+### Snapshot r56
+- [Snapshot](.playwright-cli/page-2026-12-16T10-05-59-232Z.yml)
+### Snapshot changes since r55
+```diff
+- - generic [ref=f25e1]:
++ - generic [active] [ref=f25e1]:
+    - main [ref=f25e13]:
+      - generic [ref=f25e15]:
+        - generic [ref=f25e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f25e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f25e17]
+        ...
++       - alert [ref=f25e24]: คิวรูปปกติเต็ม ลองใหม่ใน 60 วินาที
+```
+### Events
+- New console entries: .playwright-cli/console-2026-12-16T10-05-54-179Z.log#L1
+
+### 2026-12-16T10:06:00Z $ playwright-cli eval () => [...document.querySelectorAll('[data-testid=submit-error],[data-testid=submit-ok]')].map(e=>e.dataset.testid+': '+e.innerText).join(' | ')
+### Result
+"submit-error: คิวรูปปกติเต็ม ลองใหม่ใน 60 วินาที"
+### Ran Playwright code
+```js
+await page.evaluate('() => [...document.querySelectorAll(\'[data-testid=submit-error],[data-testid=submit-ok]\')].map(e=>e.dataset.testid+\': \'+e.innerText).join(\' | \')');
+```
+
+### 2026-12-16T10:06:02Z $ playwright-cli requests
+### Result
+217. [POST] http://127.0.0.1:3430/api/submit => [429] Too Many Requests
+Note: 7 static requests not shown, run with --static option to see them.
+
+### 2026-12-16T10:06:03Z $ playwright-cli screenshot --filename=CH-3/02-ui-429.png
+### Result
+- [Screenshot of viewport](CH-3/02-ui-429.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-3/02-ui-429.png
+await page.screenshot({
+  path: 'CH-3/02-ui-429.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+
+### 2026-12-16T10:06:05Z test-api reset -> {"ok":true}
+### 2026-12-16T10:06:05Z test-api pause -> {"paused":true}
+### 2026-12-16T10:06:05Z [as staff2] POST /api/submit -F files=@r1_01.jpg;filename=r1_01.jpg -F files=@r1_02.jpg;filename=r1_02.jpg -F files=@r1_03.jpg;filename=r1_03.jpg -F files=@r1_04.jpg;filename=r1_04.jpg -F files=@r1_05.jpg;filename=r1_05.jpg -F files=@r1_06.jpg;filename=r1_06.jpg -F files=@r1_07.jpg;filename=r1_07.jpg -F files=@r1_08.jpg;filename=r1_08.jpg -F files=@r1_09.jpg;filename=r1_09.jpg -F files=@r1_10.jpg;filename=r1_10.jpg -F files=@r1_11.jpg;filename=r1_11.jpg -F files=@r1_12.jpg;filename=r1_12.jpg -F files=@r1_13.jpg;filename=r1_13.jpg -F files=@r1_14.jpg;filename=r1_14.jpg -F files=@r1_15.jpg;filename=r1_15.jpg -F files=@r1_16.jpg;filename=r1_16.jpg -F files=@r1_17.jpg;filename=r1_17.jpg -F files=@r1_18.jpg;filename=r1_18.jpg -F files=@r1_19.jpg;filename=r1_19.jpg -F files=@r1_20.jpg;filename=r1_20.jpg -F files=@r1_21.jpg;filename=r1_21.jpg -F files=@r1_22.jpg;filename=r1_22.jpg -F files=@r1_23.jpg;filename=r1_23.jpg -F files=@r1_24.jpg;filename=r1_24.jpg -F files=@r1_25.jpg;filename=r1_25.jpg -F files=@r1_26.jpg;filename=r1_26.jpg -F files=@r1_27.jpg;filename=r1_27.jpg -F files=@r1_28.jpg;filename=r1_28.jpg -F files=@r1_29.jpg;filename=r1_29.jpg -F files=@r1_30.jpg;filename=r1_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:05 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"bac0aa80-8cfe-475a-a114-af2d5a9a43c1","unit":"U2","urgent":false,"count":30,"items":[{"id":"2ec15cd4-f6f3-4d3f-9c57-8131d0b894ca","filename":"r1_01.jpg","status":"QUEUED"},{"id":"cfea0545-f43f-4c1d-ba5b-b49bbf2d6647","filename":"r1_02.jpg","status":"QUEUED"},{"id":"40459580-5db9-4262-b613-c6af6f56751d","filename":"r1_03.jpg","status":"QUEUED"},{"id":"ed07f925-6b7b-48c2-aede-f0b9651b4919","filename":"r1_04.jpg","status":"QUEUED"},{"id":"dfcd6ae6-782d-4566-8f00-8468b45288d8","filename":"r1_05.jpg","status":"QUEUED"},{"id":"f3ecc1d3-726d-4399-8c0a-8c63438bbe6d","filename":"r1_06.jpg","status":"QUEUED"},{"id":"0c05f47f-0b98-42e9-9c93-4ae155fb9298","filename":"r1_07.jpg","status":"QUEUED"},{"id":"69bdaef8-709f-47dc-804c-d7192d98adf4","filename":"r1_08.jpg","status":"QUEUED"},{"id":"ccb38a45-a19e-4897-a3a3-570172557a71","filename":"r1_09.jpg","status":"QUEUED"},{"id":"90962cbb-9e30-4e40-9740-c79ac77eccbd","filename":"r1_10.jpg","status":"QUEUED"},{"id":"259eaa38-b0bd-471b-a750-aa7758168f4e","filename":"r1_11.jpg","status":"QUEUED"},{"id":"141c39bb-76be-413d-a96a-10f44ca94bdb","filename":"r1_12.jpg","status":"QUEUED"},{"id":"2a962e64-3547-427e-9436-7cb95782dca1","filename":"r1_13.jpg","status":"QUEUED"},{"id":"01fd496e-b888-4a8d-992e-b79a0322b90f","filename":"r1_14.jpg","status":"QUEUED"},{"id":"ea18df65-2f1e-44e4-bf01-437b866412f6","filename":"r1_15.jpg","status":"QUEUED"},{"id":"21160ba7-668c-4c0f-8018-2fed51135edc","filename":"r1_16.jpg","status":"QUEUED"},{"id":"5e6cac31-9e9f-4822-847d-b27952e0db2b","filename":"r1_17.jpg","status":"QUEUED"},{"id":"f81da743-2e3e-43ca-98b0-d4015e1ac1ec","filename":"r1_18.jpg","status":"QUEUED"},{"id":"9e8fae7f-343d-4565-a8b5-51ebe6953302","filename":"r1_19.jpg","status":"QUEUED"},{"id":"330ed738-1374-4dcf-8592-b75b38658d1c","filename":"r1_20.jpg","status":"QUEUED"},{"id":"182fa002-fc5f-4b35-9eb1-e8d1102ba34a","filename":"r1_21.jpg","status":"QUEUED"},{"id":"04d4664b-7c86-4654-ae27-3491b3496863","filename":"r1_22.jpg","status":"QUEUED"},{"id":"5e53bcfb-8ce7-49cd-9c35-5886804df4bd","filename":"r1_23.jpg","status":"QUEUED"},{"id":"bad9497d-c80f-4b19-8ed2-694ff56fa284","filename":"r1_24.jpg","status":"QUEUED"},{"id":"a3912769-d4e5-40e
+### 2026-12-16T10:06:05Z [as staff1] POST /api/submit -F files=@r2_01.jpg;filename=r2_01.jpg -F files=@r2_02.jpg;filename=r2_02.jpg -F files=@r2_03.jpg;filename=r2_03.jpg -F files=@r2_04.jpg;filename=r2_04.jpg -F files=@r2_05.jpg;filename=r2_05.jpg -F files=@r2_06.jpg;filename=r2_06.jpg -F files=@r2_07.jpg;filename=r2_07.jpg -F files=@r2_08.jpg;filename=r2_08.jpg -F files=@r2_09.jpg;filename=r2_09.jpg -F files=@r2_10.jpg;filename=r2_10.jpg -F files=@r2_11.jpg;filename=r2_11.jpg -F files=@r2_12.jpg;filename=r2_12.jpg -F files=@r2_13.jpg;filename=r2_13.jpg -F files=@r2_14.jpg;filename=r2_14.jpg -F files=@r2_15.jpg;filename=r2_15.jpg -F files=@r2_16.jpg;filename=r2_16.jpg -F files=@r2_17.jpg;filename=r2_17.jpg -F files=@r2_18.jpg;filename=r2_18.jpg -F files=@r2_19.jpg;filename=r2_19.jpg -F files=@r2_20.jpg;filename=r2_20.jpg -F files=@r2_21.jpg;filename=r2_21.jpg -F files=@r2_22.jpg;filename=r2_22.jpg -F files=@r2_23.jpg;filename=r2_23.jpg -F files=@r2_24.jpg;filename=r2_24.jpg -F files=@r2_25.jpg;filename=r2_25.jpg -F files=@r2_26.jpg;filename=r2_26.jpg -F files=@r2_27.jpg;filename=r2_27.jpg -F files=@r2_28.jpg;filename=r2_28.jpg -F files=@r2_29.jpg;filename=r2_29.jpg -F files=@r2_30.jpg;filename=r2_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:05 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"7a42f70b-1611-46c9-bc2b-13ee6a11389d","unit":"U1","urgent":false,"count":30,"items":[{"id":"6952fb56-af62-449a-ae80-962a0be720b7","filename":"r2_01.jpg","status":"QUEUED"},{"id":"fc8c2d4e-4925-44ec-bedc-918eb1046b76","filename":"r2_02.jpg","status":"QUEUED"},{"id":"f0441ef3-332c-4005-a4b7-55bdbddd97c7","filename":"r2_03.jpg","status":"QUEUED"},{"id":"4b3b092d-f675-4f5e-b503-83a7ccc181a2","filename":"r2_04.jpg","status":"QUEUED"},{"id":"70a9061e-b95c-4a39-a01d-fdabc10e9a54","filename":"r2_05.jpg","status":"QUEUED"},{"id":"b353661a-74a3-40e2-8848-f83dc51ec45d","filename":"r2_06.jpg","status":"QUEUED"},{"id":"5bc65587-9064-4ec5-aa87-c9d0a57fe2fe","filename":"r2_07.jpg","status":"QUEUED"},{"id":"24d06d69-84c6-462c-bfe2-dd50c3c016da","filename":"r2_08.jpg","status":"QUEUED"},{"id":"0fd7443a-4028-40da-bbb2-f2c817be3a30","filename":"r2_09.jpg","status":"QUEUED"},{"id":"d8353a3d-e477-4886-96d3-3431faebe967","filename":"r2_10.jpg","status":"QUEUED"},{"id":"dcfc24ce-48b3-4f87-9e1b-504e2695590a","filename":"r2_11.jpg","status":"QUEUED"},{"id":"348f5d41-7fe7-43d0-80b2-84dc85ee1941","filename":"r2_12.jpg","status":"QUEUED"},{"id":"8d734bdc-b93a-4731-b10a-a7e8b13257ac","filename":"r2_13.jpg","status":"QUEUED"},{"id":"e5150e9d-8a0b-47e6-9960-900a89e96a0c","filename":"r2_14.jpg","status":"QUEUED"},{"id":"e32de883-bf16-4a44-888d-88f6e8ff8418","filename":"r2_15.jpg","status":"QUEUED"},{"id":"79d3da1c-17fc-4a8d-9fd9-21b00634e1b5","filename":"r2_16.jpg","status":"QUEUED"},{"id":"cf9ed100-82df-40a9-bf9b-bfb47509af34","filename":"r2_17.jpg","status":"QUEUED"},{"id":"fe0a6320-308c-4844-b6d7-f4f8f9fa3969","filename":"r2_18.jpg","status":"QUEUED"},{"id":"6849b735-99ba-4840-8eb1-f5d7bbb53d28","filename":"r2_19.jpg","status":"QUEUED"},{"id":"bcdf19e8-79fb-458c-a30c-8dcc7002b1c3","filename":"r2_20.jpg","status":"QUEUED"},{"id":"b0b2cb0f-a875-41e5-a194-f1d0fbdc7a1d","filename":"r2_21.jpg","status":"QUEUED"},{"id":"41779461-152c-4ea8-9b53-a6151a915d87","filename":"r2_22.jpg","status":"QUEUED"},{"id":"7009bc18-80a8-4388-b18b-d3368613d8fe","filename":"r2_23.jpg","status":"QUEUED"},{"id":"1ac4af21-d421-4d89-b1e0-e9651525c742","filename":"r2_24.jpg","status":"QUEUED"},{"id":"a633b422-a448-450
+### 2026-12-16T10:06:06Z [as staff2] POST /api/submit -F files=@r3_01.jpg;filename=r3_01.jpg -F files=@r3_02.jpg;filename=r3_02.jpg -F files=@r3_03.jpg;filename=r3_03.jpg -F files=@r3_04.jpg;filename=r3_04.jpg -F files=@r3_05.jpg;filename=r3_05.jpg -F files=@r3_06.jpg;filename=r3_06.jpg -F files=@r3_07.jpg;filename=r3_07.jpg -F files=@r3_08.jpg;filename=r3_08.jpg -F files=@r3_09.jpg;filename=r3_09.jpg -F files=@r3_10.jpg;filename=r3_10.jpg -F files=@r3_11.jpg;filename=r3_11.jpg -F files=@r3_12.jpg;filename=r3_12.jpg -F files=@r3_13.jpg;filename=r3_13.jpg -F files=@r3_14.jpg;filename=r3_14.jpg -F files=@r3_15.jpg;filename=r3_15.jpg -F files=@r3_16.jpg;filename=r3_16.jpg -F files=@r3_17.jpg;filename=r3_17.jpg -F files=@r3_18.jpg;filename=r3_18.jpg -F files=@r3_19.jpg;filename=r3_19.jpg -F files=@r3_20.jpg;filename=r3_20.jpg -F files=@r3_21.jpg;filename=r3_21.jpg -F files=@r3_22.jpg;filename=r3_22.jpg -F files=@r3_23.jpg;filename=r3_23.jpg -F files=@r3_24.jpg;filename=r3_24.jpg -F files=@r3_25.jpg;filename=r3_25.jpg -F files=@r3_26.jpg;filename=r3_26.jpg -F files=@r3_27.jpg;filename=r3_27.jpg -F files=@r3_28.jpg;filename=r3_28.jpg -F files=@r3_29.jpg;filename=r3_29.jpg -F files=@r3_30.jpg;filename=r3_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:06 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"f1e1347f-04a0-44d7-951a-5083622f2420","unit":"U2","urgent":false,"count":30,"items":[{"id":"0ed17e47-fdc4-41db-a1c7-c5d5345813c4","filename":"r3_01.jpg","status":"QUEUED"},{"id":"b982bfc0-fafb-4e9a-b4d4-e8038e378799","filename":"r3_02.jpg","status":"QUEUED"},{"id":"ef8caa38-30d5-4f76-9cb9-c54b3b6219e3","filename":"r3_03.jpg","status":"QUEUED"},{"id":"d015dc82-fc34-4163-9652-c586b8c474ef","filename":"r3_04.jpg","status":"QUEUED"},{"id":"ec8ded8a-59bf-46b0-86f6-92ace7ff5465","filename":"r3_05.jpg","status":"QUEUED"},{"id":"af5bdc12-0f13-4bb4-8f0f-c71885f13694","filename":"r3_06.jpg","status":"QUEUED"},{"id":"a5b1d7c8-e6a0-4b5a-b373-c91d284ff1e4","filename":"r3_07.jpg","status":"QUEUED"},{"id":"175c1ba9-dd35-4adf-b320-900be927c700","filename":"r3_08.jpg","status":"QUEUED"},{"id":"fb3bf824-4187-4fd8-9383-6dbcf5c118ea","filename":"r3_09.jpg","status":"QUEUED"},{"id":"c4b20b5f-1950-4f70-9a76-07424ff04f0d","filename":"r3_10.jpg","status":"QUEUED"},{"id":"e925be10-3384-4952-9a30-7abe9bb051cb","filename":"r3_11.jpg","status":"QUEUED"},{"id":"069ca302-0a20-4b65-b128-aebd47fa6f9f","filename":"r3_12.jpg","status":"QUEUED"},{"id":"c147de44-9a1c-4bac-93ab-165c0e93a3bb","filename":"r3_13.jpg","status":"QUEUED"},{"id":"d8f2728e-317a-4b62-866e-56d23b922640","filename":"r3_14.jpg","status":"QUEUED"},{"id":"a0553956-42d0-488a-b86b-b32e8f0660f0","filename":"r3_15.jpg","status":"QUEUED"},{"id":"4773e4fc-1f85-4c7f-9bf6-8f270b5a0f20","filename":"r3_16.jpg","status":"QUEUED"},{"id":"e8f7dc87-a0b4-4e86-807f-b3852d76439b","filename":"r3_17.jpg","status":"QUEUED"},{"id":"ffdf0ac8-9527-40e5-8003-e916498d1f17","filename":"r3_18.jpg","status":"QUEUED"},{"id":"43d07ca5-13ce-4da2-a6e2-123685469de1","filename":"r3_19.jpg","status":"QUEUED"},{"id":"84ed32bc-e4db-4dfa-8f70-5d5632f51e31","filename":"r3_20.jpg","status":"QUEUED"},{"id":"cfb94785-8ef9-403e-bc71-9a3fe6dfe756","filename":"r3_21.jpg","status":"QUEUED"},{"id":"29de780a-9bf5-4f81-b62b-cf4477fda6bf","filename":"r3_22.jpg","status":"QUEUED"},{"id":"9151e5c9-6da5-44ff-b0bd-62e5f4d8021f","filename":"r3_23.jpg","status":"QUEUED"},{"id":"3d6715a5-8e73-4796-85e1-c7dff71eefeb","filename":"r3_24.jpg","status":"QUEUED"},{"id":"188b924b-fe5e-466
+### 2026-12-16T10:06:06Z [as staff1] POST /api/submit -F files=@r4_01.jpg;filename=r4_01.jpg -F files=@r4_02.jpg;filename=r4_02.jpg -F files=@r4_03.jpg;filename=r4_03.jpg -F files=@r4_04.jpg;filename=r4_04.jpg -F files=@r4_05.jpg;filename=r4_05.jpg -F files=@r4_06.jpg;filename=r4_06.jpg -F files=@r4_07.jpg;filename=r4_07.jpg -F files=@r4_08.jpg;filename=r4_08.jpg -F files=@r4_09.jpg;filename=r4_09.jpg -F files=@r4_10.jpg;filename=r4_10.jpg -F files=@r4_11.jpg;filename=r4_11.jpg -F files=@r4_12.jpg;filename=r4_12.jpg -F files=@r4_13.jpg;filename=r4_13.jpg -F files=@r4_14.jpg;filename=r4_14.jpg -F files=@r4_15.jpg;filename=r4_15.jpg -F files=@r4_16.jpg;filename=r4_16.jpg -F files=@r4_17.jpg;filename=r4_17.jpg -F files=@r4_18.jpg;filename=r4_18.jpg -F files=@r4_19.jpg;filename=r4_19.jpg -F files=@r4_20.jpg;filename=r4_20.jpg -F files=@r4_21.jpg;filename=r4_21.jpg -F files=@r4_22.jpg;filename=r4_22.jpg -F files=@r4_23.jpg;filename=r4_23.jpg -F files=@r4_24.jpg;filename=r4_24.jpg -F files=@r4_25.jpg;filename=r4_25.jpg -F files=@r4_26.jpg;filename=r4_26.jpg -F files=@r4_27.jpg;filename=r4_27.jpg -F files=@r4_28.jpg;filename=r4_28.jpg -F files=@r4_29.jpg;filename=r4_29.jpg -F files=@r4_30.jpg;filename=r4_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:06 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"7453804e-ebb5-41f4-ac96-f805f90e4cbf","unit":"U1","urgent":false,"count":30,"items":[{"id":"2ca47ad3-a724-48f6-a53f-c967897951c9","filename":"r4_01.jpg","status":"QUEUED"},{"id":"711c1972-8fe0-4504-8225-4403521dff4c","filename":"r4_02.jpg","status":"QUEUED"},{"id":"cdd0535d-a2dd-4d94-88f8-2cabb4443bff","filename":"r4_03.jpg","status":"QUEUED"},{"id":"9837a786-fbde-4845-8e24-86727a4029a7","filename":"r4_04.jpg","status":"QUEUED"},{"id":"d0835eb5-aed7-4c70-b255-aa401d2b5fb0","filename":"r4_05.jpg","status":"QUEUED"},{"id":"96a9f105-362a-4a22-8459-44a33b97113c","filename":"r4_06.jpg","status":"QUEUED"},{"id":"bc412b1d-bc46-41de-93f4-1d8de0207157","filename":"r4_07.jpg","status":"QUEUED"},{"id":"246fafa9-48cc-45ce-8272-ef14ccdf21d7","filename":"r4_08.jpg","status":"QUEUED"},{"id":"63437f80-17f4-4500-b3b7-b829004abd68","filename":"r4_09.jpg","status":"QUEUED"},{"id":"3ce099aa-509d-4f5b-be67-a7d73b805f93","filename":"r4_10.jpg","status":"QUEUED"},{"id":"aa7ca8bc-93c8-4ae8-9747-0e0e4bd9a7f8","filename":"r4_11.jpg","status":"QUEUED"},{"id":"d9e68c41-d6de-488a-a97e-344343686cf6","filename":"r4_12.jpg","status":"QUEUED"},{"id":"622d3dfc-f246-4ea5-a1e9-3bc5a75df1f6","filename":"r4_13.jpg","status":"QUEUED"},{"id":"17bbdc6d-fe8e-4fe8-8c82-f7bc88eb9fe8","filename":"r4_14.jpg","status":"QUEUED"},{"id":"5ec74b29-e128-4a32-bca5-2b19b30a3c3e","filename":"r4_15.jpg","status":"QUEUED"},{"id":"9b78cd58-ff09-42f2-8e98-16c79e72699c","filename":"r4_16.jpg","status":"QUEUED"},{"id":"9beadc0d-f020-4fba-a22d-ae6de5190f02","filename":"r4_17.jpg","status":"QUEUED"},{"id":"0720cdb4-e5fb-41c9-aa3a-4af2a0dd19ae","filename":"r4_18.jpg","status":"QUEUED"},{"id":"44780f2d-4417-4cef-8e86-b2a03f256a65","filename":"r4_19.jpg","status":"QUEUED"},{"id":"80548ea6-4242-4462-bc2c-e07a9f99cd36","filename":"r4_20.jpg","status":"QUEUED"},{"id":"155c1efe-3706-41ba-af8f-ecd630e5f99e","filename":"r4_21.jpg","status":"QUEUED"},{"id":"356c08db-e793-4fa1-b0a3-ddea234c883b","filename":"r4_22.jpg","status":"QUEUED"},{"id":"28bc1ea2-bac3-4158-b230-c16edd68041e","filename":"r4_23.jpg","status":"QUEUED"},{"id":"81fe9616-7bf5-43cb-a93a-1efb4e67766d","filename":"r4_24.jpg","status":"QUEUED"},{"id":"68bcfdd5-afb4-45b
+### 2026-12-16T10:06:06Z [as staff2] POST /api/submit -F files=@r5_01.jpg;filename=r5_01.jpg -F files=@r5_02.jpg;filename=r5_02.jpg -F files=@r5_03.jpg;filename=r5_03.jpg -F files=@r5_04.jpg;filename=r5_04.jpg -F files=@r5_05.jpg;filename=r5_05.jpg -F files=@r5_06.jpg;filename=r5_06.jpg -F files=@r5_07.jpg;filename=r5_07.jpg -F files=@r5_08.jpg;filename=r5_08.jpg -F files=@r5_09.jpg;filename=r5_09.jpg -F files=@r5_10.jpg;filename=r5_10.jpg -F files=@r5_11.jpg;filename=r5_11.jpg -F files=@r5_12.jpg;filename=r5_12.jpg -F files=@r5_13.jpg;filename=r5_13.jpg -F files=@r5_14.jpg;filename=r5_14.jpg -F files=@r5_15.jpg;filename=r5_15.jpg -F files=@r5_16.jpg;filename=r5_16.jpg -F files=@r5_17.jpg;filename=r5_17.jpg -F files=@r5_18.jpg;filename=r5_18.jpg -F files=@r5_19.jpg;filename=r5_19.jpg -F files=@r5_20.jpg;filename=r5_20.jpg -F files=@r5_21.jpg;filename=r5_21.jpg -F files=@r5_22.jpg;filename=r5_22.jpg -F files=@r5_23.jpg;filename=r5_23.jpg -F files=@r5_24.jpg;filename=r5_24.jpg -F files=@r5_25.jpg;filename=r5_25.jpg -F files=@r5_26.jpg;filename=r5_26.jpg -F files=@r5_27.jpg;filename=r5_27.jpg -F files=@r5_28.jpg;filename=r5_28.jpg -F files=@r5_29.jpg;filename=r5_29.jpg -F files=@r5_30.jpg;filename=r5_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:06 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"d6a503d4-c08e-46cf-af74-0fe3ab6d4e24","unit":"U2","urgent":false,"count":30,"items":[{"id":"41dd4cec-d594-422e-a406-cb626d30c945","filename":"r5_01.jpg","status":"QUEUED"},{"id":"f1637328-60f2-4cdf-9384-bfafee628d30","filename":"r5_02.jpg","status":"QUEUED"},{"id":"f0f9ffda-725a-419f-b5b5-dde289f6695f","filename":"r5_03.jpg","status":"QUEUED"},{"id":"7abf3b43-118a-4685-9346-25bd7b56419f","filename":"r5_04.jpg","status":"QUEUED"},{"id":"a018d0ff-0adc-4043-ae65-a187456393c4","filename":"r5_05.jpg","status":"QUEUED"},{"id":"647049c0-68e2-4ac9-86ef-e3a0f2c4d43f","filename":"r5_06.jpg","status":"QUEUED"},{"id":"e89e0814-8970-401c-8950-7c5139130398","filename":"r5_07.jpg","status":"QUEUED"},{"id":"afc71ee4-afc4-433f-8b78-b01568e93b9e","filename":"r5_08.jpg","status":"QUEUED"},{"id":"d70f8e3e-d824-404f-b966-de3e99fcfa8d","filename":"r5_09.jpg","status":"QUEUED"},{"id":"f332d19e-4eda-4207-a82d-8ab33a2c1b0d","filename":"r5_10.jpg","status":"QUEUED"},{"id":"ac129ec1-5b9b-4008-af53-5a7a8f32cce7","filename":"r5_11.jpg","status":"QUEUED"},{"id":"ef7f5895-0a13-4d66-8395-a470ed0004a3","filename":"r5_12.jpg","status":"QUEUED"},{"id":"502f2bf3-9d19-4da6-98d3-3fdb9e5922cc","filename":"r5_13.jpg","status":"QUEUED"},{"id":"39ca9fae-5dc5-48a6-a47a-4d1e203524e1","filename":"r5_14.jpg","status":"QUEUED"},{"id":"ee8a405c-06b4-4fe6-b36e-236c7333dc79","filename":"r5_15.jpg","status":"QUEUED"},{"id":"b943893d-7827-44e5-bd55-34d1c5ff9513","filename":"r5_16.jpg","status":"QUEUED"},{"id":"c3b47ccc-e6c2-4bec-9e5d-ebecdedf9cf8","filename":"r5_17.jpg","status":"QUEUED"},{"id":"3f1bf4d7-4d4a-48a1-94fd-030b321fd5f3","filename":"r5_18.jpg","status":"QUEUED"},{"id":"a0a754a9-db62-4087-9a3e-6bed3c1a3843","filename":"r5_19.jpg","status":"QUEUED"},{"id":"5d65a305-aa70-4cb9-bb97-9c22b13931ed","filename":"r5_20.jpg","status":"QUEUED"},{"id":"3a5ed458-232e-42f2-b2e8-f1ba923dc127","filename":"r5_21.jpg","status":"QUEUED"},{"id":"a98ae807-8f1b-47f1-b51f-ec5cf128198d","filename":"r5_22.jpg","status":"QUEUED"},{"id":"368d881e-c661-49c6-b3a9-306d79c5972b","filename":"r5_23.jpg","status":"QUEUED"},{"id":"4199f53e-d58a-4c58-be68-01c6e85bfad8","filename":"r5_24.jpg","status":"QUEUED"},{"id":"6fc55286-6e5b-4c2
+### 2026-12-16T10:06:07Z [as staff1] POST /api/submit -F files=@r6_01.jpg;filename=r6_01.jpg -F files=@r6_02.jpg;filename=r6_02.jpg -F files=@r6_03.jpg;filename=r6_03.jpg -F files=@r6_04.jpg;filename=r6_04.jpg -F files=@r6_05.jpg;filename=r6_05.jpg -F files=@r6_06.jpg;filename=r6_06.jpg -F files=@r6_07.jpg;filename=r6_07.jpg -F files=@r6_08.jpg;filename=r6_08.jpg -F files=@r6_09.jpg;filename=r6_09.jpg -F files=@r6_10.jpg;filename=r6_10.jpg -F files=@r6_11.jpg;filename=r6_11.jpg -F files=@r6_12.jpg;filename=r6_12.jpg -F files=@r6_13.jpg;filename=r6_13.jpg -F files=@r6_14.jpg;filename=r6_14.jpg -F files=@r6_15.jpg;filename=r6_15.jpg -F files=@r6_16.jpg;filename=r6_16.jpg -F files=@r6_17.jpg;filename=r6_17.jpg -F files=@r6_18.jpg;filename=r6_18.jpg -F files=@r6_19.jpg;filename=r6_19.jpg -F files=@r6_20.jpg;filename=r6_20.jpg -F files=@r6_21.jpg;filename=r6_21.jpg -F files=@r6_22.jpg;filename=r6_22.jpg -F files=@r6_23.jpg;filename=r6_23.jpg -F files=@r6_24.jpg;filename=r6_24.jpg -F files=@r6_25.jpg;filename=r6_25.jpg -F files=@r6_26.jpg;filename=r6_26.jpg -F files=@r6_27.jpg;filename=r6_27.jpg -F files=@r6_28.jpg;filename=r6_28.jpg -F files=@r6_29.jpg;filename=r6_29.jpg -F files=@r6_30.jpg;filename=r6_30.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:07 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"2ff1d4d7-ee24-4893-982e-e58ef3179cb7","unit":"U1","urgent":false,"count":30,"items":[{"id":"de9441c3-f8c6-418c-b3d3-b84013020e07","filename":"r6_01.jpg","status":"QUEUED"},{"id":"4c2ce452-1413-4ee7-9682-3edf957f29c1","filename":"r6_02.jpg","status":"QUEUED"},{"id":"87d99a40-d011-4942-9e35-8a89fde4e196","filename":"r6_03.jpg","status":"QUEUED"},{"id":"4ed95ed4-2638-4ff0-9566-e3c2049903d3","filename":"r6_04.jpg","status":"QUEUED"},{"id":"b34b2a0d-825e-478f-924b-cae91dc2f248","filename":"r6_05.jpg","status":"QUEUED"},{"id":"3d81eae0-7a9a-4834-873a-f8e6a09187a9","filename":"r6_06.jpg","status":"QUEUED"},{"id":"8f4c7ede-24e4-4e7f-ad20-91fbc124fa81","filename":"r6_07.jpg","status":"QUEUED"},{"id":"04e8b019-4eac-44eb-adf0-821e7f5a5ed8","filename":"r6_08.jpg","status":"QUEUED"},{"id":"55a3cbc1-10e0-4eaf-838c-9af9c4f33d09","filename":"r6_09.jpg","status":"QUEUED"},{"id":"04d9c4bb-26dc-4c1c-bd93-e54fb180b768","filename":"r6_10.jpg","status":"QUEUED"},{"id":"370448ac-4f22-46ee-92f0-33dcca4f4802","filename":"r6_11.jpg","status":"QUEUED"},{"id":"3fa9059a-2405-4c2b-90fc-edfa2f1013ea","filename":"r6_12.jpg","status":"QUEUED"},{"id":"49e61c24-9e40-4c11-bdbb-b9a3fea52372","filename":"r6_13.jpg","status":"QUEUED"},{"id":"02755986-0be6-4db9-9b97-f8868a2ee6cd","filename":"r6_14.jpg","status":"QUEUED"},{"id":"5e52f69b-8c8a-4082-b3ff-e9490e4d8584","filename":"r6_15.jpg","status":"QUEUED"},{"id":"eab67aff-ec68-4971-90ef-78ca0da14e09","filename":"r6_16.jpg","status":"QUEUED"},{"id":"fe293a3a-df90-487f-abb5-2c7c6a83852f","filename":"r6_17.jpg","status":"QUEUED"},{"id":"d2bfed50-840c-498e-927e-5aafb5e968e5","filename":"r6_18.jpg","status":"QUEUED"},{"id":"4d60a426-2fc5-47d2-9bb6-4def9878857b","filename":"r6_19.jpg","status":"QUEUED"},{"id":"25ec25a1-a5da-473c-a46a-0ed28b3c87ea","filename":"r6_20.jpg","status":"QUEUED"},{"id":"9b6364a8-4091-4161-aacf-928ceec8edf3","filename":"r6_21.jpg","status":"QUEUED"},{"id":"d33b4237-22a5-42be-91d2-6e6b81ce23fb","filename":"r6_22.jpg","status":"QUEUED"},{"id":"48d1e7c3-2d45-4083-90de-2cf8464801ca","filename":"r6_23.jpg","status":"QUEUED"},{"id":"5006fd2c-d621-481c-96e5-8429a15213c2","filename":"r6_24.jpg","status":"QUEUED"},{"id":"da4a7fe2-4ab7-481
+### 2026-12-16T10:06:07Z [as staff1] POST /api/submit -F files=@r7_01.jpg;filename=r7_01.jpg -F files=@r7_02.jpg;filename=r7_02.jpg -F files=@r7_03.jpg;filename=r7_03.jpg -F files=@r7_04.jpg;filename=r7_04.jpg -F files=@r7_05.jpg;filename=r7_05.jpg -F files=@r7_06.jpg;filename=r7_06.jpg -F files=@r7_07.jpg;filename=r7_07.jpg -F files=@r7_08.jpg;filename=r7_08.jpg -F files=@r7_09.jpg;filename=r7_09.jpg -F files=@r7_10.jpg;filename=r7_10.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:07 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"e189a2e7-58ce-4af5-8bac-539725f868ee","unit":"U1","urgent":false,"count":10,"items":[{"id":"ad6ae8f1-658f-427f-96ea-06789ce1d5cf","filename":"r7_01.jpg","status":"QUEUED"},{"id":"e5b69192-9eb0-4d10-858c-301112e3526f","filename":"r7_02.jpg","status":"QUEUED"},{"id":"e555be1b-a29b-40e6-9fa4-4b78174a96d5","filename":"r7_03.jpg","status":"QUEUED"},{"id":"cca48a6c-5e15-4543-8e0b-283555648964","filename":"r7_04.jpg","status":"QUEUED"},{"id":"c534ddd1-2dd3-487b-811f-53e64012e33f","filename":"r7_05.jpg","status":"QUEUED"},{"id":"6658c88c-1c4b-414e-824e-992a3c2665da","filename":"r7_06.jpg","status":"QUEUED"},{"id":"f3ea8ab1-cfbf-420f-a04e-b242525bae27","filename":"r7_07.jpg","status":"QUEUED"},{"id":"40911fa5-bd49-4fa8-9aae-be5f2168fb93","filename":"r7_08.jpg","status":"QUEUED"},{"id":"712dade0-2200-4c3d-b538-0cd71e903651","filename":"r7_09.jpg","status":"QUEUED"},{"id":"2691fd6f-2bfd-41ac-942f-cd4cc7b86432","filename":"r7_10.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:06:07Z [as admin1] GET /api/telemetry 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:07 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"pending":190,"paused":true,"upstreams":[]}
+
+### 2026-12-16T10:06:08Z [as admin1] GET /api/telemetry 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:08 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"pending":200,"paused":true,"upstreams":[]}
+
+### 2026-12-16T10:06:20Z test-api resume -> {"paused":false}
+### 2026-12-16T10:06:22Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:22 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":200,"items":[{"id":"f5538e8c-26d9-4c21-b531-aefe88c6dc14","batch_id":"b422c33d-2167-4fa3-a015-06a1a26e7ebe","unit":"U1","filename":"cc6.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.112Z","finished_at":null,"overrides":[]},{"id":"06d0b2a6-a20e-4417-ac1a-c3f864ca908d","batch_id":"a06a502c-6a64-4ed7-b514-fe83d858b0b8","unit":"U2","filename":"cc13.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.110Z","finished_at":null,"overrides":[]},{"id":"c66a009c-06bb-44d0-8cd2-4744559dd883","batch_id":"3a2df36e-2122-4819-9c0b-a9e4de6cf5ed","unit":"U1","filename":"cc10.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.105Z","finished_at":null,"overrides":[]},{"id":"1cfcc97c-b0ca-424a-ac1a-4c9639b8e671","batch_id":"5618d94d-44ca-42ba-8596-f510b95ebd1d","unit":"U2","filename":"cc15.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.098Z","finished_at":null,"overrides":[]},{"id":"2b6b009e-6d06-406e-a362-38976cd0df6f","batch_id":"959c23a7-b370-463b-ae3c-cd8fae2091a5","unit":"U1","filename":"cc2.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.089Z","finished_at":null,"overrides":[]},{"id":"055d1743-64de-4a66-b22b-641937d96799","batch_id":"44be6562-a9f9-4ae6-8eae-c41277795327","unit":"U2","filename":"cc3.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstre
+### 2026-12-16T10:06:22Z cnt -> 200 {'QUEUED': 169, 'PROCESSING': 4, 'OK': 27}
+### 2026-12-16T10:06:26Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:26 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":200,"items":[{"id":"f5538e8c-26d9-4c21-b531-aefe88c6dc14","batch_id":"b422c33d-2167-4fa3-a015-06a1a26e7ebe","unit":"U1","filename":"cc6.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.112Z","finished_at":null,"overrides":[]},{"id":"06d0b2a6-a20e-4417-ac1a-c3f864ca908d","batch_id":"a06a502c-6a64-4ed7-b514-fe83d858b0b8","unit":"U2","filename":"cc13.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.110Z","finished_at":null,"overrides":[]},{"id":"c66a009c-06bb-44d0-8cd2-4744559dd883","batch_id":"3a2df36e-2122-4819-9c0b-a9e4de6cf5ed","unit":"U1","filename":"cc10.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.105Z","finished_at":null,"overrides":[]},{"id":"1cfcc97c-b0ca-424a-ac1a-4c9639b8e671","batch_id":"5618d94d-44ca-42ba-8596-f510b95ebd1d","unit":"U2","filename":"cc15.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.098Z","finished_at":null,"overrides":[]},{"id":"2b6b009e-6d06-406e-a362-38976cd0df6f","batch_id":"959c23a7-b370-463b-ae3c-cd8fae2091a5","unit":"U1","filename":"cc2.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstream":null,"request_id":null,"last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.089Z","finished_at":null,"overrides":[]},{"id":"055d1743-64de-4a66-b22b-641937d96799","batch_id":"44be6562-a9f9-4ae6-8eae-c41277795327","unit":"U2","filename":"cc3.jpg","urgent":false,"status":"QUEUED","original_status":null,"seq":null,"attempts":0,"p":0,"nh":0,"nm":0,"nv":0,"upstre
+### 2026-12-16T10:06:26Z cnt -> 200 {'QUEUED': 158, 'OK': 42}
+### 2026-12-16T10:06:41Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:41 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":200,"items":[{"id":"f5538e8c-26d9-4c21-b531-aefe88c6dc14","batch_id":"b422c33d-2167-4fa3-a015-06a1a26e7ebe","unit":"U1","filename":"cc6.jpg","urgent":false,"status":"OK","original_status":"OK","seq":200,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"4b0eaeb4932469d9028f041397bfbe11","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.112Z","finished_at":"2026-12-16T10:06:36.775Z","overrides":[]},{"id":"06d0b2a6-a20e-4417-ac1a-c3f864ca908d","batch_id":"a06a502c-6a64-4ed7-b514-fe83d858b0b8","unit":"U2","filename":"cc13.jpg","urgent":false,"status":"OK","original_status":"OK","seq":199,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"ac44a6f8c9c39928bd1df899c9c8f54a","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.110Z","finished_at":"2026-12-16T10:06:36.758Z","overrides":[]},{"id":"c66a009c-06bb-44d0-8cd2-4744559dd883","batch_id":"3a2df36e-2122-4819-9c0b-a9e4de6cf5ed","unit":"U1","filename":"cc10.jpg","urgent":false,"status":"OK","original_status":"OK","seq":198,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"7938f2b4c4ee9ff29bae068a64dd5be6","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.105Z","finished_at":"2026-12-16T10:06:36.712Z","overrides":[]},{"id":"1cfcc97c-b0ca-424a-ac1a-4c9639b8e671","batch_id":"5618d94d-44ca-42ba-8596-f510b95ebd1d","unit":"U2","filename":"cc15.jpg","urgent":false,"status":"OK","original_status":"OK","seq":197,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"594dc61def3478efb063b40305db23bf","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.098Z","finished_at":"2026-12-16T10:06:36.672Z","overrides":[]},{"id":"2b6b009e-6d06-406e-a362-38976cd0df6f","batch_id":"959c23a7-b370-463b-ae3c-cd8fae2091a5","unit":"U1","filename":"cc2.jpg","urgent":false,"status":"OK","original_status":"OK","seq":196,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"6d390408be51e0e6e205997535c15b4a","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.089Z"
+### 2026-12-16T10:06:41Z cnt -> 200 {'OK': 200}
+### 2026-12-16T10:06:42Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:42 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":200,"items":[{"id":"f5538e8c-26d9-4c21-b531-aefe88c6dc14","batch_id":"b422c33d-2167-4fa3-a015-06a1a26e7ebe","unit":"U1","filename":"cc6.jpg","urgent":false,"status":"OK","original_status":"OK","seq":200,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"4b0eaeb4932469d9028f041397bfbe11","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.112Z","finished_at":"2026-12-16T10:06:36.775Z","overrides":[]},{"id":"06d0b2a6-a20e-4417-ac1a-c3f864ca908d","batch_id":"a06a502c-6a64-4ed7-b514-fe83d858b0b8","unit":"U2","filename":"cc13.jpg","urgent":false,"status":"OK","original_status":"OK","seq":199,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"ac44a6f8c9c39928bd1df899c9c8f54a","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.110Z","finished_at":"2026-12-16T10:06:36.758Z","overrides":[]},{"id":"c66a009c-06bb-44d0-8cd2-4744559dd883","batch_id":"3a2df36e-2122-4819-9c0b-a9e4de6cf5ed","unit":"U1","filename":"cc10.jpg","urgent":false,"status":"OK","original_status":"OK","seq":198,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"7938f2b4c4ee9ff29bae068a64dd5be6","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.105Z","finished_at":"2026-12-16T10:06:36.712Z","overrides":[]},{"id":"1cfcc97c-b0ca-424a-ac1a-4c9639b8e671","batch_id":"5618d94d-44ca-42ba-8596-f510b95ebd1d","unit":"U2","filename":"cc15.jpg","urgent":false,"status":"OK","original_status":"OK","seq":197,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"594dc61def3478efb063b40305db23bf","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.098Z","finished_at":"2026-12-16T10:06:36.672Z","overrides":[]},{"id":"2b6b009e-6d06-406e-a362-38976cd0df6f","batch_id":"959c23a7-b370-463b-ae3c-cd8fae2091a5","unit":"U1","filename":"cc2.jpg","urgent":false,"status":"OK","original_status":"OK","seq":196,"attempts":1,"p":3,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.4:8201","request_id":"6d390408be51e0e6e205997535c15b4a","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:06:08.089Z"
+### 2026-12-16T10:06:56Z test-api reset -> {"ok":true}
+### 2026-12-16T10:06:57Z [as staff1] POST /api/submit -F files=@pre1.jpg;filename=pre1.jpg -F files=@pre2.jpg;filename=pre2.jpg -F files=@pre3.jpg;filename=pre3.jpg -F files=@pre4.jpg;filename=pre4.jpg -F files=@pre5.jpg;filename=pre5.jpg -F files=@pre6.jpg;filename=pre6.jpg -F urgent=false
+HTTP/1.1 201 Created
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:06:57 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"ok":true,"batch_id":"64314610-2b34-4443-ab93-9210fe53d96e","unit":"U1","urgent":false,"count":6,"items":[{"id":"466c5a17-41bd-4531-b7d7-4e603ad938dd","filename":"pre1.jpg","status":"QUEUED"},{"id":"6511c46e-d532-424a-96bc-5315a7d70bfc","filename":"pre2.jpg","status":"QUEUED"},{"id":"6d5e4d4e-8506-4a49-bdab-ba04ef9abbea","filename":"pre3.jpg","status":"QUEUED"},{"id":"23f07136-7f42-4a63-8adc-831d46d593ec","filename":"pre4.jpg","status":"QUEUED"},{"id":"c65d4b38-872c-45b8-a1ca-9dcf835ade65","filename":"pre5.jpg","status":"QUEUED"},{"id":"a86e26d8-f9a8-482d-aabd-d28a49bd86f2","filename":"pre6.jpg","status":"QUEUED"}]}
+
+### 2026-12-16T10:07:21Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:07:23Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r57
+- [Snapshot](.playwright-cli/page-2026-12-16T10-07-25-493Z.yml)
+
+### 2026-12-16T10:07:25Z $ playwright-cli fill [data-testid=login-username] staff1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('staff1');
+```
+
+### 2026-12-16T10:07:26Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:07:28Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r58
+- [Snapshot](.playwright-cli/page-2026-12-16T10-07-31-715Z.yml)
+
+### 2026-12-16T10:07:32Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/submit | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:07:34Z $ playwright-cli goto http://127.0.0.1:3430/submit
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/submit');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r59
+- [Snapshot](.playwright-cli/page-2026-12-16T10-07-35-389Z.yml)
+
+### 2026-12-16T10:07:35Z $ playwright-cli click [data-testid=submit-files]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-files]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+### Modal state
+- [File chooser]: can be handled by upload
+### Snapshot
+- [Snapshot](.playwright-cli/page-2026-12-16T10-07-36-871Z.yml)
+
+### 2026-12-16T10:07:36Z $ playwright-cli upload /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo01.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo02.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo03.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo04.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo05.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo06.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo07.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo08.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo09.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo10.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo11.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo12.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo13.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo14.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo15.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo16.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo17.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo18.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo19.jpg /workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo20.jpg
+### Ran Playwright code
+```js
+await fileChooser.setFiles(["/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo01.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo02.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo03.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo04.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo05.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo06.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo07.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo08.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo09.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo10.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo11.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo12.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo13.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo14.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo15.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo16.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo17.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo18.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo19.jpg","/workspace/plans/sitegate/explore/files/p5_nh0_nm0_nv0_fo20.jpg"])
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r60
+- [Snapshot](.playwright-cli/page-2026-12-16T10-07-38-805Z.yml)
+### Snapshot changes since r59
+```diff
+- - generic [active] [ref=f27e1]:
++ - generic [ref=f27e1]:
+    - main [ref=f27e13]:
+      - generic [ref=f27e15]:
+        - generic [ref=f27e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f27e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f27e17]
+```
+
+### 2026-12-16T10:07:38Z $ playwright-cli click [data-testid=submit-send]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=submit-send]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/submit
+- Page Title: SiteGate
+### Snapshot r61
+- [Snapshot](.playwright-cli/page-2026-12-16T10-07-41-010Z.yml)
+### Snapshot changes since r60
+```diff
+- - generic [ref=f27e1]:
++ - generic [active] [ref=f27e1]:
+    - main [ref=f27e13]:
+      - generic [ref=f27e15]:
+        - generic [ref=f27e16]:
+-         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [active] [ref=f27e17]
++         - button "รูปหน้าประตูไซต์ (JPEG/PNG · ชุดละ 1–30 รูป · รูปละไม่เกิน 5 MB)" [ref=f27e17]
+        ...
++       - status [ref=f27e24]:
++         - text: ส่งแล้ว 20 รูป · ดูสถานะที่หน้า ผล
++         - link "ไปหน้าผล" [ref=f27e25] [cursor=pointer]:
++           - /url: /results
+```
+
+### 2026-12-16T10:07:42Z $ playwright-cli eval () => [...document.querySelectorAll('[data-testid=submit-error],[data-testid=submit-ok]')].map(e=>e.dataset.testid+': '+e.innerText).join(' | ')
+### Result
+"submit-ok: ส่งแล้ว 20 รูป · ดูสถานะที่หน้า ผล ไปหน้าผล"
+### Ran Playwright code
+```js
+await page.evaluate('() => [...document.querySelectorAll(\'[data-testid=submit-error],[data-testid=submit-ok]\')].map(e=>e.dataset.testid+\': \'+e.innerText).join(\' | \')');
+```
+
+### 2026-12-16T10:07:44Z $ playwright-cli requests
+### Result
+234. [POST] http://127.0.0.1:3430/api/submit => [201] Created
+Note: 7 static requests not shown, run with --static option to see them.
+
+### 2026-12-16T10:07:55Z [as reviewer1] GET /api/results 
+HTTP/1.1 200 OK
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Wed, 16 Dec 2026 10:07:55 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"unit":"ALL","count":26,"items":[{"id":"97195e99-ae1e-4be5-ab99-b88fc50b1fbd","batch_id":"3bbbdfb8-ce1a-44e3-bf24-6ec2524baa28","unit":"U1","filename":"p5_nh0_nm0_nv0_fo20.jpg","urgent":false,"status":"OK","original_status":"OK","seq":26,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"16694f24cf0f057b1250cefefec8d7c4","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:07:40.015Z","finished_at":"2026-12-16T10:07:42.329Z","overrides":[]},{"id":"f7d97823-4f4e-4ac5-9fd6-be46c6df83f4","batch_id":"3bbbdfb8-ce1a-44e3-bf24-6ec2524baa28","unit":"U1","filename":"p5_nh0_nm0_nv0_fo19.jpg","urgent":false,"status":"OK","original_status":"OK","seq":25,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"702a4b32755dbb1b8fd49be864a98637","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:07:40.015Z","finished_at":"2026-12-16T10:07:42.304Z","overrides":[]},{"id":"fa0971a7-3cdd-41d5-a105-ca546c583055","batch_id":"3bbbdfb8-ce1a-44e3-bf24-6ec2524baa28","unit":"U1","filename":"p5_nh0_nm0_nv0_fo18.jpg","urgent":false,"status":"OK","original_status":"OK","seq":24,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"c5a1617b392988461275a75c77612651","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:07:40.015Z","finished_at":"2026-12-16T10:07:42.095Z","overrides":[]},{"id":"fb7b6f02-b81f-4d7d-ace4-dd1dcaee93cb","batch_id":"3bbbdfb8-ce1a-44e3-bf24-6ec2524baa28","unit":"U1","filename":"p5_nh0_nm0_nv0_fo17.jpg","urgent":false,"status":"OK","original_status":"OK","seq":23,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"fda7379c07eeca024418e9f91be5c380","last_error":null,"submit_date":"2026-12-16","created_at":"2026-12-16T10:07:40.015Z","finished_at":"2026-12-16T10:07:42.070Z","overrides":[]},{"id":"6cc18c78-5732-427d-b3d5-70a76e01e8ed","batch_id":"3bbbdfb8-ce1a-44e3-bf24-6ec2524baa28","unit":"U1","filename":"p5_nh0_nm0_nv0_fo16.jpg","urgent":false,"status":"OK","original_status":"OK","seq":22,"attempts":1,"p":5,"nh":0,"nm":0,"nv":0,"upstream":"172.19.0.2:8101","request_id":"b1909147def0d51d2927e365b8627151","last_error":
+### 2026-12-16T10:07:55Z $ playwright-cli cookie-clear
+### Ran Playwright code
+```js
+await page.context().clearCookies();
+```
+
+### 2026-12-16T10:07:56Z $ playwright-cli goto http://127.0.0.1:3430/login
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/login');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/login
+- Page Title: SiteGate
+### Snapshot r62
+- [Snapshot](.playwright-cli/page-2026-12-16T10-07-58-798Z.yml)
+
+### 2026-12-16T10:07:58Z $ playwright-cli fill [data-testid=login-username] admin1
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-username]').fill('admin1');
+```
+
+### 2026-12-16T10:08:00Z $ playwright-cli fill [data-testid=login-password] <seed-password>
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-password]').fill('<seed-password>');
+```
+
+### 2026-12-16T10:08:01Z $ playwright-cli click [data-testid=login-submit]
+### Ran Playwright code
+```js
+await page.locator('[data-testid=login-submit]').click();
+```
+### Page
+- Page URL: http://127.0.0.1:3430/telemetry
+- Page Title: SiteGate
+### Snapshot r63
+- [Snapshot](.playwright-cli/page-2026-12-16T10-08-03-947Z.yml)
+
+### 2026-12-16T10:08:05Z $ playwright-cli eval () => location.pathname + ' | ' + (document.querySelector('[data-testid=login-error]')?.innerText||'')
+### Result
+"/telemetry | "
+### Ran Playwright code
+```js
+await page.evaluate('() => location.pathname + \' | \' + (document.querySelector(\'[data-testid=login-error]\')?.innerText||\'\')');
+```
+
+### 2026-12-16T10:08:07Z $ playwright-cli goto http://127.0.0.1:3430/telemetry
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3430/telemetry');
+```
+### Page
+- Page URL: http://127.0.0.1:3430/telemetry
+- Page Title: SiteGate
+### Snapshot r64
+- [Snapshot](.playwright-cli/page-2026-12-16T10-08-08-772Z.yml)
+
+### 2026-12-16T10:08:08Z $ playwright-cli eval () => [...document.querySelectorAll("[data-testid=upstream-row]")].map(r=>r.dataset.upstream+" "+r.dataset.state+" "+r.dataset.count).join(" ; ")
+### Result
+"172.19.0.2:8101 up 23 ; 172.19.0.4:8201 down 3"
+### Ran Playwright code
+```js
+await page.evaluate('() => [...document.querySelectorAll("[data-testid=upstream-row]")].map(r=>r.dataset.upstream+" "+r.dataset.state+" "+r.dataset.count).join(" ; ")');
+```
+
+### 2026-12-16T10:08:10Z $ playwright-cli screenshot --filename=CH-3/03-telemetry-mock1-stopped.png
+### Result
+- [Screenshot of viewport](CH-3/03-telemetry-mock1-stopped.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as CH-3/03-telemetry-mock1-stopped.png
+await page.screenshot({
+  path: 'CH-3/03-telemetry-mock1-stopped.png',
+  scale: 'css',
+  type: 'png'
+});
+```
+

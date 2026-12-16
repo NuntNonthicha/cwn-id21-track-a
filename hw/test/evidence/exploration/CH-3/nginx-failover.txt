@@ -1,0 +1,11 @@
+stopped mock-ai-1 10:07:11
+fo items 20 {'OK': 20} attempts {1: 20} upstream {'172.19.0.2:8101': 18, '172.19.0.4:8201, 172.19.0.2:8101': 2}
+     18 172.19.0.2:8101|200
+      2 172.19.0.4:8201, 172.19.0.2:8101|200
+"172.19.0.2:8101 up 23 ; 172.19.0.4:8201 down 3"
+ Container app-mock-ai-1-1 Started 
+app-db-1 Up 2 hours (healthy)
+app-mock-ai-0-1 Up 24 minutes
+app-mock-ai-1-1 Up 2 seconds
+app-nginx-1 Up About an hour
+app-web-1 Up About a minute

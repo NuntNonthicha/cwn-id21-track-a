@@ -36,6 +36,7 @@ test('TC-SEC-1 NGINX ตรวจ API key และแนบ header ทุกค
   const mp = { file: { name: 'p5_nh1_nm0_nv0.jpg', mimeType: 'image/jpeg', buffer: fs.readFileSync(file) } };
   const call = (auth?: string) => request.post(`${NGINX}/v1/detect`, { multipart: mp, headers: auth ? { Authorization: auth } : {} });
   const a = await call(), b = await call('Bearer wrong-key'), c = await call('Bearer hw-mock-api-key');
+  const d = await call('bearer hw-mock-api-key'), e = await call('Bearer HW-MOCK-API-KEY'); // case differs = wrong key
   const h = await request.get(`${NGINX}/lb/health`);
   const cj = await c.json().catch(() => null);
   expect.soft(a.status(), '(ก) no Authorization').toBe(401);
@@ -45,6 +46,9 @@ test('TC-SEC-1 NGINX ตรวจ API key และแนบ header ทุกค
   // DESIGN §5.5: NGINX itself returns 401 (map $auth_ok) -> no upstream was contacted, so X-Upstream is empty
   expect.soft(a.headers()['x-upstream'] ?? '', '(ก) rejected by NGINX (no X-Upstream)').toBe('');
   expect.soft(b.headers()['x-upstream'] ?? '', '(ข) rejected by NGINX (no X-Upstream)').toBe('');
+  for (const [k, r] of [['(ง) bearer lower-case', d], ['(จ) key upper-case', e]] as const) {
+    expect.soft([r.status(), r.headers()['x-upstream'] ?? ''], `${k} -> 401 from NGINX`).toEqual([401, '']);
+  }
   expect.soft(c.status(), '(ค) right key').toBe(200);
   expect.soft(cj?.answer, '(ค) answer').toEqual({ P: 5, NH: 1, NM: 0, NV: 0 });
   expect.soft(c.headers()['x-request-id'] ?? '', '(ค) X-Request-Id').toMatch(/^[0-9a-f]{32}$/);
@@ -55,6 +59,8 @@ test('TC-SEC-1 NGINX ตรวจ API key และแนบ header ทุกค
     ['(ก) no Authorization', fmt(a)],
     ['(ข) Bearer wrong-key', fmt(b)],
     ['(ค) Bearer hw-mock-api-key', `${fmt(c)}\nanswer=${JSON.stringify(cj?.answer)}`],
+    ['(ง) bearer hw-mock-api-key', fmt(d)],
+    ['(จ) Bearer HW-MOCK-API-KEY', fmt(e)],
     ['GET /lb/health', `${h.status()} ${await h.text()}`],
   ]);
 });

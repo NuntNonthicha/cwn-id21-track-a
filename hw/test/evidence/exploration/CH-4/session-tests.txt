@@ -1,0 +1,59 @@
+staff1 /api/results -> U1 3 ['U1']
+staff1 /api/results?unit=U2 -> U1 3 ['U1']
+staff1 /api/results?unit=ALL -> U1 3 ['U1']
+staff1 /api/results?unit_code=U2 -> U1 3 ['U1']
+staff1 GET /api/items/U2/override -> HTTP/1.1 405 Method Not Allowed
+staff2 override own-unit item -> HTTP/1.1 403 Forbidden
+== cookie attributes (value redacted)
+set-cookie: sg_session=<redacted>; Path=/; HttpOnly; SameSite=Lax; Max-Age=43200
+login wrong pw [staff1] -> {"error":"ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"} 401
+login sqli [staff1' OR 1=1--] -> {"error":"ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"} 401
+login upper [STAFF1] -> {"error":"ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"} 401
+login space [staff1 ] -> {"ok":true,"user":{"username":"staff1","role":"staff","unit":"U1"},"redirect":"/submit"} 200
+login empty [] -> {"error":"ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"} 401
+== logout then reuse cookie
+HTTP/1.1 200 OK
+old cookie GET /api/results -> HTTP/1.1 200 OK
+fake cookie (name sid) -> HTTP/1.1 401 Unauthorized
+test reset key=[] -> {"error":"X-Test-Key ไม่ถูกต้อง"} 403
+test reset key=[wrong] -> {"error":"X-Test-Key ไม่ถูกต้อง"} 403
+test dispatcher with reviewer1 cookie, no key -> {"error":"X-Test-Key ไม่ถูกต้อง"} 
+dispatcher body paused="yes" with key -> {"error":"body ต้องเป็น {\"paused\": true} หรือ {\"paused\": false}"} 400
+== retest logout revocation (fresh jar)
+login 200
+{"user":{"username":"staff1","role":"staff","unit":"U1"},"home":"/submit"} me-before 200
+HTTP/1.1 200 OK
+set-cookie: sg_session=<redacted>; Path=/; HttpOnly; SameSite=Lax; Max-Age=0
+{"ok":true}
+
+{"user":{"username":"staff1","role":"staff","unit":"U1"},"home":"/submit"} me-after-logout(old cookie) 200
+results-after-logout(old cookie) 200
+submit-after-logout(old cookie) 201
+fake sg_session=deadbeef -> 401
+== sessions table rows (staff1) around logout
+before login: 
+after login: 
+after logout: 
+old cookie /api/auth/me after logout: 200
+== public tables in db (DESIGN ER lists SESSIONS/USERS/UPSTREAM_STATS):
+accounts batches detections dispatcher_state items overrides telemetry units
+UI login wrong pw -> "/login | ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"
+logout then back -> "/submit rows=0"
+after reload -> "/submit rows=0"
+== two tabs
+tab1 submit after tab2 became reviewer1 -> "submit-error: ไม่มีสิทธิ์ header=SiteGate ส่งงาน ผล staff1 · ผู้ส่งงาน · U1 ออกจากระบบ"
+531. [POST] http://127.0.0.1:3430/api/submit => [403] Forbidden
+== logout/back retest
+on results: "/results rows=4 user="
+after logout click: "/results rows=4 user="
+after back: "/submit rows=0 user=SiteGate ส่งงาน ผล staff1 · ผู้ส่งงาน · U1 ออกจากระบบ"
+after reload: "/submit rows=0 user=SiteGate ส่งงาน ผล staff1 · ผู้ส่งงาน · U1 ออกจากระบบ"
+cookie names now: sg_session
+after logout click: "/results rows=4"
+after back: "/submit rows=0"
+after reload: "/submit rows=0"
+== logout from /submit (no logout button on /results), then back
+after logout: "/login rows=0"
+after back: "/login rows=0"
+after back x2 (/results): "/login rows=0"
+after reload: "/login rows=0"
