@@ -173,7 +173,7 @@
 - **อ้างอิง:** FR-04 · FR-12 · G5 · US-07 · V10
 - **เงื่อนไขก่อน:** `AI_MODE=mock` · S-RESET · S-LOGIN(`staff1`)
 - **ขั้นตอน:** S-SUBMIT(`p5_nh0_nm0_nv0_ok.jpg` · `p5_nh1_nm0_nv0_fail2.jpg` · `p5_nh0_nm0_nv0_poison.jpg`) → S-WAIT(3)
-- **ผลที่คาด:** `ok` → `OK` · `data-attempts="1"` · `fail2` → `ALERT` (ผลตามชื่อ) · `data-attempts="3"` · `poison` → `data-status="ERROR"` · `data-original-status="ERROR"` · `data-attempts="3"` · แถวที่สำเร็จมี `data-request-id` ตรง `^[0-9a-f]{32}$` และ `data-upstream` ลงท้าย `:8101` หรือ `:8201`
+- **ผลที่คาด:** `ok` → `OK` · `data-attempts="1"` · `fail2` → `ALERT` (ผลตามชื่อ) · `data-attempts="3"` · `poison` → `data-status="ERROR"` · `data-original-status="ERROR"` · `data-attempts="3"` · `hw/app/logs/nginx_access.log` ตั้งแต่เวลาเริ่ม: คำขอของ `fail2` มีสถานะ `500` `500` `200` ตามลำดับ และของ `poison` มี `500` 3 บรรทัดพอดี (ไม่มีครั้งที่ 4) · แถวที่สำเร็จมี `data-request-id` ตรง `^[0-9a-f]{32}$` และ `data-upstream` ลงท้าย `:8101` หรือ `:8201`
 - **ความสำคัญ:** P1 · **GIF:** `evidence/gif/TC-G5-1.gif`
 
 #### TC-G5-2 · ไม่มีครั้งที่ 4 (นับจากล็อก NGINX) และส่งรายการ ERROR ใหม่ได้
@@ -355,7 +355,7 @@
 - **อ้างอิง:** FR-15 · US-20 · NFR-01 · NFR-03
 - **เงื่อนไขก่อน:** ระยะ C จบแล้ว · ไม่ต้องเปิดเว็บ
 - **ขั้นตอน:** Playwright test (Node `fs`) อ่าน `hw/results/serving/summary.json` · `nginx_access.log` · `hw/results/quality/baseline_predictions.jsonl` · `predictions.jsonl` → แสดงผลด้วย `page.setContent` เพื่ออัด GIF
-- **ผลที่คาด:** `summary.json` `slo` = p95 500 ms และ error rate < 1% · ทุก level ที่ `pass: true` ใน `c1` `c2` `c3` มี `p95_ms` ≤ **500** และ `error_rate_pct` < **1** · `failover.errors_40_90` = **0** · predictions ทั้ง 2 ไฟล์ = **82** บรรทัด · ทุกบรรทัดของ `nginx_access.log` มี 9 ช่องและลงท้าย `|hw-21a-49ym0p` (ถ้า failover ไม่ผ่าน บันทึกตามจริง ไม่แก้ตัวเลข)
+- **ผลที่คาด:** `summary.json` `slo` = p95 500 ms และ error rate < 1% · ทุก level ที่ `pass: true` ใน `c1` `c2` `c3` มี `p95_ms` ≤ **500** และ `error_rate_pct` < **1** · `failover.errors_40_90` = **0** · predictions ทั้ง 2 ไฟล์ = **82** บรรทัด · บน validation ของตัวเอง (`COMPARE.md` · `results/train/model-card.json`): `f1_no_hardhat` ของโมเดลที่เทรน ≥ **0.800** และ − ของ Baseline ≥ **0.050** · Baseline และโมเดลที่เทรนใช้ `conf_threshold` และ `imgsz` ค่าเดียวกัน (ค่าบนชุดลับ 82 ภาพคิดโดย `hw_checker` เพราะเฉลยไม่อยู่กับพนักงาน) · ทุกบรรทัดของ `nginx_access.log` มี 9 ช่องและลงท้าย `|hw-21a-49ym0p` (ถ้า failover ไม่ผ่าน บันทึกตามจริง ไม่แก้ตัวเลข)
 - **ความสำคัญ:** P3 · **GIF:** `evidence/gif/TC-SERVE-1.gif`
 
 ---
