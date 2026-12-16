@@ -16,6 +16,8 @@
 | เครื่องมือ | Node v22.23.5 · `@playwright/test` 1.66.0 · Chromium headless · ffmpeg 6.1.1 · Docker Compose v5.8.0 · `workers: 1` เรียงทีละข้อ · ทุกข้อเริ่มด้วย `S-RESET` · วิดีโอ 1280 × 800 ทุกข้อ · trace เมื่อไม่ผ่าน |
 | ไฟล์ทดสอบ | สร้างตอนรันโดย `e2e/files.ts` (ffmpeg): JPEG จริง 640 × 640 · ไฟล์ไบต์พอดี 5,242,879 / 5,242,880 / 5,242,881 (JPEG + COM segment) · PNG · GIF · `_fake.jpg` = `not an image` |
 
+ผลดิบของ Playwright (JSON reporter ทุกข้อ ทุกขั้น) ของรอบใช้ตัดสิน: [`evidence/playwright/m3r1.json`](evidence/playwright/m3r1.json) · [`m3r2.json`](evidence/playwright/m3r2.json) (expected 54 · unexpected 0 · skipped 3 · flaky 0 ทั้งสองรอบ) · ผล D5 อยู่ที่ `evidence/bughunt/`
+
 คำสั่งที่ใช้ (จากโฟลเดอร์ `hw/test/e2e` ในคอนเทนเนอร์ทดสอบ):
 
 ```bash
@@ -85,7 +87,7 @@ GIF ทำจากวิดีโอของรอบ `m3r2` (ยกเว้�
 | TC-LB-1 |  | P1 | ผ่าน | ผ่าน | 6.1 / 8.2 | 2,217,316 B · 8.2 s | 15 + 15 · `$upstream_addr` 2 ค่า (`172.19.0.2:8101` · `172.19.0.4:8201`) |
 | TC-SEC-1 |  | P2 | ผ่าน | ผ่าน | 3.8 / 4.5 | 319,613 B · 4.0 s | ผ่าน · 401 ของ (ก)(ข) ไม่มี `X-Upstream` (NGINX ตอบเอง) · รอบแรกผ่านแต่ NGINX ไม่ได้ตรวจ key (O1) แก้ใน `f2dbf8a` และเพิ่มผลที่คาดตาม P1 · D1 พบ key ต่างตัวพิมพ์ผ่าน NGINX (EXPLORATION M-2) → map ใช้ regex case-sensitive และเพิ่ม (ง)(จ) · GIF จากรอบตรวจหลังแก้ `secnew` |
 | TC-FO-1 |  | P1 | ผ่าน | ผ่าน | 33.0 / 33.0 | 2,969,366 B · 15.0 s | ผ่าน · 20/20 OK · ERROR 0 · telemetry `172.19.0.2:8101 up 25` · `172.19.0.4:8201 down 5` · รอบแรกไม่ผ่าน (เว็บผิด F1) แก้ใน `f2dbf8a` · GIF เร่ง ×1.60 |
-| TC-BUG-1 |  | P2 | ยังไม่รัน (D4) | **ผ่าน (D5)** | 0.7 / 0.9 · D5 360 | 2,854,693 B · 9.8 s | D5 `RUN_BUGHUNT=1`: `BUG_MODE=1` ไม่ผ่าน 6/29 ข้อใน 3 กติกา (R3 · R4 · G6) + MOCK/G7 · `BUG_MODE=0` ไม่ผ่าน 0/29 · ไม่มี "BUG" บน 5 หน้า · ดู [BUG-HUNT.md](BUG-HUNT.md) · GIF = ตารางผลรายข้อ (`e2e/bug-gif.mjs`) |
+| TC-BUG-1 |  | P2 | ยังไม่รัน (D4) | **ผ่าน (D5)** | 0.7 / 0.9 · D5 421 | 2,341,549 B · 9.8 s | D5 `RUN_BUGHUNT=1`: `BUG_MODE=1` ไม่ผ่าน 6/29 ข้อใน 3 กติกา (R3 · R4 · G6) + MOCK/G7 · `BUG_MODE=0` ไม่ผ่าน 0/29 · ไม่มี "BUG" บน 5 หน้า · ดู [BUG-HUNT.md](BUG-HUNT.md) · GIF = ตารางผลรายข้อ (`e2e/bug-gif.mjs`) |
 | TC-TRAIN-1 |  | P3 | ยังไม่รัน | ยังไม่รัน | 0.6 / 0.7 | 750,139 B · 6.3 s | ยังไม่รัน — รอระยะ M/C (ไม่มี `hw/results/train/*`) · GIF = หน้า HTML report |
 | TC-SERVE-1 |  | P3 | ยังไม่รัน | ยังไม่รัน | 0.5 / 0.6 | 858,157 B · 6.0 s | ยังไม่รัน — รอระยะ M/C (ไม่มี `hw/results/serving/*` · `quality/*predictions.jsonl`) · GIF = หน้า HTML report |
 
@@ -101,7 +103,7 @@ GIF ทำจากวิดีโอของรอบ `m3r2` (ยกเว้�
 | ขั้นต่ำ §9 ผ่าน | 18/18 | 18/18 | 18/18 | 18/18 | 18/18 | 18/18 |
 | ผลต่างระหว่าง 2 รอบ (flaky) | — | 0 ข้อ | — | 0 ข้อ | — | **0 ข้อ** (57/57 ข้อผลตรงกัน) |
 
-**รวม D5:** TC-BUG-1 รันในระยะ D5 (`0f1e931` ก่อนแก้ M-3 · การแก้ M-3 ไม่ได้แตะ `lib/rules.ts` หรือ Dispatcher) ผ่าน → **ผ่าน 55/57 = 96.5%** · ยังไม่รัน 2 (TC-TRAIN-1 · TC-SERVE-1 รอ M/C)
+**รวม D5:** TC-BUG-1 รันในระยะ D5 บน `git clone` ที่ `c101ca6` (หลังแก้ M-2 · M-3 · รอบแรกที่ `0f1e931` ได้ผลรายข้อเหมือนกัน) ผ่าน → **ผ่าน 55/57 = 96.5%** · ยังไม่รัน 2 (TC-TRAIN-1 · TC-SERVE-1 รอ M/C)
 
 `final1` / `final2` ในตารางนี้คือรอบที่รันหลังแก้ helper (S1) แล้ว · รอบ `final1` ก่อนหน้านั้น (ก่อนแก้ helper) ได้ 53 ผ่าน · 1 ไม่ผ่าน (TC-G8-1) · 3 ยังไม่รัน
 

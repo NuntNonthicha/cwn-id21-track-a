@@ -2,14 +2,14 @@
   "config": {
     "argv": [
       "/usr/bin/node",
-      "/workspace/plans/sitegate/test-e2e/node_modules/.bin/playwright",
+      "/workspace/clone-a-d5/hw/test/e2e/node_modules/.bin/playwright",
       "test",
       "--grep",
       "TC-(R[1-4]|PRI|MOCK|G[3-6])-",
       "--reporter=json"
     ],
-    "configFile": "/workspace/plans/sitegate/test-e2e/playwright.config.ts",
-    "rootDir": "/workspace/plans/sitegate/test-e2e/specs",
+    "configFile": "/workspace/clone-a-d5/hw/test/e2e/playwright.config.ts",
+    "rootDir": "/workspace/clone-a-d5/hw/test/e2e/specs",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -25,7 +25,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results",
+        "outputDir": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -33,7 +33,7 @@
         },
         "id": "",
         "name": "",
-        "testDir": "/workspace/plans/sitegate/test-e2e/specs",
+        "testDir": "/workspace/clone-a-d5/hw/test/e2e/specs",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -45,15 +45,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results",
+        "outputDir": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "",
-        "testDir": "/workspace/plans/sitegate/test-e2e/specs",
-        "snapshotDir": "/workspace/plans/sitegate/test-e2e/specs",
+        "testDir": "/workspace/clone-a-d5/hw/test/e2e/specs",
+        "snapshotDir": "/workspace/clone-a-d5/hw/test/e2e/specs",
         "testIgnore": [],
         "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 300000,
@@ -120,18 +120,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4395,
+                  "duration": 7199,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:46:47.206Z",
+                  "startTime": "2026-12-16T17:44:18.110Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R1-1-R1-ต่ำกว่าเส้น-NH-0/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R1-1-R1-ต่ำกว่าเส้น-NH-0/video.webm"
                     }
                   ]
                 }
@@ -160,18 +160,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4478,
+                  "duration": 4733,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:46:51.765Z",
+                  "startTime": "2026-12-16T17:44:25.563Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R1-2-R1-เท่ากับเส้น-NH-1/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R1-2-R1-เท่ากับเส้น-NH-1/video.webm"
                     }
                   ]
                 }
@@ -200,18 +200,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4825,
+                  "duration": 4197,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:46:56.252Z",
+                  "startTime": "2026-12-16T17:44:30.303Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R1-3-R1-สูงกว่าเส้น-NH-2/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R1-3-R1-สูงกว่าเส้น-NH-2/video.webm"
                     }
                   ]
                 }
@@ -240,18 +240,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4751,
+                  "duration": 4455,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:01.096Z",
+                  "startTime": "2026-12-16T17:44:34.510Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R2-1-R2-NM-0/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R2-1-R2-NM-0/video.webm"
                     }
                   ]
                 }
@@ -280,18 +280,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4518,
+                  "duration": 4577,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:05.862Z",
+                  "startTime": "2026-12-16T17:44:38.975Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R2-2-R2-NM-1/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R2-2-R2-NM-1/video.webm"
                     }
                   ]
                 }
@@ -320,18 +320,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4667,
+                  "duration": 4847,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:10.387Z",
+                  "startTime": "2026-12-16T17:44:43.565Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R2-3-R2-NM-2/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R2-3-R2-NM-2/video.webm"
                     }
                   ]
                 }
@@ -360,18 +360,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4955,
+                  "duration": 4130,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:15.063Z",
+                  "startTime": "2026-12-16T17:44:48.418Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R2-4-R2-NM-3/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R2-4-R2-NM-3/video.webm"
                     }
                   ]
                 }
@@ -400,18 +400,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5515,
+                  "duration": 5396,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:20.033Z",
+                  "startTime": "2026-12-16T17:44:52.556Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R3-1-R3-P-4-NV-1/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R3-1-R3-P-4-NV-1/video.webm"
                     }
                   ]
                 }
@@ -440,18 +440,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6113,
+                  "duration": 6135,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:25.558Z",
+                  "startTime": "2026-12-16T17:44:57.966Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/video.webm"
                     }
                   ]
                 }
@@ -480,18 +480,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6412,
+                  "duration": 5201,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:31.702Z",
+                  "startTime": "2026-12-16T17:45:04.112Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R3-3-R3-P-4-NV-3/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R3-3-R3-P-4-NV-3/video.webm"
                     }
                   ]
                 }
@@ -520,18 +520,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5426,
+                  "duration": 5465,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:38.123Z",
+                  "startTime": "2026-12-16T17:45:09.340Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-1-R4-P-0/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-1-R4-P-0/video.webm"
                     }
                   ]
                 }
@@ -560,18 +560,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5501,
+                  "duration": 5078,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:43.555Z",
+                  "startTime": "2026-12-16T17:45:14.825Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-2-R4-P-1/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-2-R4-P-1/video.webm"
                     }
                   ]
                 }
@@ -600,18 +600,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5501,
+                  "duration": 4933,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:49.102Z",
+                  "startTime": "2026-12-16T17:45:19.904Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-3-R4-P-2/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-3-R4-P-2/video.webm"
                     }
                   ]
                 }
@@ -640,18 +640,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4664,
+                  "duration": 4681,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:54.643Z",
+                  "startTime": "2026-12-16T17:45:24.847Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-4-R4-P-15/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-4-R4-P-15/video.webm"
                     }
                   ]
                 }
@@ -680,18 +680,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4037,
+                  "duration": 6469,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:47:59.315Z",
+                  "startTime": "2026-12-16T17:45:29.556Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-5-R4-P-16/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-5-R4-P-16/video.webm"
                     }
                   ]
                 }
@@ -720,18 +720,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4003,
+                  "duration": 5649,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:03.357Z",
+                  "startTime": "2026-12-16T17:45:36.046Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-6-R4-P-17/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R4-6-R4-P-17/video.webm"
                     }
                   ]
                 }
@@ -760,18 +760,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4261,
+                  "duration": 5902,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:07.368Z",
+                  "startTime": "2026-12-16T17:45:41.707Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/video.webm"
                     }
                   ]
                 }
@@ -800,18 +800,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4536,
+                  "duration": 4446,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:11.634Z",
+                  "startTime": "2026-12-16T17:45:47.617Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-MOCK-1-ชื่อไฟล์ไม่ตรงรูปแบบ-→-ค่าตั้งต้น/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-MOCK-1-ชื่อไฟล์ไม่ตรงรูปแบบ-→-ค่าตั้งต้น/video.webm"
                     }
                   ]
                 }
@@ -840,18 +840,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4146,
+                  "duration": 5392,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:16.179Z",
+                  "startTime": "2026-12-16T17:45:52.070Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-PRI-2-G7-ชนกัน-4-แบบในชุดเดียว/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-PRI-2-G7-ชนกัน-4-แบบในชุดเดียว/video.webm"
                     }
                   ]
                 }
@@ -880,18 +880,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4238,
+                  "duration": 4769,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:20.332Z",
+                  "startTime": "2026-12-16T17:45:57.469Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/video.webm"
                     }
                   ]
                 }
@@ -920,18 +920,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3789,
+                  "duration": 5218,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:24.580Z",
+                  "startTime": "2026-12-16T17:46:02.253Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/video.webm"
                     }
                   ]
                 }
@@ -968,18 +968,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4377,
+                  "duration": 3630,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:28.390Z",
+                  "startTime": "2026-12-16T17:46:07.501Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/03-submit-TC-G3-1-ชุดด่วน-4-5-รับ-·-6-ปฏิเสธ-·-data-urgent/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/03-submit-TC-G3-1-ชุดด่วน-4-5-รับ-·-6-ปฏิเสธ-·-data-urgent/video.webm"
                     }
                   ]
                 }
@@ -1021,12 +1021,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6553,
+                  "duration": 6412,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:32.799Z",
+                  "startTime": "2026-12-16T17:46:11.190Z",
                   "annotations": [
                     {
                       "type": "order by data-seq",
@@ -1037,7 +1037,7 @@
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/04-dispatcher-TC-G4-1-ลำดับ-4-1-ด่วนติดกัน-3-4-V9-/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/04-dispatcher-TC-G4-1-ลำดับ-4-1-ด่วนติดกัน-3-4-V9-/video.webm"
                     }
                   ]
                 }
@@ -1066,18 +1066,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4206,
+                  "duration": 4412,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:39.361Z",
+                  "startTime": "2026-12-16T17:46:17.613Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/04-dispatcher-TC-G4-2-ไม่มีปกติรอ-→-ด่วนติดกันได้เกิน-4/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/04-dispatcher-TC-G4-2-ไม่มีปกติรอ-→-ด่วนติดกันได้เกิน-4/video.webm"
                     }
                   ]
                 }
@@ -1100,7 +1100,7 @@
               "annotations": [
                 {
                   "type": "nginx",
-                  "description": "db64d268da214d5c3bba95c02464455f|1797414525.066|172.19.0.2:8101|0.009|0.010|500|POST|/v1/detect|hw-21a-49ym0p\n37c2bec47068f414d82542ca589ebd45|1797414525.074|172.19.0.2:8101|0.006|0.007|500|POST|/v1/detect|hw-21a-49ym0p\n4a967ac69a97ffb3eae75bdc700f0939|1797414525.096|172.19.0.2:8101|0.003|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n701922e9315398e23ac7ea578b634cb6|1797414525.116|172.19.0.2:8101|0.005|0.011|500|POST|/v1/detect|hw-21a-49ym0p\n382e6b2bb4347a71e94f11e6ba518a8a|1797414525.151|172.19.0.2:8101|0.005|0.007|500|POST|/v1/detect|hw-21a-49ym0p\n6b4f12203fef33900547f4aff224b686|1797414525.226|172.19.0.4:8201|0.207|0.209|200|POST|/v1/detect|hw-21a-49ym0p\n87389c27ac99ebd0376b2a4f2427fd1a|1797414525.334|172.19.0.2:8101|0.206|0.209|200|POST|/v1/detect|hw-21a-49ym0p"
+                  "description": "d9faf8ca77a7563d50f1c07659f53581|1797443183.725|172.19.0.4:8201|0.006|0.013|500|POST|/v1/detect|hw-21a-49ym0p\n11d7b29abe4bdb77da3d538348b158d0|1797443183.734|172.19.0.4:8201|0.005|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n1a4fb7ea798f4dbb4834db1b6a36ff42|1797443183.756|172.19.0.4:8201|0.007|0.008|500|POST|/v1/detect|hw-21a-49ym0p\nee8e7d76b12fa31b07108d146c598fc7|1797443183.764|172.19.0.4:8201|0.004|0.006|500|POST|/v1/detect|hw-21a-49ym0p\nf7c9fc5d61dbd28470ce694fe22d915d|1797443183.801|172.19.0.4:8201|0.006|0.012|500|POST|/v1/detect|hw-21a-49ym0p\na922cc610c39158b7ffb0ec92df86ac1|1797443183.804|172.19.0.2:8101|0.206|0.214|200|POST|/v1/detect|hw-21a-49ym0p\n539f3875e2aaf2de3f88ae3dd693f319|1797443183.990|172.19.0.4:8201|0.206|0.207|200|POST|/v1/detect|hw-21a-49ym0p"
                 }
               ],
               "expectedStatus": "passed",
@@ -1111,23 +1111,23 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7037,
+                  "duration": 7239,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:43.574Z",
+                  "startTime": "2026-12-16T17:46:22.034Z",
                   "annotations": [
                     {
                       "type": "nginx",
-                      "description": "db64d268da214d5c3bba95c02464455f|1797414525.066|172.19.0.2:8101|0.009|0.010|500|POST|/v1/detect|hw-21a-49ym0p\n37c2bec47068f414d82542ca589ebd45|1797414525.074|172.19.0.2:8101|0.006|0.007|500|POST|/v1/detect|hw-21a-49ym0p\n4a967ac69a97ffb3eae75bdc700f0939|1797414525.096|172.19.0.2:8101|0.003|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n701922e9315398e23ac7ea578b634cb6|1797414525.116|172.19.0.2:8101|0.005|0.011|500|POST|/v1/detect|hw-21a-49ym0p\n382e6b2bb4347a71e94f11e6ba518a8a|1797414525.151|172.19.0.2:8101|0.005|0.007|500|POST|/v1/detect|hw-21a-49ym0p\n6b4f12203fef33900547f4aff224b686|1797414525.226|172.19.0.4:8201|0.207|0.209|200|POST|/v1/detect|hw-21a-49ym0p\n87389c27ac99ebd0376b2a4f2427fd1a|1797414525.334|172.19.0.2:8101|0.206|0.209|200|POST|/v1/detect|hw-21a-49ym0p"
+                      "description": "d9faf8ca77a7563d50f1c07659f53581|1797443183.725|172.19.0.4:8201|0.006|0.013|500|POST|/v1/detect|hw-21a-49ym0p\n11d7b29abe4bdb77da3d538348b158d0|1797443183.734|172.19.0.4:8201|0.005|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n1a4fb7ea798f4dbb4834db1b6a36ff42|1797443183.756|172.19.0.4:8201|0.007|0.008|500|POST|/v1/detect|hw-21a-49ym0p\nee8e7d76b12fa31b07108d146c598fc7|1797443183.764|172.19.0.4:8201|0.004|0.006|500|POST|/v1/detect|hw-21a-49ym0p\nf7c9fc5d61dbd28470ce694fe22d915d|1797443183.801|172.19.0.4:8201|0.006|0.012|500|POST|/v1/detect|hw-21a-49ym0p\na922cc610c39158b7ffb0ec92df86ac1|1797443183.804|172.19.0.2:8101|0.206|0.214|200|POST|/v1/detect|hw-21a-49ym0p\n539f3875e2aaf2de3f88ae3dd693f319|1797443183.990|172.19.0.4:8201|0.206|0.207|200|POST|/v1/detect|hw-21a-49ym0p"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/04-dispatcher-TC-G5-1-fail-ecfdb-้มเหลว-3-ครั้ง-→-ERROR-V10-/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/04-dispatcher-TC-G5-1-fail-ecfdb-้มเหลว-3-ครั้ง-→-ERROR-V10-/video.webm"
                     }
                   ]
                 }
@@ -1150,7 +1150,7 @@
               "annotations": [
                 {
                   "type": "nginx after 1st",
-                  "description": "a28c9dab1d3c43a693d914ad109aed4f|1797414532.269|172.19.0.4:8201|0.005|0.008|500|POST|/v1/detect|hw-21a-49ym0p\n309a20876e9f8eccbfada79cfdf3d561|1797414532.354|172.19.0.2:8101|0.006|0.008|500|POST|/v1/detect|hw-21a-49ym0p\n282cb673df866ed4880c1e573df9a7dc|1797414532.389|172.19.0.4:8201|0.006|0.006|500|POST|/v1/detect|hw-21a-49ym0p"
+                  "description": "bd986ff54d7eeb3c1ea29c87cdb12175|1797443191.016|172.19.0.4:8201|0.025|0.027|500|POST|/v1/detect|hw-21a-49ym0p\n0ee2ca4f201e9d668572ae58c047ad91|1797443191.068|172.19.0.2:8101|0.011|0.012|500|POST|/v1/detect|hw-21a-49ym0p\n0121c31f9f1ce1fe4f50855e218456a1|1797443191.124|172.19.0.4:8201|0.017|0.022|500|POST|/v1/detect|hw-21a-49ym0p"
                 }
               ],
               "expectedStatus": "passed",
@@ -1161,23 +1161,23 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 14655,
+                  "duration": 14304,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:48:50.622Z",
+                  "startTime": "2026-12-16T17:46:29.283Z",
                   "annotations": [
                     {
                       "type": "nginx after 1st",
-                      "description": "a28c9dab1d3c43a693d914ad109aed4f|1797414532.269|172.19.0.4:8201|0.005|0.008|500|POST|/v1/detect|hw-21a-49ym0p\n309a20876e9f8eccbfada79cfdf3d561|1797414532.354|172.19.0.2:8101|0.006|0.008|500|POST|/v1/detect|hw-21a-49ym0p\n282cb673df866ed4880c1e573df9a7dc|1797414532.389|172.19.0.4:8201|0.006|0.006|500|POST|/v1/detect|hw-21a-49ym0p"
+                      "description": "bd986ff54d7eeb3c1ea29c87cdb12175|1797443191.016|172.19.0.4:8201|0.025|0.027|500|POST|/v1/detect|hw-21a-49ym0p\n0ee2ca4f201e9d668572ae58c047ad91|1797443191.068|172.19.0.2:8101|0.011|0.012|500|POST|/v1/detect|hw-21a-49ym0p\n0121c31f9f1ce1fe4f50855e218456a1|1797443191.124|172.19.0.4:8201|0.017|0.022|500|POST|/v1/detect|hw-21a-49ym0p"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/04-dispatcher-TC-G5-2-ไม่ม-f2a53--และส่งรายการ-ERROR-ใหม่ได้/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/04-dispatcher-TC-G5-2-ไม่ม-f2a53--และส่งรายการ-ERROR-ใหม่ได้/video.webm"
                     }
                   ]
                 }
@@ -1214,18 +1214,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6956,
+                  "duration": 5994,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:49:05.313Z",
+                  "startTime": "2026-12-16T17:46:43.607Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/video.webm"
                     }
                   ]
                 }
@@ -1254,18 +1254,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4339,
+                  "duration": 2967,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:49:12.291Z",
+                  "startTime": "2026-12-16T17:46:49.609Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/05-g6-telemetry-TC-G6-2-สู-c3254-209-และการปฏิเสธไม่เพิ่มคิว/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/05-g6-telemetry-TC-G6-2-สู-c3254-209-และการปฏิเสธไม่เพิ่มคิว/video.webm"
                     }
                   ]
                 }
@@ -1288,7 +1288,7 @@
               "annotations": [
                 {
                   "type": "concurrent",
-                  "description": "staff1 201 RA=null · staff2 429 RA=180"
+                  "description": "staff1 429 RA=180 · staff2 201 RA=null"
                 }
               ],
               "expectedStatus": "passed",
@@ -1299,23 +1299,23 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4051,
+                  "duration": 4516,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:49:16.666Z",
+                  "startTime": "2026-12-16T17:46:52.600Z",
                   "annotations": [
                     {
                       "type": "concurrent",
-                      "description": "staff1 201 RA=null · staff2 429 RA=180"
+                      "description": "staff1 429 RA=180 · staff2 201 RA=null"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_0/test-results/05-g6-telemetry-TC-G6-3-2--e3767-นคิวใกล้เต็ม-advisory-lock-/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_0/test-results/05-g6-telemetry-TC-G6-3-2--e3767-นคิวใกล้เต็ม-advisory-lock-/video.webm"
                     }
                   ]
                 }
@@ -1333,8 +1333,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-16T09:46:46.136Z",
-    "duration": 154877.199,
+    "startTime": "2026-12-16T17:44:16.532Z",
+    "duration": 161148.946,
     "expected": 29,
     "skipped": 0,
     "unexpected": 0,

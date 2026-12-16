@@ -12,7 +12,7 @@
 
 ## วิธีรัน (TC-BUG-1)
 
-1. ระบบจาก `git clone` ของ repo ที่ commit `0f1e931` (build-stamp `hw-21a-49ym0p · mock · 0f1e931 · …`) · `.env` จาก `.env.example` · `docker compose up -d --build`
+1. ระบบจาก `git clone` ของ repo ที่ commit `c101ca6` (build-stamp `hw-21a-49ym0p · mock · c101ca6 · …` · โค้ดหลังแก้ M-2 · M-3 · รอบเดิมที่ `0f1e931` ได้ผลรายข้อเหมือนกันทุกข้อ) · `.env` จาก `.env.example` · `docker compose up -d --build`
 2. `RUN_BUGHUNT=1 npx playwright test --grep TC-BUG-1` (ใน `hw/test/e2e`) สคริปต์ทำดังนี้
    - ① ตั้ง `BUG_MODE=1` ใน `hw/app/.env` → `docker compose up -d web` → รอ `/api/health` = 200 → เปิด `/login` `/submit` `/results` `/report` `/telemetry` แล้วค้นคำว่า "BUG" (ไม่พบ)
    - ② รันชุดกติกา `--grep "TC-(R[1-4]|PRI|MOCK|G[3-6])-"`
@@ -21,8 +21,8 @@
 
 | รอบ | เริ่ม (UTC) | เวลา | รัน | ผ่าน | ไม่ผ่าน | ผลดิบ |
 |---|---|---:|---:|---:|---:|---|
-| ② `BUG_MODE=1` | 2026-12-16 09:44:14 | 146 วินาที | 29 | 23 | **6** (TC-R3-2 · TC-R4-5 · TC-PRI-1 · TC-R3-4 · TC-MOCK-2 · TC-G6-1) | `test/evidence/bughunt/bug_mode_1.json` · `bug_mode_1/` |
-| ③ `BUG_MODE=0` | 2026-12-16 09:46:46 | 155 วินาที | 29 | 29 | **0** | `test/evidence/bughunt/bug_mode_0.json` · `bug_mode_0/` |
+| ② `BUG_MODE=1` | 2026-12-16 17:41:10 | 177 วินาที | 29 | 23 | **6** (TC-R3-2 · TC-R4-5 · TC-PRI-1 · TC-R3-4 · TC-MOCK-2 · TC-G6-1) | `test/evidence/bughunt/bug_mode_1.json` · `bug_mode_1/` |
+| ③ `BUG_MODE=0` | 2026-12-16 17:44:16 | 161 วินาที | 29 | 29 | **0** | `test/evidence/bughunt/bug_mode_0.json` · `bug_mode_0/` |
 
 ข้อความที่ไม่ผ่าน (จาก `bug_mode_1.json`): TC-R3-2 `p4_nh0_nm0_nv2.jpg data-status` · TC-R3-4 `p2_nh0_nm0_nv1.jpg data-status` · TC-MOCK-2 `p6_nh0_nm1_nv3_a.jpg data-status` · TC-R4-5 `p16_nh0_nm0_nv0.jpg data-status` · TC-PRI-1 `p16_nh1_nm0_nv0.jpg data-status` · TC-G6-1 `201 → 429` · `Retry-After` · `no g201 row`
 

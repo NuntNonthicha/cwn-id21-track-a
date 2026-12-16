@@ -2,14 +2,14 @@
   "config": {
     "argv": [
       "/usr/bin/node",
-      "/workspace/plans/sitegate/test-e2e/node_modules/.bin/playwright",
+      "/workspace/clone-a-d5/hw/test/e2e/node_modules/.bin/playwright",
       "test",
       "--grep",
       "TC-(R[1-4]|PRI|MOCK|G[3-6])-",
       "--reporter=json"
     ],
-    "configFile": "/workspace/plans/sitegate/test-e2e/playwright.config.ts",
-    "rootDir": "/workspace/plans/sitegate/test-e2e/specs",
+    "configFile": "/workspace/clone-a-d5/hw/test/e2e/playwright.config.ts",
+    "rootDir": "/workspace/clone-a-d5/hw/test/e2e/specs",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -25,7 +25,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results",
+        "outputDir": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -33,7 +33,7 @@
         },
         "id": "",
         "name": "",
-        "testDir": "/workspace/plans/sitegate/test-e2e/specs",
+        "testDir": "/workspace/clone-a-d5/hw/test/e2e/specs",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -45,15 +45,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results",
+        "outputDir": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "",
-        "testDir": "/workspace/plans/sitegate/test-e2e/specs",
-        "snapshotDir": "/workspace/plans/sitegate/test-e2e/specs",
+        "testDir": "/workspace/clone-a-d5/hw/test/e2e/specs",
+        "snapshotDir": "/workspace/clone-a-d5/hw/test/e2e/specs",
         "testIgnore": [],
         "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 300000,
@@ -120,18 +120,22 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6738,
+                  "duration": 7277,
                   "errors": [],
                   "stdout": [],
-                  "stderr": [],
+                  "stderr": [
+                    {
+                      "text": ""
+                    }
+                  ],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:16.649Z",
+                  "startTime": "2026-12-16T17:41:12.474Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R1-1-R1-ต่ำกว่าเส้น-NH-0/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R1-1-R1-ต่ำกว่าเส้น-NH-0/video.webm"
                     }
                   ]
                 }
@@ -160,18 +164,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3794,
+                  "duration": 5268,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:23.676Z",
+                  "startTime": "2026-12-16T17:41:20.198Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R1-2-R1-เท่ากับเส้น-NH-1/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R1-2-R1-เท่ากับเส้น-NH-1/video.webm"
                     }
                   ]
                 }
@@ -200,18 +204,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3920,
+                  "duration": 5642,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:27.476Z",
+                  "startTime": "2026-12-16T17:41:25.484Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R1-3-R1-สูงกว่าเส้น-NH-2/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R1-3-R1-สูงกว่าเส้น-NH-2/video.webm"
                     }
                   ]
                 }
@@ -240,18 +244,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3761,
+                  "duration": 5671,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:31.405Z",
+                  "startTime": "2026-12-16T17:41:31.153Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-1-R2-NM-0/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-1-R2-NM-0/video.webm"
                     }
                   ]
                 }
@@ -280,18 +284,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3789,
+                  "duration": 5237,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:35.175Z",
+                  "startTime": "2026-12-16T17:41:36.837Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-2-R2-NM-1/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-2-R2-NM-1/video.webm"
                     }
                   ]
                 }
@@ -320,18 +324,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3685,
+                  "duration": 4912,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:38.970Z",
+                  "startTime": "2026-12-16T17:41:42.091Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-3-R2-NM-2/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-3-R2-NM-2/video.webm"
                     }
                   ]
                 }
@@ -360,18 +364,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3802,
+                  "duration": 4012,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:42.658Z",
+                  "startTime": "2026-12-16T17:41:47.010Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-4-R2-NM-3/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-4-R2-NM-3/video.webm"
                     }
                   ]
                 }
@@ -400,18 +404,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3556,
+                  "duration": 5556,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:46.465Z",
+                  "startTime": "2026-12-16T17:41:51.028Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-1-R3-P-4-NV-1/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-1-R3-P-4-NV-1/video.webm"
                     }
                   ]
                 }
@@ -440,12 +444,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 4067,
+                  "duration": 4209,
                   "error": {
                     "message": "Error: p4_nh0_nm0_nv2.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m",
-                    "stack": "Error: p4_nh0_nm0_nv2.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "stack": "Error: p4_nh0_nm0_nv2.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52",
                     "location": {
-                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                       "column": 52,
                       "line": 45
                     },
@@ -454,37 +458,37 @@
                   "errors": [
                     {
                       "location": {
-                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                         "column": 52,
                         "line": 45
                       },
-                      "message": "Error: p4_nh0_nm0_nv2.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                      "message": "Error: p4_nh0_nm0_nv2.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:50.026Z",
+                  "startTime": "2026-12-16T17:41:56.595Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/video.webm"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/error-context.md"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/error-context.md"
                     },
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/trace.zip"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/trace.zip"
                     }
                   ],
                   "errorLocation": {
-                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                     "column": 52,
                     "line": 45
                   }
@@ -514,18 +518,18 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5264,
+                  "duration": 4580,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:44:56.261Z",
+                  "startTime": "2026-12-16T17:42:03.158Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-3-R3-P-4-NV-3/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-3-R3-P-4-NV-3/video.webm"
                     }
                   ]
                 }
@@ -554,18 +558,18 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4766,
+                  "duration": 3919,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:01.728Z",
+                  "startTime": "2026-12-16T17:42:08.045Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-1-R4-P-0/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-1-R4-P-0/video.webm"
                     }
                   ]
                 }
@@ -594,18 +598,18 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4536,
+                  "duration": 3927,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:06.506Z",
+                  "startTime": "2026-12-16T17:42:11.973Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-2-R4-P-1/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-2-R4-P-1/video.webm"
                     }
                   ]
                 }
@@ -634,18 +638,18 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4487,
+                  "duration": 3894,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:11.049Z",
+                  "startTime": "2026-12-16T17:42:15.907Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-3-R4-P-2/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-3-R4-P-2/video.webm"
                     }
                   ]
                 }
@@ -674,18 +678,18 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4332,
+                  "duration": 4030,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:15.558Z",
+                  "startTime": "2026-12-16T17:42:19.803Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-4-R4-P-15/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-4-R4-P-15/video.webm"
                     }
                   ]
                 }
@@ -714,12 +718,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 4321,
+                  "duration": 4694,
                   "error": {
                     "message": "Error: p16_nh0_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m",
-                    "stack": "Error: p16_nh0_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "stack": "Error: p16_nh0_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m\n    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52",
                     "location": {
-                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                       "column": 52,
                       "line": 45
                     },
@@ -728,37 +732,37 @@
                   "errors": [
                     {
                       "location": {
-                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                         "column": 52,
                         "line": 45
                       },
-                      "message": "Error: p16_nh0_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                      "message": "Error: p16_nh0_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:19.898Z",
+                  "startTime": "2026-12-16T17:42:23.840Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-5-R4-P-16/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-5-R4-P-16/video.webm"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-5-R4-P-16/error-context.md"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-5-R4-P-16/error-context.md"
                     },
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-5-R4-P-16/trace.zip"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-5-R4-P-16/trace.zip"
                     }
                   ],
                   "errorLocation": {
-                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                     "column": 52,
                     "line": 45
                   }
@@ -788,18 +792,18 @@
                   "workerIndex": 2,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4189,
+                  "duration": 4809,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:25.699Z",
+                  "startTime": "2026-12-16T17:42:29.923Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-6-R4-P-17/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-6-R4-P-17/video.webm"
                     }
                   ]
                 }
@@ -828,12 +832,12 @@
                   "workerIndex": 2,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 3990,
+                  "duration": 4503,
                   "error": {
                     "message": "Error: p16_nh1_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m",
-                    "stack": "Error: p16_nh1_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "stack": "Error: p16_nh1_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52",
                     "location": {
-                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                       "column": 52,
                       "line": 45
                     },
@@ -842,37 +846,37 @@
                   "errors": [
                     {
                       "location": {
-                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                         "column": 52,
                         "line": 45
                       },
-                      "message": "Error: p16_nh1_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                      "message": "Error: p16_nh1_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:30.070Z",
+                  "startTime": "2026-12-16T17:42:34.930Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/video.webm"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/error-context.md"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/error-context.md"
                     },
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/trace.zip"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/trace.zip"
                     }
                   ],
                   "errorLocation": {
-                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                     "column": 52,
                     "line": 45
                   }
@@ -902,18 +906,18 @@
                   "workerIndex": 3,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3933,
+                  "duration": 4399,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:35.247Z",
+                  "startTime": "2026-12-16T17:42:41.644Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-1-ชื่อไฟล์ไม่ตรงรูปแบบ-→-ค่าตั้งต้น/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-1-ชื่อไฟล์ไม่ตรงรูปแบบ-→-ค่าตั้งต้น/video.webm"
                     }
                   ]
                 }
@@ -942,18 +946,18 @@
                   "workerIndex": 3,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4250,
+                  "duration": 4496,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:39.361Z",
+                  "startTime": "2026-12-16T17:42:46.264Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-2-G7-ชนกัน-4-แบบในชุดเดียว/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-2-G7-ชนกัน-4-แบบในชุดเดียว/video.webm"
                     }
                   ]
                 }
@@ -982,12 +986,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 3967,
+                  "duration": 4564,
                   "error": {
                     "message": "Error: p2_nh0_nm0_nv1.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m",
-                    "stack": "Error: p2_nh0_nm0_nv1.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "stack": "Error: p2_nh0_nm0_nv1.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52",
                     "location": {
-                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                       "column": 52,
                       "line": 45
                     },
@@ -996,37 +1000,37 @@
                   "errors": [
                     {
                       "location": {
-                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                         "column": 52,
                         "line": 45
                       },
-                      "message": "Error: p2_nh0_nm0_nv1.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                      "message": "Error: p2_nh0_nm0_nv1.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:43.615Z",
+                  "startTime": "2026-12-16T17:42:50.768Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/video.webm"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/error-context.md"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/error-context.md"
                     },
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/trace.zip"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/trace.zip"
                     }
                   ],
                   "errorLocation": {
-                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                     "column": 52,
                     "line": 45
                   }
@@ -1056,12 +1060,12 @@
                   "workerIndex": 4,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 4214,
+                  "duration": 7104,
                   "error": {
                     "message": "Error: p6_nh0_nm1_nv3_a.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m",
-                    "stack": "Error: p6_nh0_nm1_nv3_a.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "stack": "Error: p6_nh0_nm1_nv3_a.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52",
                     "location": {
-                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                       "column": 52,
                       "line": 45
                     },
@@ -1070,37 +1074,37 @@
                   "errors": [
                     {
                       "location": {
-                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                         "column": 52,
                         "line": 45
                       },
-                      "message": "Error: p6_nh0_nm1_nv3_a.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                      "message": "Error: p6_nh0_nm1_nv3_a.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:48.962Z",
+                  "startTime": "2026-12-16T17:42:57.337Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/video.webm"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/error-context.md"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/error-context.md"
                     },
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/trace.zip"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/trace.zip"
                     }
                   ],
                   "errorLocation": {
-                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "file": "/workspace/clone-a-d5/hw/test/e2e/specs/02-rules.spec.ts",
                     "column": 52,
                     "line": 45
                   }
@@ -1138,18 +1142,18 @@
                   "workerIndex": 5,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4594,
+                  "duration": 5198,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:54.755Z",
+                  "startTime": "2026-12-16T17:43:06.764Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/03-submit-TC-G3-1-ชุดด่วน-4-5-รับ-·-6-ปฏิเสธ-·-data-urgent/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/03-submit-TC-G3-1-ชุดด่วน-4-5-รับ-·-6-ปฏิเสธ-·-data-urgent/video.webm"
                     }
                   ]
                 }
@@ -1191,12 +1195,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5288,
+                  "duration": 10721,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:45:59.582Z",
+                  "startTime": "2026-12-16T17:43:12.241Z",
                   "annotations": [
                     {
                       "type": "order by data-seq",
@@ -1207,7 +1211,7 @@
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G4-1-ลำดับ-4-1-ด่วนติดกัน-3-4-V9-/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G4-1-ลำดับ-4-1-ด่วนติดกัน-3-4-V9-/video.webm"
                     }
                   ]
                 }
@@ -1236,18 +1240,18 @@
                   "workerIndex": 5,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3507,
+                  "duration": 5791,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:46:04.877Z",
+                  "startTime": "2026-12-16T17:43:22.966Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G4-2-ไม่มีปกติรอ-→-ด่วนติดกันได้เกิน-4/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G4-2-ไม่มีปกติรอ-→-ด่วนติดกันได้เกิน-4/video.webm"
                     }
                   ]
                 }
@@ -1270,7 +1274,7 @@
               "annotations": [
                 {
                   "type": "nginx",
-                  "description": "21102ea72791c0926c5464a851d28c94|1797414369.508|172.19.0.2:8101|0.003|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n29142746063b2869e53bd0995b25d25e|1797414369.520|172.19.0.2:8101|0.004|0.004|500|POST|/v1/detect|hw-21a-49ym0p\nb0cc7d2f1904ebcffc1527886942872f|1797414369.533|172.19.0.2:8101|0.005|0.008|500|POST|/v1/detect|hw-21a-49ym0p\n2f35ff36aa5bb664a58ac9ea8d5e07fd|1797414369.552|172.19.0.2:8101|0.003|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n0fbda71e08f167dd9ef5a484dd34234a|1797414369.570|172.19.0.2:8101|0.003|0.004|500|POST|/v1/detect|hw-21a-49ym0p\n282c2884aa95e4af7be5e532d7936f21|1797414369.695|172.19.0.4:8201|0.204|0.205|200|POST|/v1/detect|hw-21a-49ym0p\naf5d7d0a40abd5561b04d84ee1f938eb|1797414369.766|172.19.0.2:8101|0.204|0.205|200|POST|/v1/detect|hw-21a-49ym0p"
+                  "description": "13a32ce1b2ad46060db2e146b86494cf|1797443010.810|172.19.0.2:8101|0.008|0.009|500|POST|/v1/detect|hw-21a-49ym0p\na3ebd2af678ac2d391e52f5858cd60b9|1797443010.837|172.19.0.2:8101|0.006|0.007|500|POST|/v1/detect|hw-21a-49ym0p\n268c62b49962ae7c21e47d16a31ef860|1797443010.899|172.19.0.2:8101|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n2229e2e378796cb61c0a32aef0ccb521|1797443010.902|172.19.0.2:8101|0.004|0.004|500|POST|/v1/detect|hw-21a-49ym0p\n7563e9002c8648ac91fb2d70a02925d1|1797443010.922|172.19.0.2:8101|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n67987f6c782d86cb6b333bbb112ef3e1|1797443010.994|172.19.0.4:8201|0.205|0.205|200|POST|/v1/detect|hw-21a-49ym0p\n28cbf0142979d3ddcc2aec14caa81556|1797443011.141|172.19.0.2:8101|0.206|0.207|200|POST|/v1/detect|hw-21a-49ym0p"
                 }
               ],
               "expectedStatus": "passed",
@@ -1281,23 +1285,23 @@
                   "workerIndex": 5,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6273,
+                  "duration": 8025,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:46:08.393Z",
+                  "startTime": "2026-12-16T17:43:28.779Z",
                   "annotations": [
                     {
                       "type": "nginx",
-                      "description": "21102ea72791c0926c5464a851d28c94|1797414369.508|172.19.0.2:8101|0.003|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n29142746063b2869e53bd0995b25d25e|1797414369.520|172.19.0.2:8101|0.004|0.004|500|POST|/v1/detect|hw-21a-49ym0p\nb0cc7d2f1904ebcffc1527886942872f|1797414369.533|172.19.0.2:8101|0.005|0.008|500|POST|/v1/detect|hw-21a-49ym0p\n2f35ff36aa5bb664a58ac9ea8d5e07fd|1797414369.552|172.19.0.2:8101|0.003|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n0fbda71e08f167dd9ef5a484dd34234a|1797414369.570|172.19.0.2:8101|0.003|0.004|500|POST|/v1/detect|hw-21a-49ym0p\n282c2884aa95e4af7be5e532d7936f21|1797414369.695|172.19.0.4:8201|0.204|0.205|200|POST|/v1/detect|hw-21a-49ym0p\naf5d7d0a40abd5561b04d84ee1f938eb|1797414369.766|172.19.0.2:8101|0.204|0.205|200|POST|/v1/detect|hw-21a-49ym0p"
+                      "description": "13a32ce1b2ad46060db2e146b86494cf|1797443010.810|172.19.0.2:8101|0.008|0.009|500|POST|/v1/detect|hw-21a-49ym0p\na3ebd2af678ac2d391e52f5858cd60b9|1797443010.837|172.19.0.2:8101|0.006|0.007|500|POST|/v1/detect|hw-21a-49ym0p\n268c62b49962ae7c21e47d16a31ef860|1797443010.899|172.19.0.2:8101|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n2229e2e378796cb61c0a32aef0ccb521|1797443010.902|172.19.0.2:8101|0.004|0.004|500|POST|/v1/detect|hw-21a-49ym0p\n7563e9002c8648ac91fb2d70a02925d1|1797443010.922|172.19.0.2:8101|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n67987f6c782d86cb6b333bbb112ef3e1|1797443010.994|172.19.0.4:8201|0.205|0.205|200|POST|/v1/detect|hw-21a-49ym0p\n28cbf0142979d3ddcc2aec14caa81556|1797443011.141|172.19.0.2:8101|0.206|0.207|200|POST|/v1/detect|hw-21a-49ym0p"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G5-1-fail-ecfdb-้มเหลว-3-ครั้ง-→-ERROR-V10-/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G5-1-fail-ecfdb-้มเหลว-3-ครั้ง-→-ERROR-V10-/video.webm"
                     }
                   ]
                 }
@@ -1320,7 +1324,7 @@
               "annotations": [
                 {
                   "type": "nginx after 1st",
-                  "description": "f856e6333de7c248a7c854f04ca14292|1797414375.876|172.19.0.4:8201|0.004|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n38d35fb0c04a964fabcbf526fba3904a|1797414375.916|172.19.0.2:8101|0.003|0.008|500|POST|/v1/detect|hw-21a-49ym0p\nc3d9922b4553de7dd30731cf6baec30e|1797414375.948|172.19.0.4:8201|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p"
+                  "description": "f05bf63899aef7598587a1a6d1b5fe5f|1797443018.577|172.19.0.4:8201|0.004|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n2333809c9ba5e5bfe3efbacc1a9c03c3|1797443018.681|172.19.0.2:8101|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n6241fb4be507b1b3825b826290a4844f|1797443018.732|172.19.0.4:8201|0.005|0.006|500|POST|/v1/detect|hw-21a-49ym0p"
                 }
               ],
               "expectedStatus": "passed",
@@ -1331,23 +1335,23 @@
                   "workerIndex": 5,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 13306,
+                  "duration": 14086,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:46:14.674Z",
+                  "startTime": "2026-12-16T17:43:36.821Z",
                   "annotations": [
                     {
                       "type": "nginx after 1st",
-                      "description": "f856e6333de7c248a7c854f04ca14292|1797414375.876|172.19.0.4:8201|0.004|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n38d35fb0c04a964fabcbf526fba3904a|1797414375.916|172.19.0.2:8101|0.003|0.008|500|POST|/v1/detect|hw-21a-49ym0p\nc3d9922b4553de7dd30731cf6baec30e|1797414375.948|172.19.0.4:8201|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p"
+                      "description": "f05bf63899aef7598587a1a6d1b5fe5f|1797443018.577|172.19.0.4:8201|0.004|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n2333809c9ba5e5bfe3efbacc1a9c03c3|1797443018.681|172.19.0.2:8101|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n6241fb4be507b1b3825b826290a4844f|1797443018.732|172.19.0.4:8201|0.005|0.006|500|POST|/v1/detect|hw-21a-49ym0p"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G5-2-ไม่ม-f2a53--และส่งรายการ-ERROR-ใหม่ได้/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G5-2-ไม่ม-f2a53--และส่งรายการ-ERROR-ใหม่ได้/video.webm"
                     }
                   ]
                 }
@@ -1384,12 +1388,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 4368,
+                  "duration": 7577,
                   "error": {
                     "message": "Error: 201 → 429\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m429\u001b[39m\nReceived: \u001b[31m201\u001b[39m",
-                    "stack": "Error: 201 → 429\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m429\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:15:41",
+                    "stack": "Error: 201 → 429\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m429\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n    at /workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts:15:41",
                     "location": {
-                      "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                      "file": "/workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts",
                       "column": 41,
                       "line": 15
                     },
@@ -1398,61 +1402,61 @@
                   "errors": [
                     {
                       "location": {
-                        "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                        "file": "/workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts",
                         "column": 41,
                         "line": 15
                       },
-                      "message": "Error: 201 → 429\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m429\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n \u001b[90m 13 |\u001b[39m   \u001b[36mawait\u001b[39m \u001b[33mLOGIN\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m'staff1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m   \u001b[36mconst\u001b[39m r201 \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m [\u001b[32m`${OKF}g201.jpg`\u001b[39m])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'201 → 429'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m429\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:15:41\u001b[22m"
+                      "message": "Error: 201 → 429\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m429\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n \u001b[90m 13 |\u001b[39m   \u001b[36mawait\u001b[39m \u001b[33mLOGIN\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m'staff1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m   \u001b[36mconst\u001b[39m r201 \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m [\u001b[32m`${OKF}g201.jpg`\u001b[39m])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'201 → 429'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m429\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts:15:41\u001b[22m"
                     },
                     {
                       "location": {
-                        "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                        "file": "/workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts",
                         "column": 47,
                         "line": 16
                       },
-                      "message": "Error: Retry-After\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"60\"\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n \u001b[90m 14 |\u001b[39m   \u001b[36mconst\u001b[39m r201 \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m [\u001b[32m`${OKF}g201.jpg`\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 15 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'201 → 429'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m429\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 19 |\u001b[39m   \u001b[36mconst\u001b[39m ru \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m seq(\u001b[32m`${OKF}gu`\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m \u001b[35m5\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m)\u001b[33m,\u001b[39m \u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:16:47\u001b[22m"
+                      "message": "Error: Retry-After\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"60\"\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n \u001b[90m 14 |\u001b[39m   \u001b[36mconst\u001b[39m r201 \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m [\u001b[32m`${OKF}g201.jpg`\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 15 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'201 → 429'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m429\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 19 |\u001b[39m   \u001b[36mconst\u001b[39m ru \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m seq(\u001b[32m`${OKF}gu`\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m \u001b[35m5\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m)\u001b[33m,\u001b[39m \u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts:16:47\u001b[22m"
                     },
                     {
                       "location": {
-                        "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                        "file": "/workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts",
                         "column": 73,
                         "line": 18
                       },
-                      "message": "Error: no g201 row\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n \u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m   \u001b[36mconst\u001b[39m ru \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m seq(\u001b[32m`${OKF}gu`\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m \u001b[35m5\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m)\u001b[33m,\u001b[39m \u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(ru\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'urgent 5 while full'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m   \u001b[36mconst\u001b[39m t \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m telemetry(page)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:18:73\u001b[22m"
+                      "message": "Error: no g201 row\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n \u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m   \u001b[36mconst\u001b[39m ru \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m seq(\u001b[32m`${OKF}gu`\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m \u001b[35m5\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m)\u001b[33m,\u001b[39m \u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(ru\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'urgent 5 while full'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m   \u001b[36mconst\u001b[39m t \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m telemetry(page)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts:18:73\u001b[22m"
                     },
                     {
                       "location": {
-                        "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                        "file": "/workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts",
                         "column": 47,
                         "line": 22
                       },
-                      "message": "Error: telemetry-pending\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n \u001b[90m 20 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(ru\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'urgent 5 while full'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m   \u001b[36mconst\u001b[39m t \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m telemetry(page)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(t\u001b[33m.\u001b[39mpending\u001b[33m,\u001b[39m \u001b[32m'telemetry-pending'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m\n \u001b[90m 25 |\u001b[39m test(\u001b[32m'TC-G6-2 สูตร Retry-After ที่ 208 / 209 และการปฏิเสธไม่เพิ่มคิว'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page\u001b[33m,\u001b[39m request }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:22:47\u001b[22m"
+                      "message": "Error: telemetry-pending\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n \u001b[90m 20 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(ru\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'urgent 5 while full'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m   \u001b[36mconst\u001b[39m t \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m telemetry(page)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(t\u001b[33m.\u001b[39mpending\u001b[33m,\u001b[39m \u001b[32m'telemetry-pending'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m\n \u001b[90m 25 |\u001b[39m test(\u001b[32m'TC-G6-2 สูตร Retry-After ที่ 208 / 209 และการปฏิเสธไม่เพิ่มคิว'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page\u001b[33m,\u001b[39m request }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts:22:47\u001b[22m"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:46:27.997Z",
+                  "startTime": "2026-12-16T17:43:50.919Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/video.webm"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/error-context.md"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/error-context.md"
                     },
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/trace.zip"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/trace.zip"
                     }
                   ],
                   "errorLocation": {
-                    "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                    "file": "/workspace/clone-a-d5/hw/test/e2e/specs/05-g6-telemetry.spec.ts",
                     "column": 41,
                     "line": 15
                   }
@@ -1482,18 +1486,18 @@
                   "workerIndex": 6,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2761,
+                  "duration": 2830,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:46:34.447Z",
+                  "startTime": "2026-12-16T17:44:01.485Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-2-สู-c3254-209-และการปฏิเสธไม่เพิ่มคิว/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-2-สู-c3254-209-และการปฏิเสธไม่เพิ่มคิว/video.webm"
                     }
                   ]
                 }
@@ -1516,7 +1520,7 @@
               "annotations": [
                 {
                   "type": "concurrent",
-                  "description": "staff1 201 RA=null · staff2 429 RA=180"
+                  "description": "staff1 429 RA=180 · staff2 201 RA=null"
                 }
               ],
               "expectedStatus": "passed",
@@ -1527,23 +1531,23 @@
                   "workerIndex": 6,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2348,
+                  "duration": 3116,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-16T09:46:37.367Z",
+                  "startTime": "2026-12-16T17:44:04.502Z",
                   "annotations": [
                     {
                       "type": "concurrent",
-                      "description": "staff1 201 RA=null · staff2 429 RA=180"
+                      "description": "staff1 429 RA=180 · staff2 201 RA=null"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-3-2--e3767-นคิวใกล้เต็ม-advisory-lock-/video.webm"
+                      "path": "/workspace/clone-a-d5/hw/test/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-3-2--e3767-นคิวใกล้เต็ม-advisory-lock-/video.webm"
                     }
                   ]
                 }
@@ -1561,8 +1565,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-16T09:44:14.163Z",
-    "duration": 145687.462,
+    "startTime": "2026-12-16T17:41:10.293Z",
+    "duration": 177489,
     "expected": 23,
     "skipped": 0,
     "unexpected": 6,

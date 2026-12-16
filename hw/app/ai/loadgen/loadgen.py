@@ -548,11 +548,15 @@ def failover_summary(rows: list[dict], timeline: dict | None, buckets=FAILOVER_B
     else:
         t0 = min(iso_ms(r["level_start"]) for r in fo)
         fo = [r for r in fo if iso_ms(r["level_start"]) == t0]
+    # README การวัด Serving: เริ่มก่อนวินาทีที่ 30 แต่ยังไม่จบตอนหยุด upstream → นับเป็นช่วง [30, 40)
+    stop = iso_ms(timeline["stop_utc"]) if timeline and timeline.get("stop_utc") else None
     b = [0, 0, 0]
     for r in fo:
         if not is_error(r):
             continue
         sec = (iso_ms(r["t_start"]) - t0) / 1000
+        if stop is not None and sec < buckets[1] and (not r.get("t_end") or iso_ms(r["t_end"]) > stop):
+            sec = buckets[1]
         for i in range(3):
             if buckets[i] <= sec < buckets[i + 1]:
                 b[i] += 1
@@ -1795,6 +1799,12 @@ def cmd_selftest(args) -> None:
         tweak["c3"]["levels"][0]["p95_ms"] = (tweak["c3"]["levels"][0]["p95_ms"] or 0) * 1.05 + 1
         tweak["failover"]["errors_30_40"] += 1
         check("compare จับค่าต่าง > 1% และ error ไม่เท่า", len(compare_summary(tweak, summ)) == 2)
+        base = {"config": "failover", "n": 2, "level_start": "2026-01-01T00:00:00.000Z", "status": 502, "error": "http 502"}
+        inflight = [dict(base, t_start="2026-01-01T00:00:29.000Z", t_end="2026-01-01T00:00:31.000Z"),   # ค้างตอนหยุด
+                    dict(base, t_start="2026-01-01T00:00:29.000Z", t_end=None),
+                    dict(base, t_start="2026-01-01T00:00:10.000Z", t_end="2026-01-01T00:00:11.000Z")]   # จบก่อนหยุด
+        fs = failover_summary(inflight, {"t0_utc": "2026-01-01T00:00:00.000Z", "stop_utc": "2026-01-01T00:00:30.000Z"})
+        check("failover: คำขอที่ค้างตอนหยุดนับช่วง [30,40)", (fs["errors_0_30"], fs["errors_30_40"]) == (1, 2))
 
         print("dashboard agent / หน้าเว็บ")
         tr = res / "train"

@@ -7,7 +7,7 @@ set -Eeuo pipefail
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 RUN_DIR="${SERVE_RUN_DIR:-${SCRIPT_DIR}/.run}"
 NGINX_CONFIG_DIR="${NGINX_CONFIG_DIR:-${RUN_DIR}/nginx}"
-LOG_DIR="${SERVE_LOG_DIR:-${SCRIPT_DIR}/../../results/serving}"
+LOG_DIR="${SERVE_LOG_DIR:-${SCRIPT_DIR}/../../../results/serving}"   # app/ai/serve -> hw/results/serving
 PORT_BASE_GPU0=8101
 PORT_BASE_GPU1=8201
 PORTS_PER_GPU="${PORTS_PER_GPU:-4}"

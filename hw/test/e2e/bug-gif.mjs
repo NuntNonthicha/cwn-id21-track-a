@@ -1,6 +1,6 @@
 // TC-BUG-1 GIF source: renders the per-test results of rounds ② BUG_MODE=1 and ③ BUG_MODE=0 as a table and
 // records it (the TC-BUG-1 video itself is 6 min of waiting). Usage: node bug-gif.mjs <bughunt dir> <video dir>
-// then: ffmpeg -i <webm> -vf "fps=10,scale=960:-1,split[a][b];[a]palettegen[p];[b][p]paletteuse" TC-BUG-1.gif
+// then (128 colours keeps it under 3 MB): ffmpeg -i <webm> -vf "fps=10,scale=960:-1,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle" TC-BUG-1.gif
 import { chromium } from '@playwright/test';
 import fs from 'node:fs';
 const [dir, vidDir] = process.argv.slice(2);
