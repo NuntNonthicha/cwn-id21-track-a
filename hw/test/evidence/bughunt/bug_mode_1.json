@@ -1,0 +1,1571 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/plans/sitegate/test-e2e/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "TC-(R[1-4]|PRI|MOCK|G[3-6])-",
+      "--reporter=json"
+    ],
+    "configFile": "/workspace/plans/sitegate/test-e2e/playwright.config.ts",
+    "rootDir": "/workspace/plans/sitegate/test-e2e/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/plans/sitegate/test-e2e/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 300000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/plans/sitegate/test-e2e/specs",
+        "snapshotDir": "/workspace/plans/sitegate/test-e2e/specs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 300000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "video": {
+            "mode": "on",
+            "size": {
+              "width": 1280,
+              "height": 800
+            }
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "02-rules.spec.ts",
+      "file": "02-rules.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-R1-1 R1 ต่ำกว่าเส้น NH = 0",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6738,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:16.649Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R1-1-R1-ต่ำกว่าเส้น-NH-0/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-f026866e89c0ecc63390",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-2 R1 เท่ากับเส้น NH = 1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3794,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:23.676Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R1-2-R1-เท่ากับเส้น-NH-1/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-d4968564e83d2cc1a065",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-3 R1 สูงกว่าเส้น NH = 2",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3920,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:27.476Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R1-3-R1-สูงกว่าเส้น-NH-2/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-065b89f0dfba3fbde952",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-1 R2 NM = 0",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3761,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:31.405Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-1-R2-NM-0/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-688e36fb30fba404ab8f",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-2 R2 NM = 1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3789,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:35.175Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-2-R2-NM-1/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-83cdbb00d5e2cb653ab1",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-3 R2 NM = 2",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3685,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:38.970Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-3-R2-NM-2/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-e88098f50ed8c3d4e054",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-4 R2 NM = 3",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3802,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:42.658Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R2-4-R2-NM-3/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-0a4715cb33ac2587f273",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-1 R3 P = 4 NV = 1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3556,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:46.465Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-1-R3-P-4-NV-1/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-d235ea8a992e0f909b20",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-2 R3 P = 4 NV = 2",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4067,
+                  "error": {
+                    "message": "Error: p4_nh0_nm0_nv2.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m",
+                    "stack": "Error: p4_nh0_nm0_nv2.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "location": {
+                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "column": 52,
+                      "line": 45
+                    },
+                    "snippet": " \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "column": 52,
+                        "line": 45
+                      },
+                      "message": "Error: p4_nh0_nm0_nv2.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:50.026Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-2-R3-P-4-NV-2/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "column": 52,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-d685670af6788c9c80f8",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-3 R3 P = 4 NV = 3",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5264,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:44:56.261Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-3-R3-P-4-NV-3/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-2312332ab97ee36041e0",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-1 R4 P = 0",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4766,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:01.728Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-1-R4-P-0/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-2f12678ee05e3f268765",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-2 R4 P = 1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4536,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:06.506Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-2-R4-P-1/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-0dbc0e532faa51e9ef41",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-3 R4 P = 2",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4487,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:11.049Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-3-R4-P-2/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-31cba1cca60397e81d1e",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-4 R4 P = 15",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4332,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:15.558Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-4-R4-P-15/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-fe18202e3c48fabc6891",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-5 R4 P = 16",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4321,
+                  "error": {
+                    "message": "Error: p16_nh0_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m",
+                    "stack": "Error: p16_nh0_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "location": {
+                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "column": 52,
+                      "line": 45
+                    },
+                    "snippet": " \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "column": 52,
+                        "line": 45
+                      },
+                      "message": "Error: p16_nh0_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"OK\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:19.898Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-5-R4-P-16/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-5-R4-P-16/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-5-R4-P-16/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "column": 52,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-cee327295ba3ba95872f",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-6 R4 P = 17",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4189,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:25.699Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R4-6-R4-P-17/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-fb17ec973b5386e0bf3f",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-1 G7 R4 + R1 ชนกัน",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3990,
+                  "error": {
+                    "message": "Error: p16_nh1_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m",
+                    "stack": "Error: p16_nh1_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "location": {
+                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "column": 52,
+                      "line": 45
+                    },
+                    "snippet": " \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "column": 52,
+                        "line": 45
+                      },
+                      "message": "Error: p16_nh1_nm0_nv0.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"INVALID\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:30.070Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-1-G7-R4-R1-ชนกัน/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "column": 52,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-abda33d81ea88181089a",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-MOCK-1 ชื่อไฟล์ไม่ตรงรูปแบบ → ค่าตั้งต้น",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3933,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:35.247Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-1-ชื่อไฟล์ไม่ตรงรูปแบบ-→-ค่าตั้งต้น/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-1dfcfff92087c0c6f38c",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-2 G7 ชนกัน 4 แบบในชุดเดียว",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4250,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:39.361Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-PRI-2-G7-ชนกัน-4-แบบในชุดเดียว/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-a0bed0b8c81d48f927a5",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-4 R3 ที่ P เล็ก",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3967,
+                  "error": {
+                    "message": "Error: p2_nh0_nm0_nv1.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m",
+                    "stack": "Error: p2_nh0_nm0_nv1.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "location": {
+                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "column": 52,
+                      "line": 45
+                    },
+                    "snippet": " \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "column": 52,
+                        "line": 45
+                      },
+                      "message": "Error: p2_nh0_nm0_nv1.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:43.615Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-R3-4-R3-ที่-P-เล็ก/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "column": 52,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-0a8573ff2225828ae75b",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        },
+        {
+          "title": "TC-MOCK-2 ชื่อมีข้อความต่อท้าย และค่าเกิน 999",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4214,
+                  "error": {
+                    "message": "Error: p6_nh0_nm1_nv3_a.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m",
+                    "stack": "Error: p6_nh0_nm1_nv3_a.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52",
+                    "location": {
+                      "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                      "column": 52,
+                      "line": 45
+                    },
+                    "snippet": " \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                        "column": 52,
+                        "line": 45
+                      },
+                      "message": "Error: p6_nh0_nm1_nv3_a.jpg data-status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"WARN\"\u001b[39m\nReceived: \u001b[31m\"ALERT\"\u001b[39m\n\n \u001b[90m 43 |\u001b[39m       \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m rs\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m x\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m f)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect(r\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${f} rows`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`${f} data-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(status)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39moriginal\u001b[33m,\u001b[39m \u001b[32m`${f} data-original-status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mstatus)\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mattempts\u001b[33m,\u001b[39m \u001b[32m`${f} data-attempts`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[36mif\u001b[39m (cells) expect\u001b[33m.\u001b[39msoft([r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mP\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNH\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNM\u001b[39m\u001b[33m,\u001b[39m r[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39m\u001b[33mNV\u001b[39m]\u001b[33m.\u001b[39mmap(\u001b[33mNumber\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`${f} P NH NM NV`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(cells)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts:45:52\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:48.962Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/02-rules-TC-MOCK-2-ชื่อมีข้อความต่อท้าย-และค่าเกิน-999/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/sitegate/test-e2e/specs/02-rules.spec.ts",
+                    "column": 52,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ea6b1c82295783a96f88-0263661fd6fda1089269",
+          "file": "02-rules.spec.ts",
+          "line": 36,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "03-submit.spec.ts",
+      "file": "03-submit.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G3-1 ชุดด่วน 4 / 5 รับ · 6 ปฏิเสธ · data-urgent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4594,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:54.755Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/03-submit-TC-G3-1-ชุดด่วน-4-5-รับ-·-6-ปฏิเสธ-·-data-urgent/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d95f2631b27c082d5afe-d254701dd5e55383dfeb",
+          "file": "03-submit.spec.ts",
+          "line": 73,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "04-dispatcher.spec.ts",
+      "file": "04-dispatcher.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G4-1 ลำดับ 4 : 1 ด่วนติดกัน 3 / 4 (V9)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "order by data-seq",
+                  "description": "u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5288,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:45:59.582Z",
+                  "annotations": [
+                    {
+                      "type": "order by data-seq",
+                      "description": "u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G4-1-ลำดับ-4-1-ด่วนติดกัน-3-4-V9-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "60c95e0d420445ace203-61f10e4153598a533fc1",
+          "file": "04-dispatcher.spec.ts",
+          "line": 8,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-2 ไม่มีปกติรอ → ด่วนติดกันได้เกิน 4",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3507,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:46:04.877Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G4-2-ไม่มีปกติรอ-→-ด่วนติดกันได้เกิน-4/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "60c95e0d420445ace203-78984f6bb938e85e56b1",
+          "file": "04-dispatcher.spec.ts",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-1 fail2 ล้มเหลว 2 ครั้งแล้วสำเร็จ · poison ล้มเหลว 3 ครั้ง → ERROR (V10)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "nginx",
+                  "description": "21102ea72791c0926c5464a851d28c94|1797414369.508|172.19.0.2:8101|0.003|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n29142746063b2869e53bd0995b25d25e|1797414369.520|172.19.0.2:8101|0.004|0.004|500|POST|/v1/detect|hw-21a-49ym0p\nb0cc7d2f1904ebcffc1527886942872f|1797414369.533|172.19.0.2:8101|0.005|0.008|500|POST|/v1/detect|hw-21a-49ym0p\n2f35ff36aa5bb664a58ac9ea8d5e07fd|1797414369.552|172.19.0.2:8101|0.003|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n0fbda71e08f167dd9ef5a484dd34234a|1797414369.570|172.19.0.2:8101|0.003|0.004|500|POST|/v1/detect|hw-21a-49ym0p\n282c2884aa95e4af7be5e532d7936f21|1797414369.695|172.19.0.4:8201|0.204|0.205|200|POST|/v1/detect|hw-21a-49ym0p\naf5d7d0a40abd5561b04d84ee1f938eb|1797414369.766|172.19.0.2:8101|0.204|0.205|200|POST|/v1/detect|hw-21a-49ym0p"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6273,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:46:08.393Z",
+                  "annotations": [
+                    {
+                      "type": "nginx",
+                      "description": "21102ea72791c0926c5464a851d28c94|1797414369.508|172.19.0.2:8101|0.003|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n29142746063b2869e53bd0995b25d25e|1797414369.520|172.19.0.2:8101|0.004|0.004|500|POST|/v1/detect|hw-21a-49ym0p\nb0cc7d2f1904ebcffc1527886942872f|1797414369.533|172.19.0.2:8101|0.005|0.008|500|POST|/v1/detect|hw-21a-49ym0p\n2f35ff36aa5bb664a58ac9ea8d5e07fd|1797414369.552|172.19.0.2:8101|0.003|0.005|500|POST|/v1/detect|hw-21a-49ym0p\n0fbda71e08f167dd9ef5a484dd34234a|1797414369.570|172.19.0.2:8101|0.003|0.004|500|POST|/v1/detect|hw-21a-49ym0p\n282c2884aa95e4af7be5e532d7936f21|1797414369.695|172.19.0.4:8201|0.204|0.205|200|POST|/v1/detect|hw-21a-49ym0p\naf5d7d0a40abd5561b04d84ee1f938eb|1797414369.766|172.19.0.2:8101|0.204|0.205|200|POST|/v1/detect|hw-21a-49ym0p"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G5-1-fail-ecfdb-้มเหลว-3-ครั้ง-→-ERROR-V10-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "60c95e0d420445ace203-21fd96ea5622c212578f",
+          "file": "04-dispatcher.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-2 ไม่มีครั้งที่ 4 (นับจากล็อก NGINX) และส่งรายการ ERROR ใหม่ได้",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "nginx after 1st",
+                  "description": "f856e6333de7c248a7c854f04ca14292|1797414375.876|172.19.0.4:8201|0.004|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n38d35fb0c04a964fabcbf526fba3904a|1797414375.916|172.19.0.2:8101|0.003|0.008|500|POST|/v1/detect|hw-21a-49ym0p\nc3d9922b4553de7dd30731cf6baec30e|1797414375.948|172.19.0.4:8201|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13306,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:46:14.674Z",
+                  "annotations": [
+                    {
+                      "type": "nginx after 1st",
+                      "description": "f856e6333de7c248a7c854f04ca14292|1797414375.876|172.19.0.4:8201|0.004|0.006|500|POST|/v1/detect|hw-21a-49ym0p\n38d35fb0c04a964fabcbf526fba3904a|1797414375.916|172.19.0.2:8101|0.003|0.008|500|POST|/v1/detect|hw-21a-49ym0p\nc3d9922b4553de7dd30731cf6baec30e|1797414375.948|172.19.0.4:8201|0.004|0.005|500|POST|/v1/detect|hw-21a-49ym0p"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/04-dispatcher-TC-G5-2-ไม่ม-f2a53--และส่งรายการ-ERROR-ใหม่ได้/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "60c95e0d420445ace203-1ed5187fba4f0d47fac7",
+          "file": "04-dispatcher.spec.ts",
+          "line": 60,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "05-g6-telemetry.spec.ts",
+      "file": "05-g6-telemetry.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G6-1 P_q + n = 199 / 200 รับ · 201 → 429 Retry-After: 60 · ด่วนยังรับ (V11)",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4368,
+                  "error": {
+                    "message": "Error: 201 → 429\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m429\u001b[39m\nReceived: \u001b[31m201\u001b[39m",
+                    "stack": "Error: 201 → 429\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m429\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:15:41",
+                    "location": {
+                      "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                      "column": 41,
+                      "line": 15
+                    },
+                    "snippet": " \u001b[90m 13 |\u001b[39m   \u001b[36mawait\u001b[39m \u001b[33mLOGIN\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m'staff1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m   \u001b[36mconst\u001b[39m r201 \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m [\u001b[32m`${OKF}g201.jpg`\u001b[39m])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'201 → 429'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m429\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                        "column": 41,
+                        "line": 15
+                      },
+                      "message": "Error: 201 → 429\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m429\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n \u001b[90m 13 |\u001b[39m   \u001b[36mawait\u001b[39m \u001b[33mLOGIN\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m'staff1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m   \u001b[36mconst\u001b[39m r201 \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m [\u001b[32m`${OKF}g201.jpg`\u001b[39m])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'201 → 429'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m429\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:15:41\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                        "column": 47,
+                        "line": 16
+                      },
+                      "message": "Error: Retry-After\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"60\"\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n \u001b[90m 14 |\u001b[39m   \u001b[36mconst\u001b[39m r201 \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m [\u001b[32m`${OKF}g201.jpg`\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 15 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'201 → 429'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m429\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 19 |\u001b[39m   \u001b[36mconst\u001b[39m ru \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m seq(\u001b[32m`${OKF}gu`\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m \u001b[35m5\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m)\u001b[33m,\u001b[39m \u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:16:47\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                        "column": 73,
+                        "line": 18
+                      },
+                      "message": "Error: no g201 row\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n \u001b[90m 16 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(r201\u001b[33m.\u001b[39mretryAfter\u001b[33m,\u001b[39m \u001b[32m'Retry-After'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'60'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}/results`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m \u001b[33mROW\u001b[39m(page\u001b[33m,\u001b[39m \u001b[32m`${OKF}g201.jpg`\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'no g201 row'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m   \u001b[36mconst\u001b[39m ru \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mSUBMIT\u001b[39m(page\u001b[33m,\u001b[39m seq(\u001b[32m`${OKF}gu`\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m \u001b[35m5\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m)\u001b[33m,\u001b[39m \u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(ru\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'urgent 5 while full'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m   \u001b[36mconst\u001b[39m t \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m telemetry(page)\u001b[33m;\u001b[39m\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:18:73\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                        "column": 47,
+                        "line": 22
+                      },
+                      "message": "Error: telemetry-pending\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n \u001b[90m 20 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(ru\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m'urgent 5 while full'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m   \u001b[36mconst\u001b[39m t \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m telemetry(page)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(t\u001b[33m.\u001b[39mpending\u001b[33m,\u001b[39m \u001b[32m'telemetry-pending'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m\n \u001b[90m 25 |\u001b[39m test(\u001b[32m'TC-G6-2 สูตร Retry-After ที่ 208 / 209 และการปฏิเสธไม่เพิ่มคิว'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page\u001b[33m,\u001b[39m request }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at /workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts:22:47\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:46:27.997Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-1-P--f9bc4--After-60-·-ด่วนยังรับ-V11-/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/sitegate/test-e2e/specs/05-g6-telemetry.spec.ts",
+                    "column": 41,
+                    "line": 15
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5d14c4ff0ca08dadecc0-d1648b46f5ca518084d8",
+          "file": "05-g6-telemetry.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-2 สูตร Retry-After ที่ 208 / 209 และการปฏิเสธไม่เพิ่มคิว",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2761,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:46:34.447Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-2-สู-c3254-209-และการปฏิเสธไม่เพิ่มคิว/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5d14c4ff0ca08dadecc0-dc2b7654a2becbc87ae7",
+          "file": "05-g6-telemetry.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-3 2 ไซต์ส่งพร้อมกันตอนคิวใกล้เต็ม (advisory lock)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "concurrent",
+                  "description": "staff1 201 RA=null · staff2 429 RA=180"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2348,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T09:46:37.367Z",
+                  "annotations": [
+                    {
+                      "type": "concurrent",
+                      "description": "staff1 201 RA=null · staff2 429 RA=180"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/sitegate/evidence/bughunt/bug_mode_1/test-results/05-g6-telemetry-TC-G6-3-2--e3767-นคิวใกล้เต็ม-advisory-lock-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5d14c4ff0ca08dadecc0-518257b63d4166901ee9",
+          "file": "05-g6-telemetry.spec.ts",
+          "line": 37,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-16T09:44:14.163Z",
+    "duration": 145687.462,
+    "expected": 23,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  }
+}
