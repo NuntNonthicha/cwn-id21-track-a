@@ -14,6 +14,7 @@ services:
       TEST_KEY: ${TEST_KEY:-hw-test-key}
       TZ: ${TZ:-Asia/Bangkok}
       GIT_COMMIT: ${GIT_COMMIT:-}
+      VAST_INSTANCE_ID: ${VAST_INSTANCE_ID:-}   # GPU mode: shown in build-stamp
     volumes:
       - ../../.git:/repo-git:ro
     ports:
