@@ -198,7 +198,8 @@ export async function sendDetect(item: ClaimedItem, attempt: number, deps: Dispa
 
   const controller = new AbortController();
   const started = deps.now();
-  const timer = setTimeout(() => controller.abort(), deps.timeoutMs);
+  // G5: only a reply slower than the limit ("เกิน 60 วินาที") fails, so abort 1 ms after it.
+  const timer = setTimeout(() => controller.abort(), deps.timeoutMs + 1);
   let httpStatus: number | null = null;
   let upstream: string | null = null;
   let requestId: string | null = null;

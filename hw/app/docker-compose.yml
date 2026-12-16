@@ -13,6 +13,9 @@ services:
       STUDENT_TAG: ${STUDENT_TAG:-hw-21a-49ym0p}
       TEST_KEY: ${TEST_KEY:-hw-test-key}
       TZ: ${TZ:-Asia/Bangkok}
+      GIT_COMMIT: ${GIT_COMMIT:-}
+    volumes:
+      - ../../.git:/repo-git:ro
     ports:
       - "127.0.0.1:3430:3430"
     depends_on:
