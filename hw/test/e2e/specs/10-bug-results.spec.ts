@@ -2,6 +2,7 @@
 import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { test, expect } from '@playwright/test';
 import { APP_DIR, BASE, LOGIN, REPO_DIR, showTable, TAG } from '../helpers';
 
@@ -69,6 +70,9 @@ test('TC-BUG-1 BUG_MODE=1 ทำให้กติกาผิด ≥ 3 ข้�
 const RES = path.join(REPO_DIR, 'hw', 'results');
 const readJson = (p: string) => JSON.parse(fs.readFileSync(path.join(RES, p), 'utf8'));
 const dataLines = (p: string) => fs.readFileSync(path.join(RES, p), 'utf8').split(/\r?\n/).filter(Boolean);
+// finalize gzips logs > 50 MB (README: raw logs may be .gz) · read whichever exists
+const gzLines = (p: string) => (fs.existsSync(path.join(RES, p)) ? dataLines(p) : zlib.gunzipSync(fs.readFileSync(path.join(RES, `${p}.gz`))).toString('utf8').split(/\r?\n/).filter(Boolean));
+const has = (f: string) => fs.existsSync(path.join(RES, f)) || (f.endsWith('.log') && fs.existsSync(path.join(RES, `${f}.gz`)));
 
 test('TC-TRAIN-1 ไฟล์ผลการเทรน (results/train/)', async ({ page }) => {
   const need = ['split.json', 'train-config.json', 'train-log.csv', 'val-log.csv', 'model-card.json', 'data.yaml'].map((f) => `train/${f}`);
@@ -95,8 +99,8 @@ test('TC-TRAIN-1 ไฟล์ผลการเทรน (results/train/)', asyn
 });
 
 test('TC-SERVE-1 ไฟล์ผล Serving และชุดวัดผลลับ', async ({ page }) => {
-  const need = ['serving/summary.json', 'serving/nginx_access.log', 'quality/baseline_predictions.jsonl', 'quality/predictions.jsonl', 'train/model-card.json'];
-  const missing = need.filter((f) => !fs.existsSync(path.join(RES, f)));
+  const need = ['serving/summary.json', 'serving/nginx_access.log', 'quality/baseline_predictions.jsonl', 'quality/predictions.jsonl', 'train/model-card.json', 'train/val-metrics.json'];
+  const missing = need.filter((f) => !has(f));
   test.skip(missing.length > 0, `ยังไม่รัน — รอระยะ M/C (missing: ${missing.join(', ')})`);
   const sum = readJson('serving/summary.json');
   expect.soft(JSON.stringify(sum.slo ?? {}), 'slo').toMatch(/500/);
@@ -109,10 +113,16 @@ test('TC-SERVE-1 ไฟล์ผล Serving และชุดวัดผลล
   }
   expect.soft(sum.failover?.errors_40_90, 'failover.errors_40_90').toBe(0);
   for (const f of ['quality/baseline_predictions.jsonl', 'quality/predictions.jsonl']) expect.soft(dataLines(f).length, f).toBe(82);
-  const card = readJson('train/model-card.json');
-  const f1 = card.f1_no_hardhat ?? card.metrics?.f1_no_hardhat, bf1 = card.baseline_f1_no_hardhat ?? card.baseline?.f1_no_hardhat;
+  // validation of our own (TEST-PLAN: COMPARE.md · model-card.json) · both models in val-metrics.json, scored at one conf/imgsz
+  const card = readJson('train/model-card.json'), vm = readJson('train/val-metrics.json');
+  const f1 = vm.models?.trained?.f1_no_hardhat, bf1 = vm.models?.baseline?.f1_no_hardhat;
+  expect.soft(card.val_at_selection?.f1_no_hardhat, 'model-card f1 = val-metrics f1').toBe(f1);
+  expect.soft(card.conf_threshold === vm.conf_threshold && card.image_size === vm.imgsz, 'same conf_threshold + imgsz for baseline and trained').toBe(true);
   expect.soft(f1, 'f1_no_hardhat').toBeGreaterThanOrEqual(0.8);
   expect.soft(f1 - bf1, 'f1 − baseline').toBeGreaterThanOrEqual(0.05);
-  for (const l of dataLines('serving/nginx_access.log')) expect.soft(l.split('|').length === 9 && l.endsWith(`|${TAG}`), l).toBe(true);
-  await showTable(page, 'TC-SERVE-1', [['summary', JSON.stringify(sum).slice(0, 800)], ['f1', `${f1} vs ${bf1}`]]);
+  const access = gzLines('serving/nginx_access.log');
+  const bad = access.filter((l) => !(l.split('|').length === 9 && l.endsWith(`|${TAG}`)));
+  expect.soft(access.length, 'nginx_access.log lines').toBeGreaterThan(0);
+  expect.soft(bad.slice(0, 5), `nginx_access.log lines not 9 fields + |${TAG} (${bad.length} of ${access.length})`).toEqual([]);
+  await showTable(page, 'TC-SERVE-1', [['summary', JSON.stringify(sum).slice(0, 800)], ['f1 (validation)', `${f1} vs ${bf1}`], ['nginx_access.log', `${access.length} lines · bad ${bad.length}`]]);
 });
