@@ -365,6 +365,19 @@ def cmd_prepare(args) -> dict:
 
 
 # ---------------------------------------------------------------- inference + metrics (ใช้ทั้ง train และ eval-val)
+
+def pick_device(arg):
+    """GPU 0 by default. Never fall back to CPU silently: on the rented box that burns the budget and fails K4."""
+    import torch
+    if arg is not None:
+        return arg
+    if torch.cuda.is_available():
+        return "0"
+    if os.environ.get("ALLOW_CPU") == "1":
+        return "cpu"
+    raise SystemExit("no CUDA GPU visible (torch.cuda.is_available() is False) - fix torch/driver, "
+                     "or pass --device cpu / ALLOW_CPU=1 for a CPU smoke run")
+
 def predict_raw(model, img: Path, imgsz: int, device) -> list[dict]:
     r = model.predict(source=str(img), imgsz=imgsz, conf=RAW_MIN_CONF, device=device, verbose=False)[0]
     return boxes_of(r)
@@ -631,7 +644,7 @@ def cmd_train(args) -> None:
         torch.cuda.manual_seed_all(seed)
     from ultralytics import YOLO
 
-    device = args.device if args.device is not None else ("0" if torch.cuda.is_available() else "cpu")
+    device = pick_device(args.device)
     weights_dir = res / "weights"
     weights_dir.mkdir(parents=True, exist_ok=True)
     for stale in ("best.pt", "baseline.pt"):
@@ -776,9 +789,8 @@ def cmd_eval_val(args) -> None:
             keep = [l for l in out_path.read_text().splitlines() if l.strip() and json.loads(l)["model"] != args.model]
         lines = keep + [json.dumps(r, ensure_ascii=False) for r in rows]
     else:          # ในโปรเซสเดียว (ไม่มี NGINX): request_id สร้างเองด้วย uuid4 · x_upstream = "inproc"
-        import torch
         from ultralytics import YOLO
-        device = args.device if args.device is not None else ("0" if torch.cuda.is_available() else "cpu")
+        device = pick_device(args.device)
         lines = []
         for mname, fn in (("baseline", "baseline.pt"), ("trained", "best.pt")):
             p = res / "weights" / fn
