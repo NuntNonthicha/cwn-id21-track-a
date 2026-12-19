@@ -2,7 +2,7 @@
 # CPU end-to-end check of main.py + cluster.sh (no GPU, no dataset · ~2 min)
 #   1) train.py smoke -> tiny best.pt + train-config.json + in-process val_predictions.jsonl (reference)
 #   2) cluster.sh start c3 (PORTS_PER_GPU=2) -> main.py workers behind NGINX on 127.0.0.1:8080
-#   3) train.py eval-val --url via NGINX -> boxes/answer must equal the in-process reference exactly
+#   3) train.py eval-val --url via NGINX -> boxes/answer must equal the in-process reference exactly (conf within 0.01)
 #   4) 24 concurrent requests -> all 200 across both GPU groups · wrong key 401 · non-image 400
 #   5) kill-gpu 1 -> still 200, only 81xx upstreams
 # needs: nginx, pip install ultralytics==8.3.253 fastapi uvicorn python-multipart requests, port 8080 free
@@ -31,7 +31,10 @@ ref = {r["id"]: r for r in map(json.loads, open(sys.argv[1])) if r["model"] == "
 got = [json.loads(l) for l in open(sys.argv[2])]
 got = [r for r in got if r.get("model") == "trained"]
 assert len(got) == len(ref) and len(ref) > 0, (len(got), len(ref))
-bad = [r["id"] for r in got if r["raw"]["boxes"] != ref[r["id"]]["raw"]["boxes"] or r["answer"] != ref[r["id"]]["answer"]]
+# conf drifts in the 4th decimal between decode paths (seen on the rented GPU box: 0.2508 vs 0.2499) · boxes and answer stay exact
+strip = lambda bs: [(b["cls"], b["xyxy"]) for b in bs]
+bad = [r["id"] for r in got if strip(r["raw"]["boxes"]) != strip(ref[r["id"]]["raw"]["boxes"]) or r["answer"] != ref[r["id"]]["answer"]
+       or any(abs(a["conf"] - b["conf"]) > 0.01 for a, b in zip(r["raw"]["boxes"], ref[r["id"]]["raw"]["boxes"]))]
 errs = [r["id"] for r in got if r.get("error")]
 ups = sorted({(r.get("x_upstream") or "")[:14] for r in got})
 print(f"compared {len(got)} images · box/answer mismatches {len(bad)} {bad[:3]} · errors {errs} · upstreams {ups}")
