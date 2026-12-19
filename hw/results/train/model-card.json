@@ -1,0 +1,45 @@
+{
+  "tag": "hw-21a-49ym0p",
+  "base_model": "yolo11s.pt",
+  "train_seconds": 2141.3,
+  "best_epoch": 129,
+  "files": [
+    {
+      "name": "best.pt",
+      "sha256": "9e2049f0805bc0325bb870d2ab9da91c98c547535e4def328856928793510429",
+      "bytes": 19193818
+    },
+    {
+      "name": "baseline.pt",
+      "sha256": "a3a18b3c7bce581a14b831c87d2f3761c4b91950e2a775849549a47c885a46ad",
+      "bytes": 19205966
+    }
+  ],
+  "selected_checkpoint": "last.pt",
+  "conf_threshold": 0.2,
+  "image_size": 640,
+  "classes": [
+    "Hardhat",
+    "Mask",
+    "NO-Hardhat",
+    "NO-Mask",
+    "NO-Safety Vest",
+    "Person",
+    "Safety Cone",
+    "Safety Vest",
+    "machinery",
+    "vehicle"
+  ],
+  "baseline": {
+    "file": "baseline.pt",
+    "epoch": 3
+  },
+  "val_at_selection": {
+    "f1_no_hardhat": 0.947,
+    "precision_no_hardhat": 0.923,
+    "recall_no_hardhat": 0.973,
+    "status_agreement": 85.1
+  },
+  "ultralytics": "8.3.253",
+  "license": "AGPL-3.0 (Ultralytics) · data CC BY 4.0"
+}
