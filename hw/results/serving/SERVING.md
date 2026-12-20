@@ -1,7 +1,7 @@
 # SERVING · SiteGate · hw-21a-49ym0p
 
 เครื่อง: Vast.ai instance `66805848` · 2× RTX 3090 · โมเดล `best.pt` (yolo11s fine-tune) · วัดเมื่อ 2026-12-19 17:38–18:13 UTC
-ตัวเลขทุกตัวในตารางมาจาก `summary.json` (run 1 · SLO p95 < 500 ms และ error < 1%) · GPU util มาจาก heartbeat (เฉลี่ยค่าที่เก็บได้ในช่วง `level_start+10s` ถึง `+70s` ของแต่ละระดับ จับคู่ตามเวลาจาก `loadgen_raw.jsonl.gz`)
+ตัวเลขทุกตัวในตารางมาจาก `summary.json` (run 1 · SLO p95 ≤ 500 ms และ error < 1%) · GPU util มาจาก heartbeat (เฉลี่ยค่าที่เก็บได้ในช่วง `level_start+10s` ถึง `+70s` ของแต่ละระดับ จับคู่ตามเวลาจาก `loadgen_raw.jsonl.gz`)
 
 ## ค่าที่ตั้งจริง
 
